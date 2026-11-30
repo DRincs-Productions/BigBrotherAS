@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Italian\n"
 "Language: it_IT\n"
-"PO-Revision-Date: 2026-11-12 19:45\n"
+"PO-Revision-Date: 2026-11-30 10:31\n"
 
 # TODO: Translation updated at 2026-11-11 21:13 #|#|# # game/scripts/story_02/cardgame.rpy:14 #-#-# translate crowdin ev2_011_1750b437:
 msgid "[_tMax_s_01_] У меня до сих пор не выходит из головы то, что мы вытворяли с тётей Кирой ночью в гостиной, пока все остальные спали."
@@ -110,11 +110,11 @@ msgstr ""
 
 # game/scripts/story_02/cardgame.rpy:78 #-#-# translate crowdin ev2_011_repeat_a9592f4c:
 msgid "[_Kira_s_11_] Не думаю, что это хорошая идея! Твоя мама сегодня дома, а мы прямо около её комнаты. Она в любой момент может сюда подняться и застукать нас..."
-msgstr ""
+msgstr "[_Kira_s_11_] Non credo sia una buona idea! Tua madre oggi è a casa, e noi siamo proprio vicino alla sua stanza. Potrebbe salire qui da un momento all'altro e beccarci..."
 
 # game/scripts/story_02/cardgame.rpy:80 #-#-# translate crowdin ev2_011_repeat_fbe91a1f:
 msgid "[_Max_s_16_] Эх... А так хотелось... [nointeract]"
-msgstr ""
+msgstr "[_Max_s_16_] Eh... E ci tenevo tanto... [nointeract]"
 
 # game/scripts/story_02/cardgame.rpy:85 #-#-# translate crowdin ev2_011_repeat_ef39eea0:
 msgid "[_Kira_s_04_] Давай! Хоть ты и умудрился раздеть меня догола в прошлый раз, но в этот раз ТЫ останешься без одежды..."
@@ -466,7 +466,7 @@ msgstr ""
 
 # game/scripts/story_02/cardgame.rpy:518 #-#-# translate crowdin ev2_011_mgg_undress_57c16e34:
 msgid "[_Max_s_12_] Ага, я умудрился продуть тебе вчистую."
-msgstr ""
+msgstr "[_Max_s_12_] Eh sì, sono riuscito a perdere contro di te su tutta la linea."
 
 # game/scripts/story_02/cardgame.rpy:522 #-#-# translate crowdin ev2_011_mgg_undress_f0b9c6ea:
 msgid "[_Kira_s_04_] Я довольна, Макс! И судя по тому, что мне сейчас видно, ты не особо расстроен своим проигрышем..."
@@ -474,7 +474,7 @@ msgstr ""
 
 # game/scripts/story_02/cardgame.rpy:523 #-#-# translate crowdin ev2_011_mgg_undress_bfd5bb98:
 msgid "[_Max_s_01_] Ну, я же тебя тоже раздел. Наполовину."
-msgstr ""
+msgstr "[_Max_s_01_] Beh, anch'io ti ho spogliato. A metà."
 
 # game/scripts/story_02/cardgame.rpy:532 #-#-# translate crowdin ev2_011_mgg_undress_ce41a69a_1:
 msgid "[_Kira_s_06_] Причём полностью, раз уж ты проиграл мне по полной! Такие у нас правила."
@@ -506,111 +506,111 @@ msgstr ""
 
 # game/scripts/story_02/cardgame.rpy:565 #-#-# translate crowdin ev2_011_final_e8ad5d1e:
 msgid "[_Kira_s_03_] Знаешь, просто вот так раздевать друг друга может быстро наскучить, поэтому можно попробовать разнообразить нашу карточную игру для большего интереса. Как тебе идея?"
-msgstr ""
+msgstr "[_Kira_s_03_] Sai, spogliarci così e basta può annoiare in fretta, quindi potremmo provare a rendere più vario il nostro gioco di carte per renderlo più interessante. Che te ne pare dell'idea?"
 
 # game/scripts/story_02/cardgame.rpy:566 #-#-# translate crowdin ev2_011_final_185630cc:
 msgid "[_Max_s_05_] Идея суперская! А как разнообразить?"
-msgstr ""
+msgstr "[_Max_s_05_] L'idea è fantastica! E come potremmo renderlo più vario?"
 
 # game/scripts/story_02/cardgame.rpy:567 #-#-# translate crowdin ev2_011_final_b4f01eee:
 msgid "[_Kira_s_02_] Например, после каждой игры проигравший будет исполнять какие-нибудь желания победителя..."
-msgstr ""
+msgstr "[_Kira_s_02_] Ad esempio, dopo ogni partita chi perde dovrà esaudire qualche desiderio di chi vince..."
 
 # game/scripts/story_02/cardgame.rpy:568 #-#-# translate crowdin ev2_011_final_1d5c7c69:
 msgid "[_Max_s_06_] Ого! Прямо любые желания?"
-msgstr ""
+msgstr "[_Max_s_06_] Oh! Proprio qualsiasi desiderio?"
 
 # game/scripts/story_02/cardgame.rpy:569 #-#-# translate crowdin ev2_011_final_ed26fe4e:
 msgid "[_Kira_s_01_] Ну-у-у... Твоя мама надеется, что я буду себя хорошо вести, поэтому желания должны быть в разумных пределах."
-msgstr ""
+msgstr "[_Kira_s_01_] Mmmh... Tua madre spera che io mi comporti bene, quindi i desideri devono restare entro limiti ragionevoli."
 
 # game/scripts/story_02/cardgame.rpy:570 #-#-# translate crowdin ev2_011_final_46316e32:
 msgid "[_Max_s_11_] Хм... В любом случае, это может быть интересно, ведь придумать можно много всего..."
-msgstr ""
+msgstr "[_Max_s_11_] Mmmh... In ogni caso può essere interessante, visto che ci si può inventare un sacco di cose..."
 
 # game/scripts/story_02/cardgame.rpy:571 #-#-# translate crowdin ev2_011_final_652b2e5b:
 msgid "[_Kira_s_04_] Верно подмечено, Макс. Значит, начиная со следующей нашей игры в карты, проигравший исполняет желание победителя. Причём, без всяких отговорок."
-msgstr ""
+msgstr "[_Kira_s_04_] Ottima osservazione, Max. Quindi, a partire dalla nostra prossima partita a carte, chi perde esaudisce un desiderio di chi vince. E senza alcuna scusa."
 
 # game/scripts/story_02/cardgame.rpy:572 #-#-# translate crowdin ev2_011_final_02bd1daa:
 msgid "[_Max_s_03_] Идёт, тётя Кира! Когда снова сыграем?"
-msgstr ""
+msgstr "[_Max_s_03_] Ci sto, zia Kira! Quando giochiamo di nuovo?"
 
 # game/scripts/story_02/cardgame.rpy:573 #-#-# translate crowdin ev2_011_final_c094a5f8:
 msgid "[_Kira_s_03_] Ммм... Можешь подходить ко мне хоть каждый день. В это время если кто-то дома и есть, то находится во дворе. Играем мы недолго, так что шансы, что нас кто-то поймает невелики."
-msgstr ""
+msgstr "[_Kira_s_03_] Mmm... Puoi venire da me anche tutti i giorni. A quest'ora, se c'è qualcuno in casa, è in cortile. Giochiamo per poco tempo, quindi le probabilità che qualcuno ci scopra non sono alte."
 
 # game/scripts/story_02/cardgame.rpy:574 #-#-# translate crowdin ev2_011_final_61e5638c:
 msgid "[_Max_s_01_] Тогда, до следующей игры, тётя Кира."
-msgstr ""
+msgstr "[_Max_s_01_] Allora, alla prossima partita, zia Kira."
 
 # game/scripts/story_02/cardgame.rpy:578 #-#-# translate crowdin ev2_011_final_36ca1e57:
 msgid "[_tMax_s_04_] А тётя Кира-то не особо скрывает свои эмоции, когда играет. Это может быть неплохой подсказкой о том, какие у неё карты."
-msgstr ""
+msgstr "[_tMax_s_04_] E zia Kira non nasconde poi così tanto le sue emozioni quando gioca. Potrebbe essere un bel suggerimento su che carte ha in mano."
 
 # game/scripts/story_02/cardgame.rpy:579 #-#-# translate crowdin ev2_011_final_6772bef1:
 msgid "[_tMax_s_11_] Надо обыгрывать её, потому что желаний у меня в отношении неё - целая куча! Хотя, как знать, может исполнять её желания окажется нисколько не хуже."
-msgstr ""
+msgstr "[_tMax_s_11_] Devo batterla, perché di desideri nei suoi confronti ne ho un'intera lista! Anche se, chissà, magari esaudire i suoi non sarà affatto male."
 
 # game/scripts/story_02/cardgame.rpy:582 #-#-# translate crowdin ev2_011_final_b3e91ff4:
 msgid "[_Kira_s_01_] Макс, ты только шорты не забудь..."
-msgstr ""
+msgstr "[_Kira_s_01_] Max, tu solo non dimenticare i pantaloncini..."
 
 # game/scripts/story_02/cardgame.rpy:583 #-#-# translate crowdin ev2_011_final_d9faa657:
 msgid "[_Max_s_12_] Ой, точно!"
-msgstr ""
+msgstr "[_Max_s_12_] Oh, è vero!"
 
 # game/scripts/story_02/cardgame.rpy:585 #-#-# translate crowdin ev2_011_final_f2a996cd:
 msgid "[_Kira_s_01_] Макс, только без одежды не уйди..."
-msgstr ""
+msgstr "[_Kira_s_01_] Max, non andartene senza vestiti..."
 
 # game/scripts/story_02/cardgame.rpy:586 #-#-# translate crowdin ev2_011_final_d9faa657_1:
 msgid "[_Max_s_12_] Ой, точно!"
-msgstr ""
+msgstr "[_Max_s_12_] Oh, è vero!"
 
 # game/scripts/story_02/cardgame.rpy:594 #-#-# translate crowdin ev2_011_final_4c068fa8:
 msgid "[_Kira_s_06_] Ухх... Кажется, я попала! Ты же уже придумал, какое желание я буду исполнять? [nointeract]"
-msgstr ""
+msgstr "[_Kira_s_06_] Uff... Mi sa che sono fregata! Hai già pensato a quale desiderio ti farò esaudire? [nointeract]"
 
 # game/scripts/story_02/cardgame.rpy:597 #-#-# translate crowdin ev2_011_final_5efc2ee1:
 msgid "[_Kira_s_11_] Ах, точно! Совсем уже забыла, Макс. Я обязательно тебе с этим помогу. Правда, не здесь и не сейчас, сам понимаешь..."
-msgstr ""
+msgstr "[_Kira_s_11_] Ah, è vero! Me n'ero proprio dimenticata, Max. Ti aiuterò senz'altro con questo. Certo, non qui e non adesso, lo capisci da te..."
 
 # game/scripts/story_02/cardgame.rpy:598 #-#-# translate crowdin ev2_011_final_e05cbe91:
 msgid "[_Max_s_11_] А когда?"
-msgstr ""
+msgstr "[_Max_s_11_] E quando?"
 
 # game/scripts/story_02/cardgame.rpy:599 #-#-# translate crowdin ev2_011_final_c65d3561:
 msgid "[_Kira_s_04_] Нам для этого нужна более интимная обстановка, поэтому подходи ко мне в любой вечер... Лови, пока я не легла спать."
-msgstr ""
+msgstr "[_Kira_s_04_] Per questo ci serve un'atmosfera più intima, quindi vieni da me una sera qualsiasi... Fatti vivo prima che vada a dormire."
 
 # game/scripts/story_02/cardgame.rpy:601 #-#-# translate crowdin ev2_011_final_7d5ac4d6:
 msgid "[_Max_s_04_] О, я поймаю тебя, тётя Кира. Обязательно... [nointeract]"
-msgstr ""
+msgstr "[_Max_s_04_] Oh, ti beccherò, zia Kira. Senz'altro... [nointeract]"
 
 # game/scripts/story_02/cardgame.rpy:608 #-#-# translate crowdin ev2_011_final_e2e1d249:
 msgid "[_Kira_s_04_] Значит, поднимаешь ставки, бесстыдник? Ну что же, считай, что ты хорошенько замотивировал меня побеждать в этой игре."
-msgstr ""
+msgstr "[_Kira_s_04_] Allora alzi la posta, sfacciato? Beh, considera pure che mi hai motivata per bene a vincere questo gioco."
 
 # game/scripts/story_02/cardgame.rpy:610 #-#-# translate crowdin ev2_011_final_ab8411e4:
 msgid "[_Max_s_04_] Ой-ё-ёй! Буду иметь ввиду... [nointeract]"
-msgstr ""
+msgstr "[_Max_s_04_] Oi-oi-oi! Lo terrò a mente... [nointeract]"
 
 # game/scripts/story_02/cardgame.rpy:619 #-#-# translate crowdin ev2_011_final_7a6e1c39:
 msgid "[_Kira_s_02_] Как скажешь, Макс. [nointeract]"
-msgstr ""
+msgstr "[_Kira_s_02_] Come dici tu, Max. [nointeract]"
 
 # game/scripts/story_02/cardgame.rpy:625 #-#-# translate crowdin ev2_011_final_6bb7a4ff:
 msgid "[_Kira_s_06_] Не забудь, что тебе ещё светит исполнять моё желание. Хм... Что бы такое придумать..."
-msgstr ""
+msgstr "[_Kira_s_06_] Non dimenticare che ti tocca ancora esaudire il mio desiderio. Mmm... Cosa potrei inventarmi..."
 
 # game/scripts/story_02/cardgame.rpy:626 #-#-# translate crowdin ev2_011_final_5631c1a3:
 msgid "[_Max_s_15_] Ой-ё-ёй!"
-msgstr ""
+msgstr "[_Max_s_15_] Oi-oi-oi!"
 
 # game/scripts/story_02/cardgame.rpy:630 #-#-# translate crowdin ev2_011_final_65a8ecf9:
 msgid "[_Kira_s_02_] Да расслабься, Макс, в v0.12 ещё не реализованы мои желания. Возможно, они появятся в следующей версии игры... [nointeract]"
-msgstr ""
+msgstr "[_Kira_s_02_] Dai, rilassati, Max, nella v0.12 i miei desideri non sono ancora implementati. Forse arriveranno nella prossima versione del gioco... [nointeract]"
 
 # §translate crowdin strings: #|#|# # game/scripts/story_02/cardgame.rpy:40
 msgid "{i}вернуться на веранду{/i}"
@@ -654,13 +654,13 @@ msgstr ""
 
 # game/scripts/story_02/cardgame.rpy:596
 msgid "Хм... Кое-кто мне обещал просвещение в плане поцелуев?"
-msgstr ""
+msgstr "Mmm... Qualcuno mi aveva promesso d'istruirmi quanto a baci?"
 
 # game/scripts/story_02/cardgame.rpy:607
 msgid "Давай играть в карты не прикрываясь?"
-msgstr ""
+msgstr "Giochiamo a carte senza scuse?"
 
 # game/scripts/story_02/cardgame.rpy:618
 msgid "Пока ничего. Хватит и того, что я тебя раздел!"
-msgstr ""
+msgstr "Per ora niente. Mi basta già averti spogliato!"
 
