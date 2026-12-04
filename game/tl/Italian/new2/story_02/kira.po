@@ -10,7 +10,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Italian\n"
 "Language: it_IT\n"
-"PO-Revision-Date: 2026-11-12 19:45\n"
+"PO-Revision-Date: 2026-12-04 10:14\n"
 
 # TODO: Translation updated at 2026-11-11 21:13 #|#|# # game/scripts/story_02/kira.rpy:12 #-#-# translate crowdin ev2_003_06ac2f3b:
 msgid "[_Ann_s_02_] Ну что, вот и дождались... Встречайте, к нам приехала тётя Кира!"
@@ -314,31 +314,31 @@ msgstr "[_Max_s_12_] Eh... Allora riposati. Buonanotte..."
 
 # game/scripts/story_02/kira.rpy:347 #-#-# translate crowdin ev2_008_e2a6dd96:
 msgid "[_Kira_s_03_] Приятно слышать. Сегодня я думала посмотреть ТВ перед сном. Хочешь со мной? [nointeract]"
-msgstr ""
+msgstr "[_Kira_s_03_] Mi fa piacere sentirlo. Stasera pensavo di guardare un po' la TV prima di dormire. Ti va di stare con me? [nointeract]"
 
 # game/scripts/story_02/kira.rpy:349 #-#-# translate crowdin ev2_008_59fb31df:
 msgid "[_Kira_s_02_] Тогда подожди меня ещё немного, я переоденусь и скоро приду."
-msgstr ""
+msgstr "[_Kira_s_02_] Allora aspettami ancora un po', mi cambio e arrivo subito."
 
 # game/scripts/story_02/kira.rpy:350 #-#-# translate crowdin ev2_008_18389a6f:
 msgid "[_Max_s_02_] Отлично! Я буду на диване..."
-msgstr ""
+msgstr "[_Max_s_02_] Perfetto! Sarò sul divano..."
 
 # game/scripts/story_02/kira.rpy:357 #-#-# translate crowdin ev2_008_6861cfa6:
 msgid "[_Kira_s_02_] Ну... Можно и в ванне понежиться. Только дай мне немного времени и потом заходи в ванную."
-msgstr ""
+msgstr "[_Kira_s_02_] Beh... Si può anche fare un bel bagno rilassante. Dammi solo un po' di tempo e poi entra in bagno."
 
 # game/scripts/story_02/kira.rpy:358 #-#-# translate crowdin ev2_008_57cc1c99:
 msgid "[_Max_s_01_] Ладно..."
-msgstr ""
+msgstr "[_Max_s_01_] Va bene..."
 
 # game/scripts/story_02/kira.rpy:363 #-#-# translate crowdin ev2_008_62b9e738:
 msgid "[_Kira_s_01_] Знаешь, я уже как-то настроилась отдохнуть именно у ТВ. Так что подожди меня на диване, я переоденусь и скоро приду."
-msgstr ""
+msgstr "[_Kira_s_01_] Sai, ormai mi ero messa nell'idea di rilassarmi proprio davanti alla TV. Quindi aspettami sul divano, mi cambio e arrivo subito."
 
 # game/scripts/story_02/kira.rpy:364 #-#-# translate crowdin ev2_008_57cc1c99_1:
 msgid "[_Max_s_01_] Ладно..."
-msgstr ""
+msgstr "[_Max_s_01_] Va bene..."
 
 # game/scripts/story_02/kira.rpy:369 #-#-# translate crowdin ev2_008_30d43410:
 msgid "[_Kira_s_03_] Рада знать. Сегодня я думала принять ванну перед сном. Хочешь со мной? [nointeract]"
@@ -350,7 +350,7 @@ msgstr ""
 
 # game/scripts/story_02/kira.rpy:372 #-#-# translate crowdin ev2_008_57cc1c99_2:
 msgid "[_Max_s_01_] Ладно..."
-msgstr ""
+msgstr "[_Max_s_01_] Va bene..."
 
 # game/scripts/story_02/kira.rpy:380 #-#-# translate crowdin ev2_008_2581d6c2:
 msgid "[_Kira_s_02_] Ну... Можно что-нибудь и посмотреть. Только подожди меня ещё немного, я переоденусь и скоро приду."
@@ -358,7 +358,7 @@ msgstr ""
 
 # game/scripts/story_02/kira.rpy:381 #-#-# translate crowdin ev2_008_18389a6f_1:
 msgid "[_Max_s_02_] Отлично! Я буду на диване..."
-msgstr ""
+msgstr "[_Max_s_02_] Perfetto! Sarò sul divano..."
 
 # game/scripts/story_02/kira.rpy:386 #-#-# translate crowdin ev2_008_7737e534:
 msgid "[_Kira_s_01_] Знаешь, я уже как-то настроилась понежиться в ванне. Так что дай мне немного времени и потом заходи в ванную."
@@ -366,7 +366,7 @@ msgstr ""
 
 # game/scripts/story_02/kira.rpy:387 #-#-# translate crowdin ev2_008_57cc1c99_3:
 msgid "[_Max_s_01_] Ладно..."
-msgstr ""
+msgstr "[_Max_s_01_] Va bene..."
 
 # game/scripts/story_02/kira.rpy:394 #-#-# translate crowdin ev2_008_start_tv_b8311bb2:
 msgid "[_tMax_s_04_] Ох уж тётя... Коллекция порнушки у неё, конечно, богатая. Можно хоть полночи выбирать, что включить..."
@@ -962,7 +962,7 @@ msgstr ""
 
 # game/scripts/story_02/kira.rpy:741 #-#-# translate crowdin ev2_018_18389a6f:
 msgid "[_Max_s_02_] Отлично! Я буду на диване..."
-msgstr ""
+msgstr "[_Max_s_02_] Perfetto! Sarò sul divano..."
 
 # game/scripts/story_02/kira.rpy:745 #-#-# translate crowdin ev2_018_1bcedba1:
 msgid "[_tMax_s_12_] Хм... Может, включить порнушку? Хотя, нет. Пусть лучше ничего не отвлекает от наставлений тёти Киры..."
