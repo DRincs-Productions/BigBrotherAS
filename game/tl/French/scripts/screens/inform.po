@@ -10,9 +10,9 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
-"PO-Revision-Date: 2026-07-04 14:10\n"
+"PO-Revision-Date: 2026-12-11 15:40\n"
 
-# TODO: Translation updated at 2026-07-03 17:21 #|#|# # §translate crowdin strings: #|#|# # game/scripts/screens/inform.rpy:28
+# TODO: Translation updated at 2026-11-29 18:28 #|#|# # §translate crowdin strings: #|#|# # game/scripts/screens/inform.rpy:28
 msgid "Персонажи"
 msgstr "Personnages"
 
@@ -128,31 +128,35 @@ msgstr ""
 msgid "Опыт применения навыка"
 msgstr "Expérience de la compétence"
 
-# game/scripts/screens/inform.rpy:500
+# game/scripts/screens/inform.rpy:319
+msgid "ИНТИМНЫЕ НАВЫКИ"
+msgstr ""
+
+# game/scripts/screens/inform.rpy:527
 msgid "ВИДЫ ОДЕЖДЫ"
 msgstr "LES TYPES DE VÊTEMENTS"
 
-# game/scripts/screens/inform.rpy:633
+# game/scripts/screens/inform.rpy:660
 msgid "В данный момент в инвентаре ничего нет"
 msgstr "Il n’y a rien dans l’inventaire pour le moment"
 
-# game/scripts/screens/inform.rpy:636
+# game/scripts/screens/inform.rpy:663
 msgid "Ни один предмет не выбран"
 msgstr "Aucun élément sélectionné"
 
-# game/scripts/screens/inform.rpy:644
+# game/scripts/screens/inform.rpy:671
 msgid "Не прочитана"
 msgstr "Non lu"
 
-# game/scripts/screens/inform.rpy:646
+# game/scripts/screens/inform.rpy:673
 msgid "Полностью изучена"
 msgstr "Pleinement explorée"
 
-# game/scripts/screens/inform.rpy:648
+# game/scripts/screens/inform.rpy:675
 msgid "Изучена на [percent]%"
 msgstr "Explorée sur [percent]%"
 
-# game/scripts/screens/inform.rpy:650
+# game/scripts/screens/inform.rpy:677
 msgid "Осталось [item.rest]/[item.count]"
 msgstr "Reste [item.rest]/[item.count]"
 
