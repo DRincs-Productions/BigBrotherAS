@@ -1,0 +1,425 @@
+msgid ""
+msgstr ""
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Crowdin-Project: big-brother-as\n"
+"X-Crowdin-Project-ID: 461654\n"
+"X-Crowdin-Language: pt-PT\n"
+"X-Crowdin-File: /[DRincs-Productions.BigBrotherAS] main/game/tl/crowdin/scripts/screens/screens.po\n"
+"X-Crowdin-File-ID: 9097\n"
+"Project-Id-Version: big-brother-as\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Portuguese\n"
+"Language: pt_PT\n"
+"PO-Revision-Date: 2026-12-11 19:08\n"
+
+# TODO: Translation updated at 2026-11-29 18:28 #|#|# # §translate crowdin strings: #|#|# # game/scripts/screens/screens.rpy:141
+msgid "У меня на счету $[mgg.money]!"
+msgstr ""
+
+# game/scripts/screens/screens.rpy:310
+msgid "{} ${}"
+msgstr ""
+
+# game/scripts/screens/screens.rpy:327
+msgid "[txt]\n"
+"{i}{color=[gui.accent_color]}{size=-5}([skill!tcl]. Шанс: [skill.percent]%){/size}{/color}{/i}"
+msgstr ""
+
+# game/scripts/screens/screens.rpy:489
+msgid "История"
+msgstr "História"
+
+# game/scripts/screens/screens.rpy:490
+msgid "Пропуск"
+msgstr "Passar"
+
+# game/scripts/screens/screens.rpy:491
+msgid "Авто"
+msgstr "Auto"
+
+# game/scripts/screens/screens.rpy:492
+msgid "Сохранить"
+msgstr "Salvar"
+
+# game/scripts/screens/screens.rpy:493
+msgid "Б.Сохр"
+msgstr "Sav.rápido"
+
+# game/scripts/screens/screens.rpy:494
+msgid "Б.Загр"
+msgstr "Car.rápido"
+
+# game/scripts/screens/screens.rpy:495
+msgid "Опции"
+msgstr "Opções"
+
+# game/scripts/screens/screens.rpy:563
+msgid "Загрузить"
+msgstr "Transferir"
+
+# game/scripts/screens/screens.rpy:566
+msgid "Настройки"
+msgstr "Configurações"
+
+# game/scripts/screens/screens.rpy:567
+msgid "Выход"
+msgstr "Terminar Sessão"
+
+# game/scripts/screens/screens.rpy:643
+msgid "Главное меню"
+msgstr "Menu principal"
+
+# game/scripts/screens/screens.rpy:659
+msgid "Завершить повтор"
+msgstr "Terminar repetição"
+
+# game/scripts/screens/screens.rpy:854
+msgid "{} страница"
+msgstr "{} página"
+
+# game/scripts/screens/screens.rpy:854
+msgid "Автосохранения"
+msgstr "Autosave"
+
+# game/scripts/screens/screens.rpy:854
+msgid "Быстрые сохранения"
+msgstr "Salvamento rápido"
+
+# game/scripts/screens/screens.rpy:901
+msgid "Глава {}"
+msgstr ""
+
+# game/scripts/screens/screens.rpy:901
+msgid "День [slot_dwtm[0]] [lw] [slot_dwtm[2]]"
+msgstr ""
+
+# game/scripts/screens/screens.rpy:913
+msgid "{#file_time}%a, %d %B %Y, %H:%M"
+msgstr ""
+
+# game/scripts/screens/screens.rpy:913
+msgid "Пустой слот"
+msgstr "Slot vazio"
+
+# game/scripts/screens/screens.rpy:968
+msgid "{#file_time}%A, %d %B %Y, %H:%M"
+msgstr ""
+
+# game/scripts/screens/screens.rpy:1002
+msgid "{#auto_page}А"
+msgstr "Auto"
+
+# game/scripts/screens/screens.rpy:1006
+msgid "{#quick_page}Б"
+msgstr "rápidas"
+
+# game/scripts/screens/screens.rpy:1027
+msgid "Загрузить Sync"
+msgstr "Descarregar o Sync"
+
+# game/scripts/screens/screens.rpy:1029
+msgid "Скачать Sync"
+msgstr "Descarregar o Sync"
+
+# game/scripts/screens/screens.rpy:1123
+msgid "ЯЗЫК"
+msgstr ""
+
+# game/scripts/screens/screens.rpy:1162
+msgid "ЭКРАН"
+msgstr ""
+
+# game/scripts/screens/screens.rpy:1165
+msgid "Режим экрана"
+msgstr "Modo de exibição"
+
+# game/scripts/screens/screens.rpy:1168
+msgid "Оконный"
+msgstr "Janela"
+
+# game/scripts/screens/screens.rpy:1171
+msgid "Полный"
+msgstr "Completo"
+
+# game/scripts/screens/screens.rpy:1174
+msgid "ГЕЙМПЛЕЙ"
+msgstr ""
+
+# game/scripts/screens/screens.rpy:1177
+msgid "Сторона отката"
+msgstr "Lado de reversão"
+
+# game/scripts/screens/screens.rpy:1180
+msgid "Отключено"
+msgstr "Desabilitado"
+
+# game/scripts/screens/screens.rpy:1183
+msgid "Левая"
+msgstr "Esquerda"
+
+# game/scripts/screens/screens.rpy:1186
+msgid "Правая"
+msgstr "Certo"
+
+# game/scripts/screens/screens.rpy:1188
+msgid "Пропускать"
+msgstr ""
+
+# game/scripts/screens/screens.rpy:1191
+msgid "Весь текст"
+msgstr ""
+
+# game/scripts/screens/screens.rpy:1194
+msgid "После выбора"
+msgstr ""
+
+# game/scripts/screens/screens.rpy:1197
+msgid "Переходы"
+msgstr "Transições"
+
+# game/scripts/screens/screens.rpy:1199
+msgid "Скорость текста"
+msgstr "Velocidade do texto"
+
+# game/scripts/screens/screens.rpy:1202
+msgid "Скорость авточтения"
+msgstr "Velocidade de leitura automática"
+
+# game/scripts/screens/screens.rpy:1206
+msgid "Размер шрифта"
+msgstr ""
+
+# game/scripts/screens/screens.rpy:1209
+msgid "Мелкий"
+msgstr ""
+
+# game/scripts/screens/screens.rpy:1212
+msgid "Средний"
+msgstr ""
+
+# game/scripts/screens/screens.rpy:1215
+msgid "Крупный"
+msgstr ""
+
+# game/scripts/screens/screens.rpy:1219
+msgid "Масштаб элементов интерфейса: [scale]%"
+msgstr ""
+
+# game/scripts/screens/screens.rpy:1224
+msgid "Прозрачность текстового окна: [opacity:.0f]%"
+msgstr ""
+
+# game/scripts/screens/screens.rpy:1230
+msgid "АУДИО"
+msgstr ""
+
+# game/scripts/screens/screens.rpy:1233
+msgid "Громкость музыки"
+msgstr "Volume da música"
+
+# game/scripts/screens/screens.rpy:1237
+msgid "Громкость окружения"
+msgstr "Volume envolvente"
+
+# game/scripts/screens/screens.rpy:1241
+msgid "Громкость звуков"
+msgstr "Volume do som"
+
+# game/scripts/screens/screens.rpy:1244
+msgid "Тест"
+msgstr "Teste"
+
+# game/scripts/screens/screens.rpy:1254
+msgid "Без звука"
+msgstr "Sem som"
+
+# game/scripts/screens/screens.rpy:1258
+msgid "Детальная настройка музыки"
+msgstr ""
+
+# game/scripts/screens/screens.rpy:1263
+msgid "ДРУГОЕ"
+msgstr "OUTROS"
+
+# game/scripts/screens/screens.rpy:1267
+msgid "Запрашивать имя сохранения"
+msgstr ""
+
+# game/scripts/screens/screens.rpy:1268
+msgid "Отображать все задания"
+msgstr "Mostrar todas as tarefas"
+
+# game/scripts/screens/screens.rpy:1281
+msgid "Активировать чит-меню"
+msgstr "Ativar menu de truques"
+
+# game/scripts/screens/screens.rpy:1417
+msgid "История диалогов пуста."
+msgstr "O histórico de diálogos está vazio."
+
+# game/scripts/screens/screens.rpy:1470
+msgid "Помощь"
+msgstr "Ajuda"
+
+# game/scripts/screens/screens.rpy:1479
+msgid "Клавиатура"
+msgstr "Teclado"
+
+# game/scripts/screens/screens.rpy:1480
+msgid "Мышь"
+msgstr "Mouse"
+
+# game/scripts/screens/screens.rpy:1483
+msgid "Геймпад"
+msgstr "Controle"
+
+# game/scripts/screens/screens.rpy:1496
+msgid "Enter"
+msgstr "Entrar"
+
+# game/scripts/screens/screens.rpy:1497
+msgid "Прохождение диалогов, активация интерфейса."
+msgstr "Passagem de diálogos, ativação da interface."
+
+# game/scripts/screens/screens.rpy:1500
+msgid "Пробел"
+msgstr "Espaço"
+
+# game/scripts/screens/screens.rpy:1501
+msgid "Прохождение диалогов без возможности делать выбор."
+msgstr "Passar pelos diálogos sem ser capaz de fazer escolhas."
+
+# game/scripts/screens/screens.rpy:1504
+msgid "Стрелки"
+msgstr "Setas"
+
+# game/scripts/screens/screens.rpy:1505
+msgid "Навигация по интерфейсу."
+msgstr "Navegação da interface."
+
+# game/scripts/screens/screens.rpy:1508
+msgid "Esc"
+msgstr "Esc"
+
+# game/scripts/screens/screens.rpy:1509
+msgid "Вход в игровое меню."
+msgstr "Entrar no menu do jogo."
+
+# game/scripts/screens/screens.rpy:1512
+msgid "Ctrl"
+msgstr "Ctrl"
+
+# game/scripts/screens/screens.rpy:1513
+msgid "Пропускает диалоги, пока зажат."
+msgstr "Salta os diálogos, desde que esteja abarrotado de diálogos."
+
+# game/scripts/screens/screens.rpy:1516
+msgid "Tab"
+msgstr "Tab"
+
+# game/scripts/screens/screens.rpy:1517
+msgid "Включает режим пропуска."
+msgstr "Ativa o modo de salto."
+
+# game/scripts/screens/screens.rpy:1520
+msgid "Page Up"
+msgstr "Página para cima"
+
+# game/scripts/screens/screens.rpy:1521
+msgid "Откат назад по сюжету игры."
+msgstr "Role para trás no enredo do jogo."
+
+# game/scripts/screens/screens.rpy:1524
+msgid "Page Down"
+msgstr "Página para baixo"
+
+# game/scripts/screens/screens.rpy:1525
+msgid "Откатывает предыдущее действие вперёд."
+msgstr "Rola a ação anterior para frente."
+
+# game/scripts/screens/screens.rpy:1529
+msgid "Скрывает интерфейс пользователя."
+msgstr "Oculta a interface do utilizador."
+
+# game/scripts/screens/screens.rpy:1533
+msgid "Делает снимок экрана."
+msgstr "Faz uma captura de tela."
+
+# game/scripts/screens/screens.rpy:1537
+msgid "Включает поддерживаемый {a=https://www.renpy.org/l/voicing}синтезатор речи{/a}."
+msgstr "Inclui suporte para {a=https://www.renpy.org/l/voicing}sintetizador de voz{/a}."
+
+# game/scripts/screens/screens.rpy:1541
+msgid "Открывает меню специальных возможностей."
+msgstr "Abre o menu de acessibilidade."
+
+# game/scripts/screens/screens.rpy:1547
+msgid "Левый клик"
+msgstr "Clique esquerdo"
+
+# game/scripts/screens/screens.rpy:1551
+msgid "Клик колёсиком"
+msgstr "Clique na roda"
+
+# game/scripts/screens/screens.rpy:1555
+msgid "Правый клик"
+msgstr "Clique direito"
+
+# game/scripts/screens/screens.rpy:1559
+msgid "Колёсико вверх\n"
+"Клик на сторону отката"
+msgstr "Rodar para cima\n"
+"Clique para rodar para trás"
+
+# game/scripts/screens/screens.rpy:1563
+msgid "Колёсико вниз"
+msgstr "Roda para baixo"
+
+# game/scripts/screens/screens.rpy:1570
+msgid "Правый триггер\n"
+"A/Нижняя кнопка"
+msgstr "Gatilho direito\n"
+"A/botão inferior"
+
+# game/scripts/screens/screens.rpy:1574
+msgid "Левый Триггер\n"
+"Левый Бампер"
+msgstr "Gatilho esquerdo\n"
+"Para-choques Esquerdo"
+
+# game/scripts/screens/screens.rpy:1578
+msgid "Правый бампер"
+msgstr "Para-choques direito"
+
+# game/scripts/screens/screens.rpy:1583
+msgid "Крестовина, Стики"
+msgstr "Крестовина, Стики"
+
+# game/scripts/screens/screens.rpy:1587
+msgid "Start, Guide"
+msgstr "Início, Guia"
+
+# game/scripts/screens/screens.rpy:1591
+msgid "Y/Верхняя кнопка"
+msgstr "Y/Botão de cima"
+
+# game/scripts/screens/screens.rpy:1594
+msgid "Калибровка"
+msgstr "Calibração"
+
+# game/scripts/screens/screens.rpy:1659
+msgid "Да"
+msgstr "Sim"
+
+# game/scripts/screens/screens.rpy:1662
+msgid "Нет"
+msgstr "Não"
+
+# game/scripts/screens/screens.rpy:1729
+msgid "Пропускаю"
+msgstr "Eu sinto falta de"
+
+# game/scripts/screens/screens.rpy:1956
+msgid "Меню"
+msgstr "Menu"
+
