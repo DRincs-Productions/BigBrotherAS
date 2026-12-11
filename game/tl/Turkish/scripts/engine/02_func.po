@@ -10,33 +10,41 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Turkish\n"
 "Language: tr_TR\n"
-"PO-Revision-Date: 2026-07-04 14:09\n"
+"PO-Revision-Date: 2026-12-11 15:48\n"
 
-# TODO: Translation updated at 2026-07-03 17:21 #|#|# # §translate crowdin strings: #|#|# # game/scripts/engine/02_func.rpy:486
+# TODO: Translation updated at 2026-11-29 18:28 #|#|# # §translate crowdin strings: #|#|# # game/scripts/engine/02_func.rpy:496
 msgid "Скрытность"
 msgstr "Gizlilik"
 
-# game/scripts/engine/02_func.rpy:487
+# game/scripts/engine/02_func.rpy:497
 msgid "Убеждение"
 msgstr "Inanç"
 
-# game/scripts/engine/02_func.rpy:488
+# game/scripts/engine/02_func.rpy:498
 msgid "Массаж"
 msgstr ""
 
-# game/scripts/engine/02_func.rpy:496
+# game/scripts/engine/02_func.rpy:501
+msgid "Поцелуи"
+msgstr ""
+
+# game/scripts/engine/02_func.rpy:502
+msgid "Выносливость"
+msgstr ""
+
+# game/scripts/engine/02_func.rpy:510
 msgid "Настроение {char_name}"
 msgstr "Ruh hali {char_name}"
 
-# game/scripts/engine/02_func.rpy:496
+# game/scripts/engine/02_func.rpy:510
 msgid "мамы"
 msgstr "anneler"
 
-# game/scripts/engine/02_func.rpy:1043
+# game/scripts/engine/02_func.rpy:1061
 msgid "Галерея снов обновлена!"
 msgstr "Rüya galerisi güncellendi!"
 
-# game/scripts/engine/02_func.rpy:1058
+# game/scripts/engine/02_func.rpy:1076
 msgid "Галерея дополнений обновлена!"
 msgstr "Eklentiler galerisi güncellendi!"
 
