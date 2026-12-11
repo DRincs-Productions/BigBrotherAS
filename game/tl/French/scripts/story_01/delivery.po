@@ -10,9 +10,9 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
-"PO-Revision-Date: 2026-07-04 14:10\n"
+"PO-Revision-Date: 2026-12-11 15:40\n"
 
-# TODO: Translation updated at 2026-07-03 17:20 #|#|# # game/scripts/story_01/delivery.rpy:32 #-#-# translate crowdin ev_delivery_eb6a6385:
+# TODO: Translation updated at 2026-11-29 18:28 #|#|# # game/scripts/story_01/delivery.rpy:32 #-#-# translate crowdin ev_delivery_eb6a6385:
 msgid "[_tMax_s_11_] Звонок в ворота! Похоже, к нам кто-то приехал..."
 msgstr "[_tMax_s_11_] La cloche de la porte ! On dirait que quelqu'un est venu nous voir..."
 
@@ -20,7 +20,7 @@ msgstr "[_tMax_s_11_] La cloche de la porte ! On dirait que quelqu'un est venu n
 msgid "[_tMax_s_03_] Отлично! Привезли то, что я заказывал. Это [txt]."
 msgstr "[_tMax_s_03_] Très bien ! Ils ont apporté ce que j'avais commandé. C'est [txt]."
 
-# §translate crowdin strings: #|#|# # game/scripts/story_01/delivery.rpy:74
+# §translate crowdin strings: #|#|# # game/scripts/story_01/delivery.rpy:87
 msgid "Заказанные товары доставлены"
 msgstr ""
 
