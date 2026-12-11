@@ -1,0 +1,86 @@
+msgid ""
+msgstr ""
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Crowdin-Project: big-brother-as\n"
+"X-Crowdin-Project-ID: 461654\n"
+"X-Crowdin-Language: fr\n"
+"X-Crowdin-File: /[DRincs-Productions.BigBrotherAS] main/game/tl/crowdin/scripts/story_02/dinners.po\n"
+"X-Crowdin-File-ID: 15337\n"
+"Project-Id-Version: big-brother-as\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: French\n"
+"Language: fr_FR\n"
+"PO-Revision-Date: 2026-12-11 15:42\n"
+
+# TODO: Translation updated at 2026-11-29 18:28 #|#|# # game/scripts/story_02/dinners.rpy:28 #-#-# translate crowdin ev2_012_24ac51ec:
+msgid "[_Ann_s_01_] Всем приятного аппетита! Алиса столько всего наготовила сегодня, умничка. Давайте ужинать..."
+msgstr "[_Ann_s_01_] Bon appétit à tous ! Alice a beaucoup cuisiné aujourd'hui, bonne fille. Dînons ensemble."
+
+# game/scripts/story_02/dinners.rpy:31 #-#-# translate crowdin ev2_012_0be98adf:
+msgid "[_Alice_s_01_] Ага, я такая! Приятного аппетита..."
+msgstr "[_Alice_s_01_] Oui, je le suis ! Bon appétit..."
+
+# game/scripts/story_02/dinners.rpy:32 #-#-# translate crowdin ev2_012_011f98c8:
+msgid "[_Lisa_s_01_] Спасибо, Алиса! Приятного аппетита..."
+msgstr "[_Lisa_s_01_] Merci, Alice ! Enjoy...."
+
+# game/scripts/story_02/dinners.rpy:34 #-#-# translate crowdin ev2_012_aebd6acb:
+msgid "[_Ann_s_03_] Пока я сегодня была на работе, мне позвонила Кира и сказала, что приедет рано утром. Так что, ложитесь пораньше спать, чтобы не выглядеть сонными к её приезду."
+msgstr ""
+
+# game/scripts/story_02/dinners.rpy:35 #-#-# translate crowdin ev2_012_abdc9552:
+msgid "[_Lisa_s_03_] Ой, как здорово, мам! Ты уже думала, где мы её разместим?"
+msgstr ""
+
+# game/scripts/story_02/dinners.rpy:36 #-#-# translate crowdin ev2_012_f96e0b4d:
+msgid "[_Ann_s_11_] Хм... Хороший вопрос, Лиза! Я как-то об этом не подумала. Может быть, она поспит на кровати Макса в вашей комнате, а он в гостиной как-нибудь?"
+msgstr ""
+
+# game/scripts/story_02/dinners.rpy:37 #-#-# translate crowdin ev2_012_71720e20:
+msgid "[_Max_s_12_] Эй! В смысле, как-нибудь? А если она надолго к нам?"
+msgstr ""
+
+# game/scripts/story_02/dinners.rpy:38 #-#-# translate crowdin ev2_012_bb4dc512:
+msgid "[_Ann_s_02_] Ну... Может всё останется, как есть, а она будет спать в гостиной. Посмотрим, что она скажет..."
+msgstr ""
+
+# game/scripts/story_02/dinners.rpy:39 #-#-# translate crowdin ev2_012_5823f842:
+msgid "[_Alice_s_02_] Мне кажется, в гостиной ей будет лучше всего. Мы же все знаем, какой хаос она может с собой приносить, особенно если выпьет. А на первом этаже как раз никого, все наверху."
+msgstr ""
+
+# game/scripts/story_02/dinners.rpy:40 #-#-# translate crowdin ev2_012_de66f38c:
+msgid "[_Ann_s_12_] Только я переживаю, что ты начнёшь её с собой по клубам таскать. Не хватало нам тут ещё двух пьяных девиц, которые будут возвращаться посреди ночи и шуметь..."
+msgstr ""
+
+# game/scripts/story_02/dinners.rpy:41 #-#-# translate crowdin ev2_012_2462c75d:
+msgid "[_Lisa_s_02_] Ладно ещё с пьяной тётей Кирой мы знаем, чего примерно ожидать, а вот с Алисой я такое однажды видела..."
+msgstr ""
+
+# game/scripts/story_02/dinners.rpy:42 #-#-# translate crowdin ev2_012_45001994:
+msgid "[_Alice_s_14_] Лиза! Ну-ка тихо..."
+msgstr ""
+
+# game/scripts/story_02/dinners.rpy:43 #-#-# translate crowdin ev2_012_dd20b94a:
+msgid "[_Max_s_11_] Так, так, так... И что там было?"
+msgstr ""
+
+# game/scripts/story_02/dinners.rpy:44 #-#-# translate crowdin ev2_012_88f954da:
+msgid "[_Ann_s_10_] Да, Лиза, что это там ты такое видела?"
+msgstr ""
+
+# game/scripts/story_02/dinners.rpy:45 #-#-# translate crowdin ev2_012_da9afaa8:
+msgid "[_Lisa_s_11_] Ой, да так... Просто нелепый момент был и всё. Ничего такого..."
+msgstr ""
+
+# game/scripts/story_02/dinners.rpy:46 #-#-# translate crowdin ev2_012_c71d2189:
+msgid "[_Ann_s_01_] Нелепый, значит? Хорошо, так уж и быть, поверим... Ладно, спасибо дети за ужин и компанию. Пойду я отдыхать..."
+msgstr ""
+
+# game/scripts/story_02/dinners.rpy:47 #-#-# translate crowdin ev2_012_31296352:
+msgid "[_Max_s_01_] Давай, мам."
+msgstr ""
+
+# game/scripts/story_02/dinners.rpy:53 #-#-# translate crowdin ev2_012_838cfe11:
+msgid "[_tMax_s_13_] Хм... Интересно, что это за секретик такой у Алисы имеется насчёт алкоголя? Надо бы поговорить об этом с Лизой..."
+msgstr ""
+
