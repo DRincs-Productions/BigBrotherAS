@@ -10,9 +10,9 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Portuguese\n"
 "Language: pt_PT\n"
-"PO-Revision-Date: 2026-07-04 14:08\n"
+"PO-Revision-Date: 2026-12-11 19:10\n"
 
-# TODO: Translation updated at 2026-07-03 17:21 #|#|# # game/scripts/story_01/party_girl.rpy:14 #-#-# translate crowdin ev_147_056d8b95:
+# TODO: Translation updated at 2026-11-29 18:28 #|#|# # game/scripts/story_01/party_girl.rpy:14 #-#-# translate crowdin ev_147_056d8b95:
 msgid "[_Alice_s_02_] Маленькое и чёрное, Макс."
 msgstr ""
 
@@ -323,39 +323,39 @@ msgstr ""
 msgid "[_tMax_s_11_] Сейчас Алиса должна собираться в ночной клуб... [nointeract]"
 msgstr ""
 
-# game/scripts/story_01/party_girl.rpy:280 #-#-# translate crowdin ev_149_0bdcccc9:
+# game/scripts/story_01/party_girl.rpy:282 #-#-# translate crowdin ev_149_0bdcccc9:
 msgid "[_Alice_s_11_] Опять ты! Совсем что ли обнаглел, извращенец? Я отправляюсь в клуб, так что говори быстрее, что хотел... [nointeract]"
 msgstr ""
 
-# game/scripts/story_01/party_girl.rpy:283 #-#-# translate crowdin ev_149_8839831a:
+# game/scripts/story_01/party_girl.rpy:285 #-#-# translate crowdin ev_149_8839831a:
 msgid "[_Alice_s_16_] Вот как будто ты не знаешь, что без! И доказывать это я не собираюсь, ты уже видел всё что можно и нельзя!"
 msgstr ""
 
-# game/scripts/story_01/party_girl.rpy:284 #-#-# translate crowdin ev_149_e0480c63:
+# game/scripts/story_01/party_girl.rpy:286 #-#-# translate crowdin ev_149_e0480c63:
 msgid "[_Max_s_01_] Ну, тогда хорошего тебе вечера..."
 msgstr ""
 
-# game/scripts/story_01/party_girl.rpy:293 #-#-# translate crowdin ev_149_f964e034:
+# game/scripts/story_01/party_girl.rpy:295 #-#-# translate crowdin ev_149_f964e034:
 msgid "[_Alice_s_02_] И что это ты тут нарисовался, Макс? Я отправляюсь в клуб, так что говори быстрее, что хотел... [nointeract]"
 msgstr ""
 
-# game/scripts/story_01/party_girl.rpy:299 #-#-# translate crowdin ev_149_bf74a2c6:
+# game/scripts/story_01/party_girl.rpy:301 #-#-# translate crowdin ev_149_bf74a2c6:
 msgid "[_Alice_s_11_] Серьёзно?! Ну, облажалась я один раз и что, каждый раз теперь будешь с этим приставать?"
 msgstr ""
 
-# game/scripts/story_01/party_girl.rpy:300 #-#-# translate crowdin ev_149_1a35d62c:
+# game/scripts/story_01/party_girl.rpy:302 #-#-# translate crowdin ev_149_1a35d62c:
 msgid "[_Max_s_02_] А ты докажи и я сразу же отстану."
 msgstr ""
 
-# game/scripts/story_01/party_girl.rpy:304 #-#-# translate crowdin ev_149_e6839689:
+# game/scripts/story_01/party_girl.rpy:306 #-#-# translate crowdin ev_149_e6839689:
 msgid "[_Alice_s_12_] Да пожалуйста, смотри... Никаких трусиков на мне нет. И не говори, что этого мало!"
 msgstr ""
 
-# game/scripts/story_01/party_girl.rpy:305 #-#-# translate crowdin ev_149_0f3a4148:
+# game/scripts/story_01/party_girl.rpy:307 #-#-# translate crowdin ev_149_0f3a4148:
 msgid "[_Max_s_04_] Теперь я спокоен, а попка у тебя просто супер, Алиса! Хорошего тебе вечера..."
 msgstr ""
 
-# game/scripts/story_01/party_girl.rpy:313 #-#-# translate crowdin ev_149_85095d10:
+# game/scripts/story_01/party_girl.rpy:315 #-#-# translate crowdin ev_149_85095d10:
 msgid "[_Alice_s_01_] Приятно слышать... И не вздумай шариться в комнате, пока меня нет..."
 msgstr ""
 
@@ -371,11 +371,11 @@ msgstr ""
 msgid "{i}оплатить покупку ($599) и подождать Алису{/i}"
 msgstr ""
 
-# game/scripts/story_01/party_girl.rpy:282
+# game/scripts/story_01/party_girl.rpy:284
 msgid "Ты же без трусиков?"
 msgstr ""
 
-# game/scripts/story_01/party_girl.rpy:286
+# game/scripts/story_01/party_girl.rpy:288
 msgid "Шикарно выглядишь! Хорошего тебе вечера..."
 msgstr ""
 
