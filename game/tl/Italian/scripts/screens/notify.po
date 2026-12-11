@@ -1,19 +1,23 @@
 msgid ""
 msgstr ""
-"Нужно завершить следующие задания:\n"
+"Возбуждение {char_name}: {excitement}%\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Crowdin-Project: big-brother-as\n"
 "X-Crowdin-Project-ID: 461654\n"
 "X-Crowdin-Language: it\n"
 "X-Crowdin-File: /[DRincs-Productions.BigBrotherAS] main/game/tl/crowdin/scripts/screens/notify.po\n"
-"X-Crowdin-File-ID: 9095\n"
+"X-Crowdin-File-ID: 15331\n"
 "Project-Id-Version: big-brother-as\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Italian\n"
 "Language: it_IT\n"
-"PO-Revision-Date: 2025-07-29 08:38\n"
+"PO-Revision-Date: 2026-12-11 19:07\n"
 
-# TODO: Translation updated at 2025-07-27 23:15 #|#|# # §translate crowdin strings: #|#|# # game/scripts/screens/notify.rpy:36
-msgid "Нужно завершить следующие задания:"
-msgstr "Bisogna completare i seguenti compiti:"
+# TODO: Translation updated at 2026-11-29 18:28 #|#|# # §translate crowdin strings: #|#|# # game/scripts/screens/notify.rpy:68
+msgid "Возбуждение {char_name}: {excitement}%"
+msgstr ""
+
+# game/scripts/screens/notify.rpy:85
+msgid "Возбуждение Макса: {excitement}%"
+msgstr ""
 
