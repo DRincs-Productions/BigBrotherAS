@@ -10,9 +10,9 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Turkish\n"
 "Language: tr_TR\n"
-"PO-Revision-Date: 2026-07-04 14:13\n"
+"PO-Revision-Date: 2026-12-11 15:49\n"
 
-# TODO: Translation updated at 2026-07-03 17:21 #|#|# # game/scripts/story_01/fantasy.rpy:8 #-#-# translate crowdin ev_099_42c5624b:
+# TODO: Translation updated at 2026-11-29 18:28 #|#|# # game/scripts/story_01/fantasy.rpy:8 #-#-# translate crowdin ev_099_42c5624b:
 msgid "[_tMax_s_01_] Ну, что... Самое время немного погонять лысого. Кто же из девочек сможет мне с этим помочь? [nointeract]"
 msgstr "[Pekala. Küçük bir kel adam kovalamacası yapmamızın zamanı gelmişti. Kızlardan hangisi bana bu konuda yardım edebilir? [nointeract]"
 
@@ -292,9 +292,9 @@ msgstr "[_Max_s_11_] Kontrol edilecek çok şey var... Bu süreçte sıkılmamam
 msgid "[_Lisa_s_11_] Нууу... Смотря, как? Я бы могла что-нибудь сделать для тебя, пока ты разбираешься с моей домашней работой... [nointeract]"
 msgstr "[Şey... Bu nasıl? Sen benim ödevimi hallederken ben de senin için bir şeyler yapabilirim... [nointeract]"
 
-# game/scripts/story_01/fantasy.rpy:356 #-#-# translate crowdin ev_099_lisa_doing_homework_2eb0d1f7:
-msgid "[_Lisa_s_02_] Это можно... Я постараюсь делать это легонько и нежно, чтобы не слишком тебя отвлекать. Смотрю, ты уже во всю приободрился!"
-msgstr "[Sorun yok. Dikkatinizi çok fazla dağıtmamak için bunu hafif ve nazik bir şekilde yapmaya çalışacağım. Şimdiden neşelendiğini görüyorum!"
+# game/scripts/story_01/fantasy.rpy:356 #-#-# translate crowdin ev_099_lisa_doing_homework_1dece79a:
+msgid "[_Lisa_s_02_] Это можно... Я постараюсь делать это легонько и нежно, чтобы не слишком тебя отвлекать. Смотрю, ты уже вовсю приободрился!"
+msgstr ""
 
 # game/scripts/story_01/fantasy.rpy:357 #-#-# translate crowdin ev_099_lisa_doing_homework_83eed4de:
 msgid "[_Max_s_04_] Легонько - это как раз то, что нужно. Ты всё делаешь правильно..."
