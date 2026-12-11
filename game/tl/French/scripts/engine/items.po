@@ -10,9 +10,9 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
-"PO-Revision-Date: 2026-07-04 14:09\n"
+"PO-Revision-Date: 2026-12-11 15:40\n"
 
-# TODO: Translation updated at 2026-07-03 17:21 #|#|# # §translate crowdin strings: #|#|# # game/scripts/engine/items.rpy:238
+# TODO: Translation updated at 2026-11-29 18:28 #|#|# # §translate crowdin strings: #|#|# # game/scripts/engine/items.rpy:238
 msgid "Одежда"
 msgstr "Vêtements"
 
@@ -151,4 +151,20 @@ msgstr "Robe de chambre en soie"
 # game/scripts/engine/items.rpy:249
 msgid "Короткий, лёгкий, почти шёлковый халат высшего качества."
 msgstr "Une robe de chambre courte et légère, presque en soie, de la meilleure qualité."
+
+# game/scripts/engine/items.rpy:249
+msgid "Конфеты с ликёром"
+msgstr ""
+
+# game/scripts/engine/items.rpy:249
+msgid "Шоколадные конфеты с ликёром. Уникальные ароматизаторы скрывают вкус алкоголя. Отлично поднимают настроение. Очень крепкие."
+msgstr "Chocolats à la liqueur. Des saveurs uniques cachent le goût de l’alcool. Remonte parfaitement le moral. Très fort."
+
+# game/scripts/engine/items.rpy:249
+msgid "«Любящая Руби»"
+msgstr ""
+
+# game/scripts/engine/items.rpy:249
+msgid "Роман о запретной любви между секретаршей и её начальником, полный любви, страсти, эмоций и... мистики."
+msgstr "Un roman sur l’amour interdit entre une secrétaire et son patron, plein d’amour, de passion, d’émotions et... Mysticisme."
 
