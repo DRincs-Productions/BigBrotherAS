@@ -10,9 +10,9 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Italian\n"
 "Language: it_IT\n"
-"PO-Revision-Date: 2026-07-05 04:33\n"
+"PO-Revision-Date: 2026-12-11 15:47\n"
 
-# TODO: Translation updated at 2026-07-03 17:21 #|#|# # §translate crowdin strings: #|#|# # game/scripts/engine/clothing.rpy:885
+# TODO: Translation updated at 2026-11-29 18:28 #|#|# # §translate crowdin strings: #|#|# # game/scripts/engine/clothing.rpy:885
 msgid "Галерея переодеваний обновлена!"
 msgstr "La galleria dei cambi d’abito è stata aggiornata!"
 
@@ -323,10 +323,6 @@ msgstr "La biancheria da casa scivolava giù dall'alto (rossa)"
 # game/scripts/engine/clothing.rpy:1083
 msgid "Шортики от домашнего белья (красные)"
 msgstr "Pantaloncini da casa (rossi)"
-
-# game/scripts/engine/clothing.rpy:1083
-msgid "Монокини, съехавшее сверху"
-msgstr "Monokini che scivola giù dalla parte superiore"
 
 # game/scripts/engine/clothing.rpy:1083
 msgid "Съехавшие трусики (чёрные)"
