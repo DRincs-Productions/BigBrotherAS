@@ -10,69 +10,81 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: Greek\n"
 "Language: el_GR\n"
-"PO-Revision-Date: 2026-07-04 14:10\n"
+"PO-Revision-Date: 2026-12-11 15:45\n"
 
-# TODO: Translation updated at 2026-07-03 17:21 #|#|# # §translate crowdin strings: #|#|# # game/scripts/screens/diary.rpy:24
+# TODO: Translation updated at 2026-11-29 18:28 #|#|# # §translate crowdin strings: #|#|# # game/scripts/screens/diary.rpy:24
 msgid "Задания"
 msgstr ""
 
-# game/scripts/screens/diary.rpy:27
+# game/scripts/screens/diary.rpy:28
 msgid "Заметки"
 msgstr ""
 
-# game/scripts/screens/diary.rpy:60
+# game/scripts/screens/diary.rpy:61
 msgid "ТЕКУЩИЕ"
 msgstr ""
 
-# game/scripts/screens/diary.rpy:67
+# game/scripts/screens/diary.rpy:68
 msgid "ВЫПОЛНЕННЫЕ"
 msgstr ""
 
-# game/scripts/screens/diary.rpy:75
+# game/scripts/screens/diary.rpy:76
 msgid "ПРОВАЛЕННЫЕ"
 msgstr ""
 
-# game/scripts/screens/diary.rpy:88
+# game/scripts/screens/diary.rpy:89
 msgid "ВСЕ"
 msgstr ""
 
-# game/scripts/screens/diary.rpy:164
+# game/scripts/screens/diary.rpy:165
 msgid "Сейчас здесь нет заданий"
 msgstr ""
 
-# game/scripts/screens/diary.rpy:215
+# game/scripts/screens/diary.rpy:216
 msgid "ПОСЛЕДСТВИЯ:"
 msgstr ""
 
-# game/scripts/screens/diary.rpy:229
+# game/scripts/screens/diary.rpy:230
 msgid "Завершите задание, чтобы получить награду..."
 msgstr ""
 
-# game/scripts/screens/diary.rpy:231
+# game/scripts/screens/diary.rpy:232
 msgid "Нужно приблизиться к завершению задания, чтобы узнать о награде..."
 msgstr ""
 
-# game/scripts/screens/diary.rpy:234
+# game/scripts/screens/diary.rpy:235
 msgid "НАГРАДА:"
 msgstr ""
 
-# game/scripts/screens/diary.rpy:386
+# game/scripts/screens/diary.rpy:387
 msgid "МОЯ СТАРШАЯ СЕСТРЁНКА"
 msgstr ""
 
-# game/scripts/screens/diary.rpy:394
+# game/scripts/screens/diary.rpy:395
 msgid "МОЯ МАМА"
 msgstr "Η ΜΑΜΑ ΜΟΥ"
 
-# game/scripts/screens/diary.rpy:401
+# game/scripts/screens/diary.rpy:402
 msgid "МОЯ МЛАДШАЯ СЕСТРЁНКА"
 msgstr ""
 
-# game/scripts/screens/diary.rpy:410
+# game/scripts/screens/diary.rpy:411
 msgid "АДВОКАТ"
 msgstr ""
 
-# game/scripts/screens/diary.rpy:428
+# game/scripts/screens/diary.rpy:418
+msgid "МОЯ ТЁТЯ"
+msgstr ""
+
+# game/scripts/screens/diary.rpy:436
 msgid "НАШИ ВЗАИМООТНОШЕНИЯ:"
+msgstr ""
+
+# game/scripts/screens/diary.rpy:446
+msgid "Как и у всех, у нас порой случаются конфликты, которые могут сильно ограничить наши взаимодействия. Да и все договорённости с Алисой тоже летят к чёрту."
+msgstr ""
+
+# game/scripts/screens/diary.rpy:447
+msgid "По крайней мере, пока я всё не исправлю..."
 msgstr ""
 
