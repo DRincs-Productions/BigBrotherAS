@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-07-03 17:21
+﻿# TODO: Translation updated at 2026-11-29 18:28
 
 translate crowdin strings:
 
@@ -65,6 +65,10 @@ translate crowdin strings:
     # game/scripts/engine/08_custom_music.rpy:575
     old "События Мии"
     new "События Мии"
+
+    # game/scripts/engine/08_custom_music.rpy:575
+    old "События Киры"
+    new "События Киры"
 
     # game/scripts/engine/08_custom_music.rpy:575
     old "Отдельные события"

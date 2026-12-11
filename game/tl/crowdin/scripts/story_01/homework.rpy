@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-07-03 17:21
+﻿# TODO: Translation updated at 2026-11-29 18:28
 
 # game/scripts/story_01/homework.rpy:9
 translate crowdin ev_034_38a2b149:
@@ -654,751 +654,751 @@ translate crowdin ev_079_51e8a290:
     # tMax 11 "А дальше уже пройдусь по всему второму этажу..."
     tMax 11 "А дальше уже пройдусь по всему второму этажу..."
 
-# game/scripts/story_01/homework.rpy:478
+# game/scripts/story_01/homework.rpy:477
 translate crowdin ev_079_4bf58596:
 
     # tMax 03 "Хотя бы Алиса не завывала наперебой с пылесосом о том, как я не вовремя это делаю. Теперь можно и на первый этаж спускаться..."
     tMax 03 "Хотя бы Алиса не завывала наперебой с пылесосом о том, как я не вовремя это делаю. Теперь можно и на первый этаж спускаться..."
 
-# game/scripts/story_01/homework.rpy:484
+# game/scripts/story_01/homework.rpy:483
 translate crowdin ev_079_5a1b785a:
 
     # tMax 12 "Фух... Какая же у нас огромная гостиная! Она по площади, наверно, как весь второй этаж..." nointeract
     tMax 12 "Фух... Какая же у нас огромная гостиная! Она по площади, наверно, как весь второй этаж..." nointeract
 
-# game/scripts/story_01/homework.rpy:494
+# game/scripts/story_01/homework.rpy:493
 translate crowdin ev_079_5a1b785a_1:
 
     # tMax 12 "Фух... Какая же у нас огромная гостиная! Она по площади, наверно, как весь второй этаж..." nointeract
     tMax 12 "Фух... Какая же у нас огромная гостиная! Она по площади, наверно, как весь второй этаж..." nointeract
 
-# game/scripts/story_01/homework.rpy:502
+# game/scripts/story_01/homework.rpy:501
 translate crowdin ev_079_e4272534:
 
     # Alice 01 "Эй, Макс! Раз уж ты закончил убираться, то может поможешь мне с посудой?" nointeract
     Alice 01 "Эй, Макс! Раз уж ты закончил убираться, то может поможешь мне с посудой?" nointeract
 
-# game/scripts/story_01/homework.rpy:505
+# game/scripts/story_01/homework.rpy:504
 translate crowdin ev_079_cb96644b:
 
     # Alice 03 "Ого, тебя даже уговаривать не нужно! Уступаю своё место. И... спасибо." nointeract
     Alice 03 "Ого, тебя даже уговаривать не нужно! Уступаю своё место. И... спасибо." nointeract
 
-# game/scripts/story_01/homework.rpy:510
+# game/scripts/story_01/homework.rpy:509
 translate crowdin ev_079_5e71606b:
 
     # tMax 14 "Эх... столько посуды. И почему здесь нет посудомоечной машины? А хотя, ладно, потерплю..." nointeract
     tMax 14 "Эх... столько посуды. И почему здесь нет посудомоечной машины? А хотя, ладно, потерплю..." nointeract
 
-# game/scripts/story_01/homework.rpy:518
+# game/scripts/story_01/homework.rpy:517
 translate crowdin ev_079_e7f51291:
 
     # Alice 11 "Повезло тебе, что ты не сильно мне мешался. Так бы мокрой тряпкой надавала!"
     Alice 11 "Повезло тебе, что ты не сильно мне мешался. Так бы мокрой тряпкой надавала!"
 
-# game/scripts/story_01/homework.rpy:520
+# game/scripts/story_01/homework.rpy:519
 translate crowdin ev_079_13e69c7b:
 
     # tMax 13 "Ох, Алиса... Я бы тебе тоже надавал для профилактики... только не тряпкой, а кое-чем другим, да за щеку." nointeract
     tMax 13 "Ох, Алиса... Я бы тебе тоже надавал для профилактики... только не тряпкой, а кое-чем другим, да за щеку." nointeract
 
-# game/scripts/story_01/homework.rpy:529
+# game/scripts/story_01/homework.rpy:528
 translate crowdin ev_079_5a1b785a_2:
 
     # tMax 12 "Фух... Какая же у нас огромная гостиная! Она по площади, наверно, как весь второй этаж..." nointeract
     tMax 12 "Фух... Какая же у нас огромная гостиная! Она по площади, наверно, как весь второй этаж..." nointeract
 
-# game/scripts/story_01/homework.rpy:537
+# game/scripts/story_01/homework.rpy:536
 translate crowdin ev_079_8e9152cd:
 
     # Alice 15 "Больше времени не было для уборки, да?! Только когда я готовлю..." nointeract
     Alice 15 "Больше времени не было для уборки, да?! Только когда я готовлю..." nointeract
 
-# game/scripts/story_01/homework.rpy:548
+# game/scripts/story_01/homework.rpy:547
 translate crowdin ev_079_29e83075:
 
     # tMax 04 "А дальше уже пройдусь по всему второму этажу. Алисе понадоедаю заодно..."
     tMax 04 "А дальше уже пройдусь по всему второму этажу. Алисе понадоедаю заодно..."
 
-# game/scripts/story_01/homework.rpy:553
+# game/scripts/story_01/homework.rpy:552
 translate crowdin ev_079_6b9e63b9:
 
     # Alice 15 "Макс, давай шевелись быстрее! Только в тишине и покое собиралась почитать, а тут ты со своим пылесосом..." nointeract
     Alice 15 "Макс, давай шевелись быстрее! Только в тишине и покое собиралась почитать, а тут ты со своим пылесосом..." nointeract
 
-# game/scripts/story_01/homework.rpy:555
+# game/scripts/story_01/homework.rpy:554
 translate crowdin ev_079_62044ff5:
 
     # Alice 11 "Что говоришь? Я не слышу!"
     Alice 11 "Что говоришь? Я не слышу!"
 
-# game/scripts/story_01/homework.rpy:556
+# game/scripts/story_01/homework.rpy:555
 translate crowdin ev_079_997e5dcb:
 
     # Max 11 "Говорю, пылесос что-то плохо сосёт. Наверно фильтр забился."
     Max 11 "Говорю, пылесос что-то плохо сосёт. Наверно фильтр забился."
 
-# game/scripts/story_01/homework.rpy:557
+# game/scripts/story_01/homework.rpy:556
 translate crowdin ev_079_bc3dbe78:
 
     # Alice 02 "Ааа... Так иди почисти его, а то будешь тут ещё полчаса вокруг меня ходить."
     Alice 02 "Ааа... Так иди почисти его, а то будешь тут ещё полчаса вокруг меня ходить."
 
-# game/scripts/story_01/homework.rpy:558
+# game/scripts/story_01/homework.rpy:557
 translate crowdin ev_079_5d63d27e:
 
     # Max 01 "Я вообще-то здесь более-менее закончил. Пойду на первый этаж..."
     Max 01 "Я вообще-то здесь более-менее закончил. Пойду на первый этаж..."
 
-# game/scripts/story_01/homework.rpy:561
+# game/scripts/story_01/homework.rpy:560
 translate crowdin ev_079_62044ff5_1:
 
     # Alice 11 "Что говоришь? Я не слышу!"
     Alice 11 "Что говоришь? Я не слышу!"
 
-# game/scripts/story_01/homework.rpy:562
+# game/scripts/story_01/homework.rpy:561
 translate crowdin ev_079_243a82d1:
 
     # Max 11 "Говорю, я уже скоро уйду на первый этаж. Потерпи немного."
     Max 11 "Говорю, я уже скоро уйду на первый этаж. Потерпи немного."
 
-# game/scripts/story_01/homework.rpy:563
+# game/scripts/story_01/homework.rpy:562
 translate crowdin ev_079_0efc7b39:
 
     # Alice 02 "Ааа... А я уж боялась, что ты тут ещё с полчаса будешь вокруг меня ползать."
     Alice 02 "Ааа... А я уж боялась, что ты тут ещё с полчаса будешь вокруг меня ползать."
 
-# game/scripts/story_01/homework.rpy:564
+# game/scripts/story_01/homework.rpy:563
 translate crowdin ev_079_082aa3ad:
 
     # Max 01 "Нет, здесь я более-менее закончил. Оставляю тебя в покое..."
     Max 01 "Нет, здесь я более-менее закончил. Оставляю тебя в покое..."
 
-# game/scripts/story_01/homework.rpy:569
+# game/scripts/story_01/homework.rpy:568
 translate crowdin ev_079_5a1b785a_3:
 
     # tMax 12 "Фух... Какая же у нас огромная гостиная! Она по площади, наверно, как весь второй этаж..." nointeract
     tMax 12 "Фух... Какая же у нас огромная гостиная! Она по площади, наверно, как весь второй этаж..." nointeract
 
-# game/scripts/story_01/homework.rpy:595
+# game/scripts/story_01/homework.rpy:594
 translate crowdin ev_080_4cd3e3d2:
 
     # Ann 00 "Макс, зайди ко мне в комнату. Нам нужно поговорить..." nointeract
     Ann 00 "Макс, зайди ко мне в комнату. Нам нужно поговорить..." nointeract
 
-# game/scripts/story_01/homework.rpy:623
+# game/scripts/story_01/homework.rpy:622
 translate crowdin ev_080_fully_c6103fd9:
 
     # Ann 01 "Ну что, Макс... Ты всё сделал по дому из того, что был должен?"
     Ann 01 "Ну что, Макс... Ты всё сделал по дому из того, что был должен?"
 
-# game/scripts/story_01/homework.rpy:624
+# game/scripts/story_01/homework.rpy:623
 translate crowdin ev_080_fully_745fcdec:
 
     # Max 12 "Да, я всё сделал! А ты разве не заметила?"
     Max 12 "Да, я всё сделал! А ты разве не заметила?"
 
-# game/scripts/story_01/homework.rpy:626
+# game/scripts/story_01/homework.rpy:625
 translate crowdin ev_080_fully_1c01e78f:
 
     # Ann 02 "Конечно же заметила... Молодец, что не дотянул с этими делами до выходных. Так и должен делать настоящий мужчина! Иди ко мне, я тебя обниму..." nointeract
     Ann 02 "Конечно же заметила... Молодец, что не дотянул с этими делами до выходных. Так и должен делать настоящий мужчина! Иди ко мне, я тебя обниму..." nointeract
 
-# game/scripts/story_01/homework.rpy:634
+# game/scripts/story_01/homework.rpy:633
 translate crowdin ev_080_fully_66fbbaf0:
 
     # tMax 04 "О да! Как же приятно прижиматься к женщине с такой потрясающей фигурой... Да ещё и уткнувшись лицом в её пышную и упругую грудь!"
     tMax 04 "О да! Как же приятно прижиматься к женщине с такой потрясающей фигурой... Да ещё и уткнувшись лицом в её пышную и упругую грудь!"
 
-# game/scripts/story_01/homework.rpy:635
+# game/scripts/story_01/homework.rpy:634
 translate crowdin ev_080_fully_4bbaa693:
 
     # Ann 03 "Постарайся и дальше выполнять свои обязанности в срок. Завтра у меня ещё будет для тебя небольшой подарок, как и обещала."
     Ann 03 "Постарайся и дальше выполнять свои обязанности в срок. Завтра у меня ещё будет для тебя небольшой подарок, как и обещала."
 
-# game/scripts/story_01/homework.rpy:636
+# game/scripts/story_01/homework.rpy:635
 translate crowdin ev_080_fully_fb8324b1:
 
     # Max 11 "А что за подарок?"
     Max 11 "А что за подарок?"
 
-# game/scripts/story_01/homework.rpy:640
+# game/scripts/story_01/homework.rpy:639
 translate crowdin ev_080_fully_e683d6da:
 
     # Ann 04 "Узнаешь, когда мы с девочками завтра пойдём прогуливаться по магазинам. Если, конечно, пойдёшь вместе с нами."
     Ann 04 "Узнаешь, когда мы с девочками завтра пойдём прогуливаться по магазинам. Если, конечно, пойдёшь вместе с нами."
 
-# game/scripts/story_01/homework.rpy:641
+# game/scripts/story_01/homework.rpy:640
 translate crowdin ev_080_fully_f500e33f:
 
     # Max 03 "Обязательно пойду!"
     Max 03 "Обязательно пойду!"
 
-# game/scripts/story_01/homework.rpy:642
+# game/scripts/story_01/homework.rpy:641
 translate crowdin ev_080_fully_e201cc68:
 
     # Ann 02 "Отлично. Ну, а сейчас я хочу принять ванну! Как хорошо, что рабочая неделя наконец-то закончилась..."
     Ann 02 "Отлично. Ну, а сейчас я хочу принять ванну! Как хорошо, что рабочая неделя наконец-то закончилась..."
 
-# game/scripts/story_01/homework.rpy:644
+# game/scripts/story_01/homework.rpy:643
 translate crowdin ev_080_fully_930425c2:
 
     # Max 01 "Это точно. Отдыхай, мам." nointeract
     Max 01 "Это точно. Отдыхай, мам." nointeract
 
-# game/scripts/story_01/homework.rpy:656
+# game/scripts/story_01/homework.rpy:655
 translate crowdin ev_080_fully_r_c6103fd9:
 
     # Ann 01 "Ну что, Макс... Ты всё сделал по дому из того, что был должен?"
     Ann 01 "Ну что, Макс... Ты всё сделал по дому из того, что был должен?"
 
-# game/scripts/story_01/homework.rpy:657
+# game/scripts/story_01/homework.rpy:656
 translate crowdin ev_080_fully_r_745fcdec:
 
     # Max 12 "Да, я всё сделал! А ты разве не заметила?"
     Max 12 "Да, я всё сделал! А ты разве не заметила?"
 
-# game/scripts/story_01/homework.rpy:659
+# game/scripts/story_01/homework.rpy:658
 translate crowdin ev_080_fully_r_1c01e78f:
 
     # Ann 02 "Конечно же заметила... Молодец, что не дотянул с этими делами до выходных. Так и должен делать настоящий мужчина! Иди ко мне, я тебя обниму..." nointeract
     Ann 02 "Конечно же заметила... Молодец, что не дотянул с этими делами до выходных. Так и должен делать настоящий мужчина! Иди ко мне, я тебя обниму..." nointeract
 
-# game/scripts/story_01/homework.rpy:667
+# game/scripts/story_01/homework.rpy:666
 translate crowdin ev_080_fully_r_66fbbaf0:
 
     # tMax 04 "О да! Как же приятно прижиматься к женщине с такой потрясающей фигурой... Да ещё и уткнувшись лицом в её пышную и упругую грудь!"
     tMax 04 "О да! Как же приятно прижиматься к женщине с такой потрясающей фигурой... Да ещё и уткнувшись лицом в её пышную и упругую грудь!"
 
-# game/scripts/story_01/homework.rpy:668
+# game/scripts/story_01/homework.rpy:667
 translate crowdin ev_080_fully_r_2603500f:
 
     # Ann 03 "Постарайся и дальше выполнять свои обязанности в срок. Я тебя даже в щёчку поцелую, чтобы ты и дальше продолжал меня радовать..."
     Ann 03 "Постарайся и дальше выполнять свои обязанности в срок. Я тебя даже в щёчку поцелую, чтобы ты и дальше продолжал меня радовать..."
 
-# game/scripts/story_01/homework.rpy:674
+# game/scripts/story_01/homework.rpy:673
 translate crowdin ev_080_fully_r_d5e039d1:
 
     # tMax 05 "А так крепко обниматься ещё приятнее! Блаженно чувствовать прикосновение её губ на своём лице, да ещё и за такой пустяк, как исполнение домашних обязанностей."
     tMax 05 "А так крепко обниматься ещё приятнее! Блаженно чувствовать прикосновение её губ на своём лице, да ещё и за такой пустяк, как исполнение домашних обязанностей."
 
-# game/scripts/story_01/homework.rpy:678
+# game/scripts/story_01/homework.rpy:677
 translate crowdin ev_080_fully_r_d8c9d232:
 
     # Ann 04 "Ну всё, мой дорогой, пообнимались и хватит. Я хочу принять ванну! Как хорошо, что рабочая неделя наконец-то закончилась..."
     Ann 04 "Ну всё, мой дорогой, пообнимались и хватит. Я хочу принять ванну! Как хорошо, что рабочая неделя наконец-то закончилась..."
 
-# game/scripts/story_01/homework.rpy:679
+# game/scripts/story_01/homework.rpy:678
 translate crowdin ev_080_fully_r_6a728495:
 
     # Max 03 "Это точно. Я тебя люблю, мам!"
     Max 03 "Это точно. Я тебя люблю, мам!"
 
-# game/scripts/story_01/homework.rpy:684
+# game/scripts/story_01/homework.rpy:683
 translate crowdin ev_080_fully_r_eef471cd:
 
     # Ann 03 "И я тебя, Макс. Спасибо, что помогаешь мне содержать этот дом в порядке. Я очень тебе признательна."
     Ann 03 "И я тебя, Макс. Спасибо, что помогаешь мне содержать этот дом в порядке. Я очень тебе признательна."
 
-# game/scripts/story_01/homework.rpy:685
+# game/scripts/story_01/homework.rpy:684
 translate crowdin ev_080_fully_r_94464279:
 
     # Max 01 "Без проблем. Можешь на меня положиться."
     Max 01 "Без проблем. Можешь на меня положиться."
 
-# game/scripts/story_01/homework.rpy:687
+# game/scripts/story_01/homework.rpy:686
 translate crowdin ev_080_fully_r_eb91a3ba:
 
     # Ann 02 "Рада слышать, дорогой. Ты у меня лучший!" nointeract
     Ann 02 "Рада слышать, дорогой. Ты у меня лучший!" nointeract
 
-# game/scripts/story_01/homework.rpy:691
+# game/scripts/story_01/homework.rpy:690
 translate crowdin ev_080_fully_r_ff639a19:
 
     # tMax 11 "Наши отношения с мамой стали явно теплее. Может теперь я смогу обниматься с ней и в остальное время, а не только по вечерам в пятницу?"
     tMax 11 "Наши отношения с мамой стали явно теплее. Может теперь я смогу обниматься с ней и в остальное время, а не только по вечерам в пятницу?"
 
-# game/scripts/story_01/homework.rpy:697
+# game/scripts/story_01/homework.rpy:696
 translate crowdin ev_080_fully_r_3fc00c60:
 
     # Ann 02 "И я тебя, Макс. Ты у меня лучший!" nointeract
     Ann 02 "И я тебя, Макс. Ты у меня лучший!" nointeract
 
-# game/scripts/story_01/homework.rpy:705
+# game/scripts/story_01/homework.rpy:704
 translate crowdin ev_080_fully_after_failing_c6103fd9:
 
     # Ann 01 "Ну что, Макс... Ты всё сделал по дому из того, что был должен?"
     Ann 01 "Ну что, Макс... Ты всё сделал по дому из того, что был должен?"
 
-# game/scripts/story_01/homework.rpy:706
+# game/scripts/story_01/homework.rpy:705
 translate crowdin ev_080_fully_after_failing_745fcdec:
 
     # Max 12 "Да, я всё сделал! А ты разве не заметила?"
     Max 12 "Да, я всё сделал! А ты разве не заметила?"
 
-# game/scripts/story_01/homework.rpy:708
+# game/scripts/story_01/homework.rpy:707
 translate crowdin ev_080_fully_after_failing_1c01e78f:
 
     # Ann 02 "Конечно же заметила... Молодец, что не дотянул с этими делами до выходных. Так и должен делать настоящий мужчина! Иди ко мне, я тебя обниму..." nointeract
     Ann 02 "Конечно же заметила... Молодец, что не дотянул с этими делами до выходных. Так и должен делать настоящий мужчина! Иди ко мне, я тебя обниму..." nointeract
 
-# game/scripts/story_01/homework.rpy:716
+# game/scripts/story_01/homework.rpy:715
 translate crowdin ev_080_fully_after_failing_66fbbaf0:
 
     # tMax 04 "О да! Как же приятно прижиматься к женщине с такой потрясающей фигурой... Да ещё и уткнувшись лицом в её пышную и упругую грудь!"
     tMax 04 "О да! Как же приятно прижиматься к женщине с такой потрясающей фигурой... Да ещё и уткнувшись лицом в её пышную и упругую грудь!"
 
-# game/scripts/story_01/homework.rpy:718
+# game/scripts/story_01/homework.rpy:717
 translate crowdin ev_080_fully_after_failing_1a1eb6fb:
 
     # Ann 12 "Постарайся и дальше выполнять свои обязанности в срок. Чтобы не было так, как на прошлой неделе..." nointeract
     Ann 12 "Постарайся и дальше выполнять свои обязанности в срок. Чтобы не было так, как на прошлой неделе..." nointeract
 
-# game/scripts/story_01/homework.rpy:724
+# game/scripts/story_01/homework.rpy:723
 translate crowdin ev_080_fully_after_failing_3e407a4f:
 
     # Ann 01 "Поцеловать, значит? Даже не знаю... Ах, ладно, пусть будет небольшой аванс. Надеюсь, ты и дальше продолжишь меня радовать..."
     Ann 01 "Поцеловать, значит? Даже не знаю... Ах, ладно, пусть будет небольшой аванс. Надеюсь, ты и дальше продолжишь меня радовать..."
 
-# game/scripts/story_01/homework.rpy:730
+# game/scripts/story_01/homework.rpy:729
 translate crowdin ev_080_fully_after_failing_d5e039d1:
 
     # tMax 05 "А так крепко обниматься ещё приятнее! Блаженно чувствовать прикосновение её губ на своём лице, да ещё и за такой пустяк, как исполнение домашних обязанностей."
     tMax 05 "А так крепко обниматься ещё приятнее! Блаженно чувствовать прикосновение её губ на своём лице, да ещё и за такой пустяк, как исполнение домашних обязанностей."
 
-# game/scripts/story_01/homework.rpy:734
+# game/scripts/story_01/homework.rpy:733
 translate crowdin ev_080_fully_after_failing_d8c9d232:
 
     # Ann 04 "Ну всё, мой дорогой, пообнимались и хватит. Я хочу принять ванну! Как хорошо, что рабочая неделя наконец-то закончилась..."
     Ann 04 "Ну всё, мой дорогой, пообнимались и хватит. Я хочу принять ванну! Как хорошо, что рабочая неделя наконец-то закончилась..."
 
-# game/scripts/story_01/homework.rpy:735
+# game/scripts/story_01/homework.rpy:734
 translate crowdin ev_080_fully_after_failing_6a728495:
 
     # Max 03 "Это точно. Я тебя люблю, мам!"
     Max 03 "Это точно. Я тебя люблю, мам!"
 
-# game/scripts/story_01/homework.rpy:742
+# game/scripts/story_01/homework.rpy:741
 translate crowdin ev_080_fully_after_failing_3e324f91:
 
     # Ann 11 "Нет, Макс! Вот если на следующей неделе снова всё вовремя сделаешь, тогда и поцелуй будет заслуженным. А пока, никаких авансов!"
     Ann 11 "Нет, Макс! Вот если на следующей неделе снова всё вовремя сделаешь, тогда и поцелуй будет заслуженным. А пока, никаких авансов!"
 
-# game/scripts/story_01/homework.rpy:743
+# game/scripts/story_01/homework.rpy:742
 translate crowdin ev_080_fully_after_failing_c01104e1:
 
     # Max 03 "Хорошо... Я тебя люблю, мам!"
     Max 03 "Хорошо... Я тебя люблю, мам!"
 
-# game/scripts/story_01/homework.rpy:748
+# game/scripts/story_01/homework.rpy:747
 translate crowdin ev_080_fully_after_failing_d8c9d232_1:
 
     # Ann 04 "Ну всё, мой дорогой, пообнимались и хватит. Я хочу принять ванну! Как хорошо, что рабочая неделя наконец-то закончилась..."
     Ann 04 "Ну всё, мой дорогой, пообнимались и хватит. Я хочу принять ванну! Как хорошо, что рабочая неделя наконец-то закончилась..."
 
-# game/scripts/story_01/homework.rpy:749
+# game/scripts/story_01/homework.rpy:748
 translate crowdin ev_080_fully_after_failing_6a728495_1:
 
     # Max 03 "Это точно. Я тебя люблю, мам!"
     Max 03 "Это точно. Я тебя люблю, мам!"
 
-# game/scripts/story_01/homework.rpy:756
+# game/scripts/story_01/homework.rpy:755
 translate crowdin ev_080_fully_after_failing_3fc00c60:
 
     # Ann 02 "И я тебя, Макс. Ты у меня лучший!" nointeract
     Ann 02 "И я тебя, Макс. Ты у меня лучший!" nointeract
 
-# game/scripts/story_01/homework.rpy:765
+# game/scripts/story_01/homework.rpy:764
 translate crowdin ev_080_fully_after_failing2_c6103fd9:
 
     # Ann 01 "Ну что, Макс... Ты всё сделал по дому из того, что был должен?"
     Ann 01 "Ну что, Макс... Ты всё сделал по дому из того, что был должен?"
 
-# game/scripts/story_01/homework.rpy:766
+# game/scripts/story_01/homework.rpy:765
 translate crowdin ev_080_fully_after_failing2_745fcdec:
 
     # Max 12 "Да, я всё сделал! А ты разве не заметила?"
     Max 12 "Да, я всё сделал! А ты разве не заметила?"
 
-# game/scripts/story_01/homework.rpy:768
+# game/scripts/story_01/homework.rpy:767
 translate crowdin ev_080_fully_after_failing2_5e641c9d:
 
     # Ann 02 "Конечно же заметила... Молодец, что не дотянул с этими делами до выходных, как было до этого. Так и должен делать настоящий мужчина!" nointeract
     Ann 02 "Конечно же заметила... Молодец, что не дотянул с этими делами до выходных, как было до этого. Так и должен делать настоящий мужчина!" nointeract
 
-# game/scripts/story_01/homework.rpy:774
+# game/scripts/story_01/homework.rpy:773
 translate crowdin ev_080_fully_after_failing2_e4d3e5bc:
 
     # Ann 01 "Обнять, значит? Даже не знаю... Ах, ладно, пусть будет небольшой аванс. Надеюсь, ты и дальше продолжишь меня радовать..."
     Ann 01 "Обнять, значит? Даже не знаю... Ах, ладно, пусть будет небольшой аванс. Надеюсь, ты и дальше продолжишь меня радовать..."
 
-# game/scripts/story_01/homework.rpy:781
+# game/scripts/story_01/homework.rpy:780
 translate crowdin ev_080_fully_after_failing2_66fbbaf0:
 
     # tMax 04 "О да! Как же приятно прижиматься к женщине с такой потрясающей фигурой... Да ещё и уткнувшись лицом в её пышную и упругую грудь!"
     tMax 04 "О да! Как же приятно прижиматься к женщине с такой потрясающей фигурой... Да ещё и уткнувшись лицом в её пышную и упругую грудь!"
 
-# game/scripts/story_01/homework.rpy:782
+# game/scripts/story_01/homework.rpy:781
 translate crowdin ev_080_fully_after_failing2_c6d732d5:
 
     # Ann 12 "Постарайся и дальше выполнять свои обязанности в срок. А то приходилось не одну неделю с тобой ругаться..."
     Ann 12 "Постарайся и дальше выполнять свои обязанности в срок. А то приходилось не одну неделю с тобой ругаться..."
 
-# game/scripts/story_01/homework.rpy:783
+# game/scripts/story_01/homework.rpy:782
 translate crowdin ev_080_fully_after_failing2_f95ab489:
 
     # Max 01 "Конечно, мам! Буду стараться..."
     Max 01 "Конечно, мам! Буду стараться..."
 
-# game/scripts/story_01/homework.rpy:787
+# game/scripts/story_01/homework.rpy:786
 translate crowdin ev_080_fully_after_failing2_61caff1b:
 
     # Ann 04 "Вот и отлично. Ну, а сейчас я хочу принять ванну! Как хорошо, что рабочая неделя наконец-то закончилась..."
     Ann 04 "Вот и отлично. Ну, а сейчас я хочу принять ванну! Как хорошо, что рабочая неделя наконец-то закончилась..."
 
-# game/scripts/story_01/homework.rpy:788
+# game/scripts/story_01/homework.rpy:787
 translate crowdin ev_080_fully_after_failing2_6a728495:
 
     # Max 03 "Это точно. Я тебя люблю, мам!"
     Max 03 "Это точно. Я тебя люблю, мам!"
 
-# game/scripts/story_01/homework.rpy:793
+# game/scripts/story_01/homework.rpy:792
 translate crowdin ev_080_fully_after_failing2_c6c569e2:
 
     # Ann 11 "Нет, Макс! Вот если на следующей неделе снова всё вовремя сделаешь, тогда и объятия будут заслуженными. А пока, никаких авансов!"
     Ann 11 "Нет, Макс! Вот если на следующей неделе снова всё вовремя сделаешь, тогда и объятия будут заслуженными. А пока, никаких авансов!"
 
-# game/scripts/story_01/homework.rpy:794
+# game/scripts/story_01/homework.rpy:793
 translate crowdin ev_080_fully_after_failing2_c01104e1:
 
     # Max 03 "Хорошо... Я тебя люблю, мам!"
     Max 03 "Хорошо... Я тебя люблю, мам!"
 
-# game/scripts/story_01/homework.rpy:797
+# game/scripts/story_01/homework.rpy:796
 translate crowdin ev_080_fully_after_failing2_61caff1b_1:
 
     # Ann 04 "Вот и отлично. Ну, а сейчас я хочу принять ванну! Как хорошо, что рабочая неделя наконец-то закончилась..."
     Ann 04 "Вот и отлично. Ну, а сейчас я хочу принять ванну! Как хорошо, что рабочая неделя наконец-то закончилась..."
 
-# game/scripts/story_01/homework.rpy:798
+# game/scripts/story_01/homework.rpy:797
 translate crowdin ev_080_fully_after_failing2_6a728495_1:
 
     # Max 03 "Это точно. Я тебя люблю, мам!"
     Max 03 "Это точно. Я тебя люблю, мам!"
 
-# game/scripts/story_01/homework.rpy:805
+# game/scripts/story_01/homework.rpy:804
 translate crowdin ev_080_fully_after_failing2_3fc00c60:
 
     # Ann 02 "И я тебя, Макс. Ты у меня лучший!" nointeract
     Ann 02 "И я тебя, Макс. Ты у меня лучший!" nointeract
 
-# game/scripts/story_01/homework.rpy:812
+# game/scripts/story_01/homework.rpy:811
 translate crowdin ev_080_done_7919f1cd:
 
     # Ann 03 "И я тебя, Макс. Как бы там ни было, но спасибо, что помогаешь мне содержать этот дом в порядке. Я очень тебе признательна."
     Ann 03 "И я тебя, Макс. Как бы там ни было, но спасибо, что помогаешь мне содержать этот дом в порядке. Я очень тебе признательна."
 
-# game/scripts/story_01/homework.rpy:813
+# game/scripts/story_01/homework.rpy:812
 translate crowdin ev_080_done_94464279:
 
     # Max 01 "Без проблем. Можешь на меня положиться."
     Max 01 "Без проблем. Можешь на меня положиться."
 
-# game/scripts/story_01/homework.rpy:815
+# game/scripts/story_01/homework.rpy:814
 translate crowdin ev_080_done_eb91a3ba:
 
     # Ann 02 "Рада слышать, дорогой. Ты у меня лучший!" nointeract
     Ann 02 "Рада слышать, дорогой. Ты у меня лучший!" nointeract
 
-# game/scripts/story_01/homework.rpy:819
+# game/scripts/story_01/homework.rpy:818
 translate crowdin ev_080_done_ff639a19:
 
     # tMax 11 "Наши отношения с мамой стали явно теплее. Может теперь я смогу обниматься с ней и в остальное время, а не только по вечерам в пятницу?"
     tMax 11 "Наши отношения с мамой стали явно теплее. Может теперь я смогу обниматься с ней и в остальное время, а не только по вечерам в пятницу?"
 
-# game/scripts/story_01/homework.rpy:828
+# game/scripts/story_01/homework.rpy:827
 translate crowdin ev_080_partly_63abec99:
 
     # Ann 10 "Ну что, Макс... Я правильно заметила, что ты сделал по дому не всё из того, что должен был?"
     Ann 10 "Ну что, Макс... Я правильно заметила, что ты сделал по дому не всё из того, что должен был?"
 
-# game/scripts/story_01/homework.rpy:829
+# game/scripts/story_01/homework.rpy:828
 translate crowdin ev_080_partly_2a9f741a:
 
     # Max 14 "Да, мам, кое-что не успел."
     Max 14 "Да, мам, кое-что не успел."
 
-# game/scripts/story_01/homework.rpy:830
+# game/scripts/story_01/homework.rpy:829
 translate crowdin ev_080_partly_4072a585:
 
     # Ann 11 "Макс! Как можно было не успеть?! Времени у тебя было предостаточно. Я бы даже сказала, навалом!"
     Ann 11 "Макс! Как можно было не успеть?! Времени у тебя было предостаточно. Я бы даже сказала, навалом!"
 
-# game/scripts/story_01/homework.rpy:831
+# game/scripts/story_01/homework.rpy:830
 translate crowdin ev_080_partly_1424539a:
 
     # Max 13 "Не во всём ещё разобрался, но я обязательно закончу в выходные..."
     Max 13 "Не во всём ещё разобрался, но я обязательно закончу в выходные..."
 
-# game/scripts/story_01/homework.rpy:832
+# game/scripts/story_01/homework.rpy:831
 translate crowdin ev_080_partly_9311755d:
 
     # Ann 14 "И не просто в выходные, а завтра! Мы с девочками после завтрака соберёмся и отправимся гулять, заодно и по магазинам пройдёмся, а ты будешь в это время доделывать всё, что у тебя осталось. Это ясно?"
     Ann 14 "И не просто в выходные, а завтра! Мы с девочками после завтрака соберёмся и отправимся гулять, заодно и по магазинам пройдёмся, а ты будешь в это время доделывать всё, что у тебя осталось. Это ясно?"
 
-# game/scripts/story_01/homework.rpy:833
+# game/scripts/story_01/homework.rpy:832
 translate crowdin ev_080_partly_0fb73489:
 
     # Max 12 "Да, всё ясно. Будет сделано, мам."
     Max 12 "Да, всё ясно. Будет сделано, мам."
 
-# game/scripts/story_01/homework.rpy:834
+# game/scripts/story_01/homework.rpy:833
 translate crowdin ev_080_partly_7f70c49e:
 
     # Ann 12 "И постарайся больше не расстраивать меня по этому поводу. А то получается, что я лодыря воспитала, а не настоящего мужчину!"
     Ann 12 "И постарайся больше не расстраивать меня по этому поводу. А то получается, что я лодыря воспитала, а не настоящего мужчину!"
 
-# game/scripts/story_01/homework.rpy:836
+# game/scripts/story_01/homework.rpy:835
 translate crowdin ev_080_partly_0f2ae6ef:
 
     # Max 00 "Хорошо, постараюсь..." nointeract
     Max 00 "Хорошо, постараюсь..." nointeract
 
-# game/scripts/story_01/homework.rpy:844
+# game/scripts/story_01/homework.rpy:843
 translate crowdin ev_080_nothing_d1b6ee42:
 
     # Ann 14 "Ну что, Макс... Мне показалось или ты вообще ничего не сделал по дому из того, что должен был?"
     Ann 14 "Ну что, Макс... Мне показалось или ты вообще ничего не сделал по дому из того, что должен был?"
 
-# game/scripts/story_01/homework.rpy:845
+# game/scripts/story_01/homework.rpy:844
 translate crowdin ev_080_nothing_23c6ea49:
 
     # Max 16 "Да, мам, ещё ничего не делал."
     Max 16 "Да, мам, ещё ничего не делал."
 
-# game/scripts/story_01/homework.rpy:846
+# game/scripts/story_01/homework.rpy:845
 translate crowdin ev_080_nothing_168cdace:
 
     # Ann 13 "Серьёзно, Макс?! Я же тебя просила сделать всё до выходных, а ты... Времени ведь было навалом и дом полупустой каждый день!"
     Ann 13 "Серьёзно, Макс?! Я же тебя просила сделать всё до выходных, а ты... Времени ведь было навалом и дом полупустой каждый день!"
 
-# game/scripts/story_01/homework.rpy:847
+# game/scripts/story_01/homework.rpy:846
 translate crowdin ev_080_nothing_59cd43b6:
 
     # Max 13 "Я думал на выходных всё сделаю. Подумаешь..."
     Max 13 "Я думал на выходных всё сделаю. Подумаешь..."
 
-# game/scripts/story_01/homework.rpy:848
+# game/scripts/story_01/homework.rpy:847
 translate crowdin ev_080_nothing_71670e01:
 
     # Ann 15 "И не просто в выходные, а завтра! Мы с девочками после завтрака соберёмся и отправимся гулять, заодно и по магазинам пройдёмся, а ты чтобы всё сделал пока нас не будет. Иначе накажу и очень больно! Понятно тебе?!"
     Ann 15 "И не просто в выходные, а завтра! Мы с девочками после завтрака соберёмся и отправимся гулять, заодно и по магазинам пройдёмся, а ты чтобы всё сделал пока нас не будет. Иначе накажу и очень больно! Понятно тебе?!"
 
-# game/scripts/story_01/homework.rpy:849
+# game/scripts/story_01/homework.rpy:848
 translate crowdin ev_080_nothing_a64a59e6:
 
     # Max 15 "Ладно-ладно! Всё будет сделано, мам."
     Max 15 "Ладно-ладно! Всё будет сделано, мам."
 
-# game/scripts/story_01/homework.rpy:850
+# game/scripts/story_01/homework.rpy:849
 translate crowdin ev_080_nothing_44485c12:
 
     # Ann 10 "Да уж надеюсь! И не вздумай больше расстраивать меня по этому поводу. А то получается, что я лодыря воспитала, а не настоящего мужчину!"
     Ann 10 "Да уж надеюсь! И не вздумай больше расстраивать меня по этому поводу. А то получается, что я лодыря воспитала, а не настоящего мужчину!"
 
-# game/scripts/story_01/homework.rpy:852
+# game/scripts/story_01/homework.rpy:851
 translate crowdin ev_080_nothing_0f2ae6ef:
 
     # Max 00 "Хорошо, постараюсь..." nointeract
     Max 00 "Хорошо, постараюсь..." nointeract
 
-# game/scripts/story_01/homework.rpy:871
+# game/scripts/story_01/homework.rpy:870
 translate crowdin ev_081_80c15709:
 
     # tMax 01 "Собственно, осталось всего-то пропылесосить пол в доме и всё..." nointeract
     tMax 01 "Собственно, осталось всего-то пропылесосить пол в доме и всё..." nointeract
 
-# game/scripts/story_01/homework.rpy:879
+# game/scripts/story_01/homework.rpy:878
 translate crowdin ev_081_738d0497:
 
     # tMax 01 "Собственно, осталось всего-то заняться газоном и всё..." nointeract
     tMax 01 "Собственно, осталось всего-то заняться газоном и всё..." nointeract
 
-# game/scripts/story_01/homework.rpy:887
+# game/scripts/story_01/homework.rpy:886
 translate crowdin ev_081_d25437a5:
 
     # tMax 01 "Собственно, осталось заняться бассейном и всё..." nointeract
     tMax 01 "Собственно, осталось заняться бассейном и всё..." nointeract
 
-# game/scripts/story_01/homework.rpy:895
+# game/scripts/story_01/homework.rpy:894
 translate crowdin ev_081_439ab834:
 
     # tMax 01 "Собственно, осталось всего-то купить продуктов и всё..." nointeract
     tMax 01 "Собственно, осталось всего-то купить продуктов и всё..." nointeract
 
-# game/scripts/story_01/homework.rpy:906
+# game/scripts/story_01/homework.rpy:905
 translate crowdin ev_081_d1544f0b:
 
     # tMax 11 "Так, в магазин я схожу в самом конце, а до этого нужно сделать кое-что ещё..." nointeract
     tMax 11 "Так, в магазин я схожу в самом конце, а до этого нужно сделать кое-что ещё..." nointeract
 
-# game/scripts/story_01/homework.rpy:908
+# game/scripts/story_01/homework.rpy:907
 translate crowdin ev_081_e36a0d75:
 
     # tMax 12 "Так, что там мне ещё осталось сделать..." nointeract
     tMax 12 "Так, что там мне ещё осталось сделать..." nointeract
 
-# game/scripts/story_01/homework.rpy:913
+# game/scripts/story_01/homework.rpy:912
 translate crowdin ev_081_3ef7ed7e:
 
     # tMax 16 "Фух... Собственно, осталось всего-то купить продуктов и всё..." nointeract
     tMax 16 "Фух... Собственно, осталось всего-то купить продуктов и всё..." nointeract
 
-# game/scripts/story_01/homework.rpy:919
+# game/scripts/story_01/homework.rpy:918
 translate crowdin ev_081_e36a0d75_1:
 
     # tMax 12 "Так, что там мне ещё осталось сделать..." nointeract
     tMax 12 "Так, что там мне ещё осталось сделать..." nointeract
 
-# game/scripts/story_01/homework.rpy:933
+# game/scripts/story_01/homework.rpy:932
 translate crowdin ev_081_end_aee9ce1a:
 
     # tMax 02 "Отлично! Со своими обязанностями по дому я на этой неделе закончил. А вообще, лучше с этим не затягивать до выходных..."
     tMax 02 "Отлично! Со своими обязанностями по дому я на этой неделе закончил. А вообще, лучше с этим не затягивать до выходных..."
 
-# game/scripts/story_01/homework.rpy:935
+# game/scripts/story_01/homework.rpy:934
 translate crowdin ev_081_end_a68bfb91:
 
     # tMax 13 "Наконец-то! Со своими обязанностями по дому я на этой неделе закончил. А вообще, лучше с этим не затягивать до выходных, а то я весь теперь грязный и вонючий..."
     tMax 13 "Наконец-то! Со своими обязанностями по дому я на этой неделе закончил. А вообще, лучше с этим не затягивать до выходных, а то я весь теперь грязный и вонючий..."
 
-# game/scripts/story_01/homework.rpy:959
+# game/scripts/story_01/homework.rpy:958
 translate crowdin ev_083_e9780f2a:
 
     # Ann 03 "Приятно, что наш дом был построен в таком красивом районе, где по дороге к магазинам можно стольким налюбоваться..."
     Ann 03 "Приятно, что наш дом был построен в таком красивом районе, где по дороге к магазинам можно стольким налюбоваться..."
 
-# game/scripts/story_01/homework.rpy:960
+# game/scripts/story_01/homework.rpy:959
 translate crowdin ev_083_83b3275e:
 
     # Max 04 "Точно, мам! У меня аж глаза разбегаются, на что смотреть."
     Max 04 "Точно, мам! У меня аж глаза разбегаются, на что смотреть."
 
-# game/scripts/story_01/homework.rpy:964
+# game/scripts/story_01/homework.rpy:963
 translate crowdin ev_083_641a3f1a:
 
     # Ann 02 "Собственно, вот здесь мы и купим кое-что для тебя, Макс. А если конкретно, то я хотела подобрать тебе шорты."
     Ann 02 "Собственно, вот здесь мы и купим кое-что для тебя, Макс. А если конкретно, то я хотела подобрать тебе шорты."
 
-# game/scripts/story_01/homework.rpy:965
+# game/scripts/story_01/homework.rpy:964
 translate crowdin ev_083_a5d33af5:
 
     # Max 16 "Шорты?! Хочешь сказать, это и есть тот бонус, который ты обещала, если я сделаю все дела по дому до выходных?"
     Max 16 "Шорты?! Хочешь сказать, это и есть тот бонус, который ты обещала, если я сделаю все дела по дому до выходных?"
 
-# game/scripts/story_01/homework.rpy:966
+# game/scripts/story_01/homework.rpy:965
 translate crowdin ev_083_f0fe3442:
 
     # Ann 10 "А ты думал, что я тебе что-то крутое и дорогое подарю? А ничего что ты за неделю получил от меня вместе с карманными аж $90?!"
     Ann 10 "А ты думал, что я тебе что-то крутое и дорогое подарю? А ничего что ты за неделю получил от меня вместе с карманными аж $90?!"
 
-# game/scripts/story_01/homework.rpy:967
+# game/scripts/story_01/homework.rpy:966
 translate crowdin ev_083_880f48c1:
 
     # Max 12 "Ну, да... Что-то я завысил ожидания, видимо."
     Max 12 "Ну, да... Что-то я завысил ожидания, видимо."
 
-# game/scripts/story_01/homework.rpy:968
+# game/scripts/story_01/homework.rpy:967
 translate crowdin ev_083_ad2d0b0e:
 
     # Ann 14 "Вот-вот! Так что давай-ка выберем несколько шорт и пошли мерить..."
     Ann 14 "Вот-вот! Так что давай-ка выберем несколько шорт и пошли мерить..."
 
-# game/scripts/story_01/homework.rpy:969
+# game/scripts/story_01/homework.rpy:968
 translate crowdin ev_083_3c5f97f5:
 
     # Max 00 "Давай..."
     Max 00 "Давай..."
 
-# game/scripts/story_01/homework.rpy:973
+# game/scripts/story_01/homework.rpy:972
 translate crowdin ev_083_a7acfc86:
 
     # Ann 11 "Ну как, Макс, подошёл размер? Смотри, чтобы они нигде не жали. В них должно быть просторно."
     Ann 11 "Ну как, Макс, подошёл размер? Смотри, чтобы они нигде не жали. В них должно быть просторно."
 
-# game/scripts/story_01/homework.rpy:974
+# game/scripts/story_01/homework.rpy:973
 translate crowdin ev_083_b58fcade:
 
     # Max "{b}Макс: {/b}\nВот эти, вроде, неплохие. Можешь зайти, посмотреть."
     Max "{b}Макс: {/b}\nВот эти, вроде, неплохие. Можешь зайти, посмотреть."
 
-# game/scripts/story_01/homework.rpy:979
+# game/scripts/story_01/homework.rpy:978
 translate crowdin ev_083_55bdaec8:
 
     # Ann 04 "А что, они очень даже хорошо смотрятся на тебе. А то ты в своих джинсах скоро цыплят выведешь."
     Ann 04 "А что, они очень даже хорошо смотрятся на тебе. А то ты в своих джинсах скоро цыплят выведешь."
 
-# game/scripts/story_01/homework.rpy:980
+# game/scripts/story_01/homework.rpy:979
 translate crowdin ev_083_abad577e:
 
     # Max 11 "Не так уж в джинсах и жарко! Но, да, в шортах будет получше."
     Max 11 "Не так уж в джинсах и жарко! Но, да, в шортах будет получше."
 
-# game/scripts/story_01/homework.rpy:981
+# game/scripts/story_01/homework.rpy:980
 translate crowdin ev_083_5b5523a0:
 
     # Ann 02 "Вот видишь... А ты расстраивался... Значит, берём?"
     Ann 02 "Вот видишь... А ты расстраивался... Значит, берём?"
 
-# game/scripts/story_01/homework.rpy:982
+# game/scripts/story_01/homework.rpy:981
 translate crowdin ev_083_7b628c3f:
 
     # Max 03 "Ага, берём. Спасибо за подарок, мам!"
     Max 03 "Ага, берём. Спасибо за подарок, мам!"
 
-# game/scripts/story_01/homework.rpy:983
+# game/scripts/story_01/homework.rpy:982
 translate crowdin ev_083_2acc903f:
 
     # Ann 12 "Я пойду оплачу и если что, то ты эти шорты купил сам. А то я меньше всего сейчас хочу слушать нытьё Алисы о том, что я ей платье всё никак не покупаю."
     Ann 12 "Я пойду оплачу и если что, то ты эти шорты купил сам. А то я меньше всего сейчас хочу слушать нытьё Алисы о том, что я ей платье всё никак не покупаю."
 
-# game/scripts/story_01/homework.rpy:984
+# game/scripts/story_01/homework.rpy:983
 translate crowdin ev_083_11fcf461:
 
     # Max 14 "Я тоже этого не хочу. Надеюсь, она не увидит тебя около кассы. Я скоро..."
     Max 14 "Я тоже этого не хочу. Надеюсь, она не увидит тебя около кассы. Я скоро..."
 
-# game/scripts/story_01/homework.rpy:988
+# game/scripts/story_01/homework.rpy:987
 translate crowdin ev_083_d3ac3a21:
 
     # Ann 01 "Отлично, Алиса ничего не видела! Давай беги домой, вряд ли ты захочешь ещё несколько часов шататься с нами по магазинам."
     Ann 01 "Отлично, Алиса ничего не видела! Давай беги домой, вряд ли ты захочешь ещё несколько часов шататься с нами по магазинам."
 
-# game/scripts/story_01/homework.rpy:990
+# game/scripts/story_01/homework.rpy:989
 translate crowdin ev_083_746024a8:
 
     # Max 01 "Ещё раз спасибо! Буду ждать вас дома..." nointeract
     Max 01 "Ещё раз спасибо! Буду ждать вас дома..." nointeract
 
-# game/scripts/story_01/homework.rpy:996
+# game/scripts/story_01/homework.rpy:995
 translate crowdin ev_083_81a4fd77:
 
     # tMax 13 "Шорты, конечно, не совсем то, о чём можно было мечтать, но мама права... Я и так получаю от неё неплохие деньги, чтобы ещё чем-то быть недовольным."
     tMax 13 "Шорты, конечно, не совсем то, о чём можно было мечтать, но мама права... Я и так получаю от неё неплохие деньги, чтобы ещё чем-то быть недовольным."
 
-# game/scripts/story_01/homework.rpy:997
+# game/scripts/story_01/homework.rpy:996
 translate crowdin ev_083_d9db7d5e:
 
     # tMax 04 "Меня больше порадовали те объятия, которыми она меня одарила за то, что я выполнил все обязанности по дому вовремя."
     tMax 04 "Меня больше порадовали те объятия, которыми она меня одарила за то, что я выполнил все обязанности по дому вовремя."
 
-# game/scripts/story_01/homework.rpy:1002
+# game/scripts/story_01/homework.rpy:1001
 translate crowdin ev_083_0a570f97:
 
     # tMax 11 "Уже ради того, чтобы моё лицо снова оказалось втиснуто в её пышную грудь, я готов и дальше выполнять эти ерундовые обязанности вовремя. Вдруг я ещё что-то приятное за это получу..."
     tMax 11 "Уже ради того, чтобы моё лицо снова оказалось втиснуто в её пышную грудь, я готов и дальше выполнять эти ерундовые обязанности вовремя. Вдруг я ещё что-то приятное за это получу..."
 
-# game/scripts/story_01/homework.rpy:1003
+# game/scripts/story_01/homework.rpy:1002
 translate crowdin ev_083_b323a492:
 
     # tMax 01 "А что до одежды, то я наверняка по привычке снова надену джинсы вечером. Надо помнить, что я в любой момент могу выбрать новые шорты..."
@@ -1434,67 +1434,67 @@ translate crowdin strings:
     old "{i}остаться на вилле{/i}"
     new "{i}остаться на вилле{/i}"
 
-    # game/scripts/story_01/homework.rpy:485
+    # game/scripts/story_01/homework.rpy:484
     old "{i}уборка закончена!{/i}"
     new "{i}уборка закончена!{/i}"
 
-    # game/scripts/story_01/homework.rpy:507
+    # game/scripts/story_01/homework.rpy:506
     old "{i}мыть посуду{/i}"
     new "{i}мыть посуду{/i}"
 
-    # game/scripts/story_01/homework.rpy:517
+    # game/scripts/story_01/homework.rpy:516
     old "Нет, у меня и без этого дел хватает..."
     new "Нет, у меня и без этого дел хватает..."
 
-    # game/scripts/story_01/homework.rpy:543
+    # game/scripts/story_01/homework.rpy:542
     old "Так получилось, что поделать... {i}(уйти){/i}"
     new "Так получилось, что поделать... {i}(уйти){/i}"
 
-    # game/scripts/story_01/homework.rpy:554
+    # game/scripts/story_01/homework.rpy:553
     old "Сейчас тут кое-кто ещё отсосёт..."
     new "Сейчас тут кое-кто ещё отсосёт..."
 
-    # game/scripts/story_01/homework.rpy:560
+    # game/scripts/story_01/homework.rpy:559
     old "А может ты свою попку трахнуть дашь?"
     new "А может ты свою попку трахнуть дашь?"
 
-    # game/scripts/story_01/homework.rpy:627
+    # game/scripts/story_01/homework.rpy:626
     old "{i}обнять маму{/i}"
     new "{i}обнять маму{/i}"
 
-    # game/scripts/story_01/homework.rpy:720
+    # game/scripts/story_01/homework.rpy:719
     old "Тогда меня нужно поцеловать для большей мотивации!"
     new "Тогда меня нужно поцеловать для большей мотивации!"
 
-    # game/scripts/story_01/homework.rpy:746
+    # game/scripts/story_01/homework.rpy:745
     old "Конечно, мам! Буду стараться..."
     new "Конечно, мам! Буду стараться..."
 
-    # game/scripts/story_01/homework.rpy:770
+    # game/scripts/story_01/homework.rpy:769
     old "Тогда меня нужно обнять для большей мотивации!"
     new "Тогда меня нужно обнять для большей мотивации!"
 
-    # game/scripts/story_01/homework.rpy:821
+    # game/scripts/story_01/homework.rpy:820
     old "Взаимоотношения с мамой стали лучше!"
     new "Взаимоотношения с мамой стали лучше!"
 
-    # game/scripts/story_01/homework.rpy:872
+    # game/scripts/story_01/homework.rpy:871
     old "{i}пылесосить дом{/i}"
     new "{i}пылесосить дом{/i}"
 
-    # game/scripts/story_01/homework.rpy:880
+    # game/scripts/story_01/homework.rpy:879
     old "{i}подстричь газон{/i}"
     new "{i}подстричь газон{/i}"
 
-    # game/scripts/story_01/homework.rpy:888
+    # game/scripts/story_01/homework.rpy:887
     old "{i}чистить бассейн{/i}"
     new "{i}чистить бассейн{/i}"
 
-    # game/scripts/story_01/homework.rpy:896
+    # game/scripts/story_01/homework.rpy:895
     old "{i}одеться и идти в продуктовый магазин{/i}"
     new "{i}одеться и идти в продуктовый магазин{/i}"
 
-    # game/scripts/story_01/homework.rpy:991
+    # game/scripts/story_01/homework.rpy:990
     old "{i}вернуться домой{/i}"
     new "{i}вернуться домой{/i}"
 

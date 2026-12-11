@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-07-03 17:20
+﻿# TODO: Translation updated at 2026-11-29 18:28
 
 # game/scripts/story_01/annroom.rpy:12
 translate crowdin ev_ann_dressed_d0c78fcb:
@@ -259,10 +259,6 @@ translate crowdin ev_024_873762ea:
     Ann 02 "До вечера, дорогой. Я побежала..."
 
 translate crowdin strings:
-
-    # game/scripts/story_01/annroom.rpy:79
-    old "{i}убежать{/i}"
-    new "{i}убежать{/i}"
 
     # game/scripts/story_01/annroom.rpy:110
     old "Конечно! А что, нельзя что ли?!"

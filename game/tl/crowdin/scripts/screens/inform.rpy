@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-07-03 17:21
+﻿# TODO: Translation updated at 2026-11-29 18:28
 
 translate crowdin strings:
 
@@ -118,31 +118,35 @@ translate crowdin strings:
     old "Опыт применения навыка"
     new "Опыт применения навыка"
 
-    # game/scripts/screens/inform.rpy:500
+    # game/scripts/screens/inform.rpy:319
+    old "ИНТИМНЫЕ НАВЫКИ"
+    new "ИНТИМНЫЕ НАВЫКИ"
+
+    # game/scripts/screens/inform.rpy:527
     old "ВИДЫ ОДЕЖДЫ"
     new "ВИДЫ ОДЕЖДЫ"
 
-    # game/scripts/screens/inform.rpy:633
+    # game/scripts/screens/inform.rpy:660
     old "В данный момент в инвентаре ничего нет"
     new "В данный момент в инвентаре ничего нет"
 
-    # game/scripts/screens/inform.rpy:636
+    # game/scripts/screens/inform.rpy:663
     old "Ни один предмет не выбран"
     new "Ни один предмет не выбран"
 
-    # game/scripts/screens/inform.rpy:644
+    # game/scripts/screens/inform.rpy:671
     old "Не прочитана"
     new "Не прочитана"
 
-    # game/scripts/screens/inform.rpy:646
+    # game/scripts/screens/inform.rpy:673
     old "Полностью изучена"
     new "Полностью изучена"
 
-    # game/scripts/screens/inform.rpy:648
+    # game/scripts/screens/inform.rpy:675
     old "Изучена на [percent]%"
     new "Изучена на [percent]%"
 
-    # game/scripts/screens/inform.rpy:650
+    # game/scripts/screens/inform.rpy:677
     old "Осталось [item.rest]/[item.count]"
     new "Осталось [item.rest]/[item.count]"
 

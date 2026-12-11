@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-07-03 17:21
+﻿# TODO: Translation updated at 2026-11-29 18:28
 
 # game/scripts/story_02/housework.rpy:15
 translate crowdin ev2_002_b373e0af:

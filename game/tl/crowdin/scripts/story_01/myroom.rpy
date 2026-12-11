@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-07-03 17:21
+﻿# TODO: Translation updated at 2026-11-29 18:28
 
 # game/scripts/story_01/myroom.rpy:12
 translate crowdin ev_lisa_dressed_79ffde85:
@@ -198,127 +198,127 @@ translate crowdin ev_023_78942015:
     # Max 01 "А я буду. Не заблудись!"
     Max 01 "А я буду. Не заблудись!"
 
-# game/scripts/story_01/myroom.rpy:465
+# game/scripts/story_01/myroom.rpy:466
 translate crowdin ev_mgg_sleep_95a5e250:
 
     # tMax 11 "Вообще-то, мне нужно дождаться возвращения тёти Киры!"
     tMax 11 "Вообще-то, мне нужно дождаться возвращения тёти Киры!"
 
-# game/scripts/story_01/myroom.rpy:488
+# game/scripts/story_01/myroom.rpy:489
 translate crowdin ev_mgg_sleep_d8912cea:
 
     # tMax 00 "Пожалуй, пора ложиться спать..." nointeract
     tMax 00 "Пожалуй, пора ложиться спать..." nointeract
 
-# game/scripts/story_01/myroom.rpy:494
+# game/scripts/story_01/myroom.rpy:495
 translate crowdin ev_mgg_sleep_8382df5e:
 
     # tMax 14 "Моя голова уже совсем не соображает. Нужно ложиться спать..." nointeract
     tMax 14 "Моя голова уже совсем не соображает. Нужно ложиться спать..." nointeract
 
-# game/scripts/story_01/myroom.rpy:500
+# game/scripts/story_01/myroom.rpy:501
 translate crowdin ev_mgg_sleep_fcf4bb83:
 
     # tMax 00 "Пожалуй, пора ложиться спать... В котором часу мне лучше проснуться?" nointeract
     tMax 00 "Пожалуй, пора ложиться спать... В котором часу мне лучше проснуться?" nointeract
 
-# game/scripts/story_01/myroom.rpy:511
+# game/scripts/story_01/myroom.rpy:512
 translate crowdin ev_mgg_sleep_35f6b440:
 
     # tMax 07 "Всем доброй ночи и приятных снов..."
     tMax 07 "Всем доброй ночи и приятных снов..."
 
-# game/scripts/story_01/myroom.rpy:541
+# game/scripts/story_01/myroom.rpy:542
 translate crowdin ev_146_05eae317:
 
     # Lisa 01 "Эй, любитель заглядывать куда не надо, я пошла в школу. Не скучай тут без меня..." nointeract
     Lisa 01 "Эй, любитель заглядывать куда не надо, я пошла в школу. Не скучай тут без меня..." nointeract
 
-# game/scripts/story_01/myroom.rpy:545
+# game/scripts/story_01/myroom.rpy:546
 translate crowdin ev_146_cfadd71b:
 
     # Lisa 02 "Это мы сейчас легко исправим! На дорожку ведь самое то пообниматься... Вдруг я, благодаря этому, сегодня пятёрку получу!"
     Lisa 02 "Это мы сейчас легко исправим! На дорожку ведь самое то пообниматься... Вдруг я, благодаря этому, сегодня пятёрку получу!"
 
-# game/scripts/story_01/myroom.rpy:546
+# game/scripts/story_01/myroom.rpy:547
 translate crowdin ev_146_3989b4cf:
 
     # Max 03 "Сейчас ещё в щёчку хорошенько чмокну, чтобы уж наверняка..."
     Max 03 "Сейчас ещё в щёчку хорошенько чмокну, чтобы уж наверняка..."
 
-# game/scripts/story_01/myroom.rpy:547
+# game/scripts/story_01/myroom.rpy:548
 translate crowdin ev_146_3f275bed:
 
     # Lisa 03 "А вот нетушки, не дам! Хи-хи... Вот не подглядывал бы за мной, тогда я с радостью. А так..."
     Lisa 03 "А вот нетушки, не дам! Хи-хи... Вот не подглядывал бы за мной, тогда я с радостью. А так..."
 
-# game/scripts/story_01/myroom.rpy:548
+# game/scripts/story_01/myroom.rpy:549
 translate crowdin ev_146_9eeeeace:
 
     # Max 12 "Вот это облом!"
     Max 12 "Вот это облом!"
 
-# game/scripts/story_01/myroom.rpy:549
+# game/scripts/story_01/myroom.rpy:550
 translate crowdin ev_146_7c041b5d:
 
     # Lisa 11 "Ну всё, Макс, мне уже пора идти..."
     Lisa 11 "Ну всё, Макс, мне уже пора идти..."
 
-# game/scripts/story_01/myroom.rpy:550
+# game/scripts/story_01/myroom.rpy:551
 translate crowdin ev_146_86cd40f9:
 
     # Max 01 "Успехов тебе!"
     Max 01 "Успехов тебе!"
 
-# game/scripts/story_01/myroom.rpy:561
+# game/scripts/story_01/myroom.rpy:562
 translate crowdin ev_146_77afea56:
 
     # Lisa 01 "Эй, Макс, я пошла в школу. Не скучай тут без меня..." nointeract
     Lisa 01 "Эй, Макс, я пошла в школу. Не скучай тут без меня..." nointeract
 
-# game/scripts/story_01/myroom.rpy:565
+# game/scripts/story_01/myroom.rpy:566
 translate crowdin ev_146_cfadd71b_1:
 
     # Lisa 02 "Это мы сейчас легко исправим! На дорожку ведь самое то пообниматься... Вдруг я, благодаря этому, сегодня пятёрку получу!"
     Lisa 02 "Это мы сейчас легко исправим! На дорожку ведь самое то пообниматься... Вдруг я, благодаря этому, сегодня пятёрку получу!"
 
-# game/scripts/story_01/myroom.rpy:566
+# game/scripts/story_01/myroom.rpy:567
 translate crowdin ev_146_3989b4cf_1:
 
     # Max 03 "Сейчас ещё в щёчку хорошенько чмокну, чтобы уж наверняка..."
     Max 03 "Сейчас ещё в щёчку хорошенько чмокну, чтобы уж наверняка..."
 
-# game/scripts/story_01/myroom.rpy:569
+# game/scripts/story_01/myroom.rpy:570
 translate crowdin ev_146_01a7e0fe:
 
     # Lisa 05 "Хи-хи... Вот теперь точно кучу пятёрок наполучаю!"
     Lisa 05 "Хи-хи... Вот теперь точно кучу пятёрок наполучаю!"
 
-# game/scripts/story_01/myroom.rpy:570
+# game/scripts/story_01/myroom.rpy:571
 translate crowdin ev_146_d978d079:
 
     # Max 07 "Ммм..."
     Max 07 "Ммм..."
 
-# game/scripts/story_01/myroom.rpy:576
+# game/scripts/story_01/myroom.rpy:577
 translate crowdin ev_146_cb339d08:
 
     # tMax 11 "После наших «учебных» поцелуев с Лизой хочется опробовать уже что-то куда большее..."
     tMax 11 "После наших «учебных» поцелуев с Лизой хочется опробовать уже что-то куда большее..."
 
-# game/scripts/story_01/myroom.rpy:580
+# game/scripts/story_01/myroom.rpy:581
 translate crowdin ev_146_09a9fb54:
 
     # tMax 05 "А там недалеко и до того, чтобы стянуть с друг друга всю одежду и предаться всевозможным страстным развлечениям!"
     tMax 05 "А там недалеко и до того, чтобы стянуть с друг друга всю одежду и предаться всевозможным страстным развлечениям!"
 
-# game/scripts/story_01/myroom.rpy:584
+# game/scripts/story_01/myroom.rpy:585
 translate crowdin ev_146_7c041b5d_1:
 
     # Lisa 11 "Ну всё, Макс, мне уже пора идти..."
     Lisa 11 "Ну всё, Макс, мне уже пора идти..."
 
-# game/scripts/story_01/myroom.rpy:585
+# game/scripts/story_01/myroom.rpy:586
 translate crowdin ev_146_86cd40f9_1:
 
     # Max 01 "Успехов тебе!"
@@ -350,27 +350,27 @@ translate crowdin strings:
     old "Извини, не удержался... Хорошо выглядишь!"
     new "Извини, не удержался... Хорошо выглядишь!"
 
-    # game/scripts/story_01/myroom.rpy:489
+    # game/scripts/story_01/myroom.rpy:490
     old "{i}спать до утра{/i}"
     new "{i}спать до утра{/i}"
 
-    # game/scripts/story_01/myroom.rpy:501
+    # game/scripts/story_01/myroom.rpy:502
     old "{i}в 6 утра{/i}"
     new "{i}в 6 утра{/i}"
 
-    # game/scripts/story_01/myroom.rpy:503
+    # game/scripts/story_01/myroom.rpy:504
     old "{i}в 7 утра{/i}"
     new "{i}в 7 утра{/i}"
 
-    # game/scripts/story_01/myroom.rpy:505
+    # game/scripts/story_01/myroom.rpy:506
     old "{i}в 8 утра{/i}"
     new "{i}в 8 утра{/i}"
 
-    # game/scripts/story_01/myroom.rpy:543
+    # game/scripts/story_01/myroom.rpy:544
     old "Без обнимашек точно заскучаю..."
     new "Без обнимашек точно заскучаю..."
 
-    # game/scripts/story_01/myroom.rpy:553
+    # game/scripts/story_01/myroom.rpy:554
     old "А я буду. Успехов тебе!"
     new "А я буду. Успехов тебе!"
 

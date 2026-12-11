@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-07-03 17:21
+﻿# TODO: Translation updated at 2026-11-29 18:28
 
 # game/scripts/story_01/smoke.rpy:11
 translate crowdin ev_025_4be20cd4:
@@ -630,217 +630,223 @@ translate crowdin ev_028_2949475f:
     # tMax 03 "А вот и голые сисечки Алисы загорают! Жаль их не видно..." nointeract
     tMax 03 "А вот и голые сисечки Алисы загорают! Жаль их не видно..." nointeract
 
-# game/scripts/story_01/smoke.rpy:401
+# game/scripts/story_01/smoke.rpy:402
+translate crowdin ev_028_e133c85f:
+
+    # tMax 12 "Алиса всё ещё обижена на меня! Лучше не тревожить её лишний раз, пока у нас всё не наладится..." nointeract
+    tMax 12 "Алиса всё ещё обижена на меня! Лучше не тревожить её лишний раз, пока у нас всё не наладится..." nointeract
+
+# game/scripts/story_01/smoke.rpy:411
 translate crowdin ev_028_fbde9dc6:
 
     # Alice 14 "Чёрт побери, Макс! Напугал! {p=2}{nw}"
     Alice 14 "Чёрт побери, Макс! Напугал! {p=2}{nw}"
 
-# game/scripts/story_01/smoke.rpy:405
+# game/scripts/story_01/smoke.rpy:415
 translate crowdin ev_028_ccc6a72c:
 
     # Alice 15 "И давно ты тут стоишь и пялишься на меня?" nointeract
     Alice 15 "И давно ты тут стоишь и пялишься на меня?" nointeract
 
-# game/scripts/story_01/smoke.rpy:413
+# game/scripts/story_01/smoke.rpy:423
 translate crowdin ev_028_0c744b95:
 
     # Alice 15 "Чёрт побери, Макс! Напугал! И давно ты тут стоишь и пялишься на меня?" nointeract
     Alice 15 "Чёрт побери, Макс! Напугал! И давно ты тут стоишь и пялишься на меня?" nointeract
 
-# game/scripts/story_01/smoke.rpy:417
+# game/scripts/story_01/smoke.rpy:427
 translate crowdin ev_028_e94cb0a9:
 
     # Alice 11 "Вот что хочу, то и беру! И что я тебе не советую делать, так это мешать мне. Всё, брысь отсюда!" nointeract
     Alice 11 "Вот что хочу, то и беру! И что я тебе не советую делать, так это мешать мне. Всё, брысь отсюда!" nointeract
 
-# game/scripts/story_01/smoke.rpy:422
+# game/scripts/story_01/smoke.rpy:432
 translate crowdin ev_028_48c819a4:
 
     # Alice 04 "Ах, вон оно что... Свою иди разглядывай в зеркале, а мне лучше не мешай. Хуже будет..." nointeract
     Alice 04 "Ах, вон оно что... Свою иди разглядывай в зеркале, а мне лучше не мешай. Хуже будет..." nointeract
 
-# game/scripts/story_01/smoke.rpy:430
+# game/scripts/story_01/smoke.rpy:440
 translate crowdin ev_028_21e51b14:
 
     # Alice 15 "Блин, Макс, напугал! Поглазеть что ли пришёл, извращенец мелкий?" nointeract
     Alice 15 "Блин, Макс, напугал! Поглазеть что ли пришёл, извращенец мелкий?" nointeract
 
-# game/scripts/story_01/smoke.rpy:437
+# game/scripts/story_01/smoke.rpy:447
 translate crowdin ev_028_a96fabcd:
 
     # Alice 02 "Спасибо, нет! Я и так наслышана, чем ты там нашу маленькую сестрёнку пугаешь по утрам. Просто иди, куда шёл..." nointeract
     Alice 02 "Спасибо, нет! Я и так наслышана, чем ты там нашу маленькую сестрёнку пугаешь по утрам. Просто иди, куда шёл..." nointeract
 
-# game/scripts/story_01/smoke.rpy:444
+# game/scripts/story_01/smoke.rpy:454
 translate crowdin ev_028_3e6195d5:
 
     # Alice 16 "Ты дурак что ли, Макс?! Как ляпнешь что-нибудь... Или ты из этих... которые любят ходить и всем свой стручок показывать? Проваливай давай..." nointeract
     Alice 16 "Ты дурак что ли, Макс?! Как ляпнешь что-нибудь... Или ты из этих... которые любят ходить и всем свой стручок показывать? Проваливай давай..." nointeract
 
-# game/scripts/story_01/smoke.rpy:453
+# game/scripts/story_01/smoke.rpy:463
 translate crowdin ev_028_f6c74fd5:
 
     # Alice 01 "Да что ты говоришь... В каком несправедливом мире мы живём. Не дают на сиськи смотреть бедному нашему Максу и всё. Гуляй, несчастный..." nointeract
     Alice 01 "Да что ты говоришь... В каком несправедливом мире мы живём. Не дают на сиськи смотреть бедному нашему Максу и всё. Гуляй, несчастный..." nointeract
 
-# game/scripts/story_01/smoke.rpy:460
+# game/scripts/story_01/smoke.rpy:470
 translate crowdin ev_028_7c8206a2:
 
     # Alice 15 "Вот я ещё сиськи напоказ здесь не выставляла для тебя! Шуруй отсюда, пока я ещё более-менее добрая..." nointeract
     Alice 15 "Вот я ещё сиськи напоказ здесь не выставляла для тебя! Шуруй отсюда, пока я ещё более-менее добрая..." nointeract
 
-# game/scripts/story_01/smoke.rpy:477
+# game/scripts/story_01/smoke.rpy:487
 translate crowdin ev_060_f53b1584:
 
     # Alice 02 "Эй, Макс... Спасибо, что спас меня от наказания... Я это ценю."
     Alice 02 "Эй, Макс... Спасибо, что спас меня от наказания... Я это ценю."
 
-# game/scripts/story_01/smoke.rpy:478
+# game/scripts/story_01/smoke.rpy:488
 translate crowdin ev_060_723a5737:
 
     # Max 01 "Обращайся, Алиса. Но мы с тобой договаривались о кое-чём особенном для меня..."
     Max 01 "Обращайся, Алиса. Но мы с тобой договаривались о кое-чём особенном для меня..."
 
-# game/scripts/story_01/smoke.rpy:483
+# game/scripts/story_01/smoke.rpy:493
 translate crowdin ev_060_ed270007:
 
     # Alice 11 "Что тут сказать... К сожалению, я на такое согласилась. Ну, и... Что ты хочешь?" nointeract
     Alice 11 "Что тут сказать... К сожалению, я на такое согласилась. Ну, и... Что ты хочешь?" nointeract
 
-# game/scripts/story_01/smoke.rpy:491
+# game/scripts/story_01/smoke.rpy:501
 translate crowdin ev_060_b869972f:
 
     # Alice 15 "Макс! Ты невыносим. Я уже подумала, что ты нормальный брат, но как видно зря..."
     Alice 15 "Макс! Ты невыносим. Я уже подумала, что ты нормальный брат, но как видно зря..."
 
-# game/scripts/story_01/smoke.rpy:492
+# game/scripts/story_01/smoke.rpy:502
 translate crowdin ev_060_1cd98888:
 
     # Max 14 "Да я пошутил!"
     Max 14 "Да я пошутил!"
 
-# game/scripts/story_01/smoke.rpy:493
+# game/scripts/story_01/smoke.rpy:503
 translate crowdin ev_060_dc28839e:
 
     # Alice 11 "Шутник, блин... В общем, я сейчас чисто из благодарности за спасение представлю, что не слышала этой твоей просьбы. И спрошу в последний раз... Что ты хочешь?"
     Alice 11 "Шутник, блин... В общем, я сейчас чисто из благодарности за спасение представлю, что не слышала этой твоей просьбы. И спрошу в последний раз... Что ты хочешь?"
 
-# game/scripts/story_01/smoke.rpy:494
+# game/scripts/story_01/smoke.rpy:504
 translate crowdin ev_060_d7129a5a:
 
     # Max 12 "Эээ... Раз так, то хотя бы перестань носить трусики..."
     Max 12 "Эээ... Раз так, то хотя бы перестань носить трусики..."
 
-# game/scripts/story_01/smoke.rpy:495
+# game/scripts/story_01/smoke.rpy:505
 translate crowdin ev_060_34545854:
 
     # Alice 04 "Хм... Это... пожалуй, приемлемо. Я согласна. Если я снова стану курить травку и ты это заметишь, то буду ходить без трусиков и виноватая."
     Alice 04 "Хм... Это... пожалуй, приемлемо. Я согласна. Если я снова стану курить травку и ты это заметишь, то буду ходить без трусиков и виноватая."
 
-# game/scripts/story_01/smoke.rpy:496
+# game/scripts/story_01/smoke.rpy:506
 translate crowdin ev_060_a1a14eb0:
 
     # Max 13 "Эй! А я думал уже сейчас начнёшь?"
     Max 13 "Эй! А я думал уже сейчас начнёшь?"
 
-# game/scripts/story_01/smoke.rpy:499
+# game/scripts/story_01/smoke.rpy:509
 translate crowdin ev_060_1f730573:
 
     # Alice 16 "Я же тогда вечером тебя предупредила, чтобы ты был осторожнее с желаниями, помнишь? А ты сразу «дай сиськи потрогать, я озабоченный»! В следующий раз будешь думать, что несёшь..."
     Alice 16 "Я же тогда вечером тебя предупредила, чтобы ты был осторожнее с желаниями, помнишь? А ты сразу «дай сиськи потрогать, я озабоченный»! В следующий раз будешь думать, что несёшь..."
 
-# game/scripts/story_01/smoke.rpy:501
+# game/scripts/story_01/smoke.rpy:511
 translate crowdin ev_060_15b71227:
 
     # Alice 16 "Я же тогда вечером тебя предупредила, чтобы ты был осторожнее с желаниями, помнишь? А ты сразу «поласкай себя, я озабоченный»! В следующий раз будешь думать, что несёшь..."
     Alice 16 "Я же тогда вечером тебя предупредила, чтобы ты был осторожнее с желаниями, помнишь? А ты сразу «поласкай себя, я озабоченный»! В следующий раз будешь думать, что несёшь..."
 
-# game/scripts/story_01/smoke.rpy:503
+# game/scripts/story_01/smoke.rpy:513
 translate crowdin ev_060_0515c06b:
 
     # Max 17 "Блин! А сейчас покурить не хочешь?"
     Max 17 "Блин! А сейчас покурить не хочешь?"
 
-# game/scripts/story_01/smoke.rpy:504
+# game/scripts/story_01/smoke.rpy:514
 translate crowdin ev_060_1964aedc:
 
     # Alice 14 "Ты что, сдурел?! Мама дома. Я может со злости и напакостила вчера, но пока мне больше не хочется."
     Alice 14 "Ты что, сдурел?! Мама дома. Я может со злости и напакостила вчера, но пока мне больше не хочется."
 
-# game/scripts/story_01/smoke.rpy:505
+# game/scripts/story_01/smoke.rpy:515
 translate crowdin ev_060_a960b890:
 
     # Max 16 "Жалко. Но я тебя понял."
     Max 16 "Жалко. Но я тебя понял."
 
-# game/scripts/story_01/smoke.rpy:506
+# game/scripts/story_01/smoke.rpy:516
 translate crowdin ev_060_dcfce15d:
 
     # Alice 04 "О чудо, Макс что-то понял! Ладно, я просто веселюсь, не обижайся. Хорошего дня, Макс."
     Alice 04 "О чудо, Макс что-то понял! Ладно, я просто веселюсь, не обижайся. Хорошего дня, Макс."
 
-# game/scripts/story_01/smoke.rpy:510
+# game/scripts/story_01/smoke.rpy:520
 translate crowdin ev_060_5409a3b8:
 
     # tMax 13 "Мне обязательно нужно будет поймать эту вертихвостку за курением травки! И вот тогда она у меня как миленькая будет без трусиков жить..."
     tMax 13 "Мне обязательно нужно будет поймать эту вертихвостку за курением травки! И вот тогда она у меня как миленькая будет без трусиков жить..."
 
-# game/scripts/story_01/smoke.rpy:511
+# game/scripts/story_01/smoke.rpy:521
 translate crowdin ev_060_2daeee0f:
 
     # tMax 04 "И за этим я с удовольствием понаблюдаю. Да и помимо этого мне есть, что попросить. Главное поймать и уговорить..."
     tMax 04 "И за этим я с удовольствием понаблюдаю. Да и помимо этого мне есть, что попросить. Главное поймать и уговорить..."
 
-# game/scripts/story_01/smoke.rpy:524
+# game/scripts/story_01/smoke.rpy:534
 translate crowdin ev_061_e661db54:
 
     # Alice 16 "Ты, Макс, сволочь! Вообще никак не попытался меня оправдать, а ведь обещал!"
     Alice 16 "Ты, Макс, сволочь! Вообще никак не попытался меня оправдать, а ведь обещал!"
 
-# game/scripts/story_01/smoke.rpy:525
+# game/scripts/story_01/smoke.rpy:535
 translate crowdin ev_061_bb6a9d54:
 
     # Max 12 "Я пытался! Прямо перед тем, как ты пришла. Просто мама не поверила..."
     Max 12 "Я пытался! Прямо перед тем, как ты пришла. Просто мама не поверила..."
 
-# game/scripts/story_01/smoke.rpy:526
+# game/scripts/story_01/smoke.rpy:536
 translate crowdin ev_061_a094bd04:
 
     # Alice 15 "Иди ты нафиг! Помощничек, блин, нашёлся!"
     Alice 15 "Иди ты нафиг! Помощничек, блин, нашёлся!"
 
-# game/scripts/story_01/smoke.rpy:527
+# game/scripts/story_01/smoke.rpy:537
 translate crowdin ev_061_55ac670d:
 
     # Max 16 "Извини. Так уж получилось."
     Max 16 "Извини. Так уж получилось."
 
-# game/scripts/story_01/smoke.rpy:538
+# game/scripts/story_01/smoke.rpy:548
 translate crowdin ev_136_f02b4d6c:
 
     # tMax 12 "Все эти договорённости с Алисой, конечно, прикольны... Только вот за курение этой дряни, на самом деле, стоило бы её отшлёпать хорошенько."
     tMax 12 "Все эти договорённости с Алисой, конечно, прикольны... Только вот за курение этой дряни, на самом деле, стоило бы её отшлёпать хорошенько."
 
-# game/scripts/story_01/smoke.rpy:541
+# game/scripts/story_01/smoke.rpy:551
 translate crowdin ev_136_6feb3d6d:
 
     # tMax 13 "Рано или поздно Алиса попадётся и тогда, до кучи, от мамы может прилететь и мне, как покрывавшему сестру. Но сдавать Алису я пока не хочу..."
     tMax 13 "Рано или поздно Алиса попадётся и тогда, до кучи, от мамы может прилететь и мне, как покрывавшему сестру. Но сдавать Алису я пока не хочу..."
 
-# game/scripts/story_01/smoke.rpy:543
+# game/scripts/story_01/smoke.rpy:553
 translate crowdin ev_136_880f02be:
 
     # tMax 13 "Рано или поздно Алиса снова попадётся и тогда, до кучи, от мамы может прилететь и мне, как покрывавшему сестру. Но сдавать Алису я больше не хочу, по крайней мере пока..."
     tMax 13 "Рано или поздно Алиса снова попадётся и тогда, до кучи, от мамы может прилететь и мне, как покрывавшему сестру. Но сдавать Алису я больше не хочу, по крайней мере пока..."
 
-# game/scripts/story_01/smoke.rpy:545
+# game/scripts/story_01/smoke.rpy:555
 translate crowdin ev_136_163d7bff:
 
     # tMax 16 "Сам бы с удовольствием её отшлёпал, но это опасно для моего здоровья. Да что там для здоровья, для жизни!"
     tMax 16 "Сам бы с удовольствием её отшлёпал, но это опасно для моего здоровья. Да что там для здоровья, для жизни!"
 
-# game/scripts/story_01/smoke.rpy:546
+# game/scripts/story_01/smoke.rpy:556
 translate crowdin ev_136_21339ee2:
 
     # tMax 11 "Поэтому лучше подождать с этим и посмотреть, как будут развиваться наши с Алисой взаимоотношения. Как знать, вдруг всё станет настолько хорошо, что и отшлёпать её будет абсолютно неопасно..."
@@ -908,27 +914,27 @@ translate crowdin strings:
     old "{i}подкрасться{/i}"
     new "{i}подкрасться{/i}"
 
-    # game/scripts/story_01/smoke.rpy:416
+    # game/scripts/story_01/smoke.rpy:426
     old "Я же должен знать, что ты тут в рот берёшь..."
     new "Я же должен знать, что ты тут в рот берёшь..."
 
-    # game/scripts/story_01/smoke.rpy:421
+    # game/scripts/story_01/smoke.rpy:431
     old "Нельзя просто взять и пройти мимо такой попки!"
     new "Нельзя просто взять и пройти мимо такой попки!"
 
-    # game/scripts/story_01/smoke.rpy:432
+    # game/scripts/story_01/smoke.rpy:442
     old "Я {b}БОЛЬШОЙ{/b} извращенец! Показать?"
     new "Я {b}БОЛЬШОЙ{/b} извращенец! Показать?"
 
-    # game/scripts/story_01/smoke.rpy:448
+    # game/scripts/story_01/smoke.rpy:458
     old "Нельзя прикрываться! Так нечестно!"
     new "Нельзя прикрываться! Так нечестно!"
 
-    # game/scripts/story_01/smoke.rpy:484
+    # game/scripts/story_01/smoke.rpy:494
     old "Дай потрогать твои сиськи..."
     new "Дай потрогать твои сиськи..."
 
-    # game/scripts/story_01/smoke.rpy:486
+    # game/scripts/story_01/smoke.rpy:496
     old "Хочу посмотреть, как ты ласкаешь себя..."
     new "Хочу посмотреть, как ты ласкаешь себя..."
 

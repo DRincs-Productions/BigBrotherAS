@@ -1,28 +1,36 @@
-﻿# TODO: Translation updated at 2026-07-03 17:21 #|#|# # §translate crowdin strings: #|#|# # game/scripts/engine/02_func.rpy:486
+﻿# TODO: Translation updated at 2026-11-29 18:28 #|#|# # §translate crowdin strings: #|#|# # game/scripts/engine/02_func.rpy:496
 msgid "Скрытность"
 msgstr "Скрытность"
 
-# game/scripts/engine/02_func.rpy:487
+# game/scripts/engine/02_func.rpy:497
 msgid "Убеждение"
 msgstr "Убеждение"
 
-# game/scripts/engine/02_func.rpy:488
+# game/scripts/engine/02_func.rpy:498
 msgid "Массаж"
 msgstr "Массаж"
 
-# game/scripts/engine/02_func.rpy:496
+# game/scripts/engine/02_func.rpy:501
+msgid "Поцелуи"
+msgstr "Поцелуи"
+
+# game/scripts/engine/02_func.rpy:502
+msgid "Выносливость"
+msgstr "Выносливость"
+
+# game/scripts/engine/02_func.rpy:510
 msgid "Настроение {char_name}"
 msgstr "Настроение {char_name}"
 
-# game/scripts/engine/02_func.rpy:496
+# game/scripts/engine/02_func.rpy:510
 msgid "мамы"
 msgstr "мамы"
 
-# game/scripts/engine/02_func.rpy:1043
+# game/scripts/engine/02_func.rpy:1061
 msgid "Галерея снов обновлена!"
 msgstr "Галерея снов обновлена!"
 
-# game/scripts/engine/02_func.rpy:1058
+# game/scripts/engine/02_func.rpy:1076
 msgid "Галерея дополнений обновлена!"
 msgstr "Галерея дополнений обновлена!"
 

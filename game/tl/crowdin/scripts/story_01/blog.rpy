@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-07-03 17:20
+﻿# TODO: Translation updated at 2026-11-29 18:28
 
 # game/scripts/story_01/blog.rpy:12
 translate crowdin ev_017_423a776a:
@@ -2767,10 +2767,10 @@ translate crowdin ev_126_part_3_8447dcf6:
     Alice 06 "Со стула, наверное, вам будет меня видно ещё лучше... Похоже на то. Как вам? У кого-то из вас руки всё ещё на столе?"
 
 # game/scripts/story_01/blog.rpy:1734
-translate crowdin ev_126_part_3_3a600252:
+translate crowdin ev_126_part_3_76a88116:
 
-    # tMax 06 "Чёрт, если бы не Лиза, то я бы уже во всю полировал свой штуцер! Ох, как же хочется засадить в эту упругую попку..."
-    tMax 06 "Чёрт, если бы не Лиза, то я бы уже во всю полировал свой штуцер! Ох, как же хочется засадить в эту упругую попку..."
+    # tMax 06 "Чёрт, если бы не Лиза, то я бы уже вовсю полировал свой штуцер! Ох, как же хочется засадить в эту упругую попку..."
+    tMax 06 "Чёрт, если бы не Лиза, то я бы уже вовсю полировал свой штуцер! Ох, как же хочется засадить в эту упругую попку..."
 
 # game/scripts/story_01/blog.rpy:1738
 translate crowdin ev_126_part_3_d13c6033:
@@ -2886,1333 +2886,1333 @@ translate crowdin ev_126_part_3_ad0b131b:
     # tMax 06 "Зашибись, я смог попасть в приват к Алисе! Ухх... Сейчас как пообщаемся с тобой, сестрёнка, так пообщаемся..." nointeract
     tMax 06 "Зашибись, я смог попасть в приват к Алисе! Ухх... Сейчас как пообщаемся с тобой, сестрёнка, так пообщаемся..." nointeract
 
-# game/scripts/story_01/blog.rpy:1876
+# game/scripts/story_01/blog.rpy:1877
 translate crowdin ev_134_bf853ccf:
 
     # Alice 01 "Приветик, Майк!"
     Alice 01 "Приветик, Майк!"
 
-# game/scripts/story_01/blog.rpy:1877
+# game/scripts/story_01/blog.rpy:1878
 translate crowdin ev_134_7ff080d6:
 
     # Max 01 "Привет, Мелисса!"
     Max 01 "Привет, Мелисса!"
 
-# game/scripts/story_01/blog.rpy:1878
+# game/scripts/story_01/blog.rpy:1879
 translate crowdin ev_134_0f3f504e:
 
     # Alice 02 "Спасибо, что решил со мной пообщаться. Надеюсь, это будет приятный чат."
     Alice 02 "Спасибо, что решил со мной пообщаться. Надеюсь, это будет приятный чат."
 
-# game/scripts/story_01/blog.rpy:1879
+# game/scripts/story_01/blog.rpy:1880
 translate crowdin ev_134_334dc94e:
 
     # Max 11 "Я первый раз на приватной трансляции. Как у тебя тут всё устроено?"
     Max 11 "Я первый раз на приватной трансляции. Как у тебя тут всё устроено?"
 
-# game/scripts/story_01/blog.rpy:1880
+# game/scripts/story_01/blog.rpy:1881
 translate crowdin ev_134_569f0760:
 
     # Alice 04 "Знаешь, я ведь занимаюсь этим недавно, поэтому особо-то и никак. Пока я просто общаюсь со своими «особыми» зрителями, а они обычно пытаются меня раздеть."
     Alice 04 "Знаешь, я ведь занимаюсь этим недавно, поэтому особо-то и никак. Пока я просто общаюсь со своими «особыми» зрителями, а они обычно пытаются меня раздеть."
 
-# game/scripts/story_01/blog.rpy:1881
+# game/scripts/story_01/blog.rpy:1882
 translate crowdin ev_134_ae510b10:
 
     # Max 12 "И как, успешно пытаются?"
     Max 12 "И как, успешно пытаются?"
 
-# game/scripts/story_01/blog.rpy:1882
+# game/scripts/story_01/blog.rpy:1883
 translate crowdin ev_134_6a325d23:
 
     # Alice 06 "Ну-у-у... По разному. Всё зависит от того, насколько мне приятно общение с ними."
     Alice 06 "Ну-у-у... По разному. Всё зависит от того, насколько мне приятно общение с ними."
 
-# game/scripts/story_01/blog.rpy:1883
+# game/scripts/story_01/blog.rpy:1884
 translate crowdin ev_134_c9818d5b:
 
     # Max 13 "Много неадекватных запросов от них?"
     Max 13 "Много неадекватных запросов от них?"
 
-# game/scripts/story_01/blog.rpy:1884
+# game/scripts/story_01/blog.rpy:1885
 translate crowdin ev_134_7d391c49:
 
     # Alice 02 "Хватает... Особенно, чем дольше общаемся, тем таких запросов больше. Но, что это мы всё о других, как твои дела?"
     Alice 02 "Хватает... Особенно, чем дольше общаемся, тем таких запросов больше. Но, что это мы всё о других, как твои дела?"
 
-# game/scripts/story_01/blog.rpy:1885
+# game/scripts/story_01/blog.rpy:1886
 translate crowdin ev_134_4853c96b:
 
     # Max 02 "В целом, всё довольно неплохо. А как у тебя?"
     Max 02 "В целом, всё довольно неплохо. А как у тебя?"
 
-# game/scripts/story_01/blog.rpy:1886
+# game/scripts/story_01/blog.rpy:1887
 translate crowdin ev_134_61d167c5:
 
     # Alice 01 "Тоже вполне неплохо. Я недавно переехала в новый город. Правда, при переезде потерялась моя одежда и всё остальное. Поэтому у меня сейчас пока скромный гардероб."
     Alice 01 "Тоже вполне неплохо. Я недавно переехала в новый город. Правда, при переезде потерялась моя одежда и всё остальное. Поэтому у меня сейчас пока скромный гардероб."
 
-# game/scripts/story_01/blog.rpy:1887
+# game/scripts/story_01/blog.rpy:1888
 translate crowdin ev_134_0cb4130e:
 
     # Max 11 "Должно быть очень обидно всё потерять... А есть что-то сексуальное, что ты не надеваешь во время общих трансляций?"
     Max 11 "Должно быть очень обидно всё потерять... А есть что-то сексуальное, что ты не надеваешь во время общих трансляций?"
 
-# game/scripts/story_01/blog.rpy:1892
+# game/scripts/story_01/blog.rpy:1893
 translate crowdin ev_134_4d0aa85e:
 
     # Alice 04 "Может быть... Если хочешь, то я могу переодеться в то, что ты ещё не видел? Или во что-то из того, что я надеваю на своих общих трансляциях?" nointeract
     Alice 04 "Может быть... Если хочешь, то я могу переодеться в то, что ты ещё не видел? Или во что-то из того, что я надеваю на своих общих трансляциях?" nointeract
 
-# game/scripts/story_01/blog.rpy:1894
+# game/scripts/story_01/blog.rpy:1895
 translate crowdin ev_134_5b3aa12e:
 
     # Alice 02 "Тогда я сейчас же это надену. Скоро вернусь..."
     Alice 02 "Тогда я сейчас же это надену. Скоро вернусь..."
 
-# game/scripts/story_01/blog.rpy:1897
+# game/scripts/story_01/blog.rpy:1898
 translate crowdin ev_134_355cd574:
 
     # Alice 03 "Вам тут всем, Майк, сразу хочется без одежды. Ты не думал, что я не настолько безнравная и могу стесняться?"
     Alice 03 "Вам тут всем, Майк, сразу хочется без одежды. Ты не думал, что я не настолько безнравная и могу стесняться?"
 
-# game/scripts/story_01/blog.rpy:1898
+# game/scripts/story_01/blog.rpy:1899
 translate crowdin ev_134_2d640341:
 
     # Max 03 "Я тебя всего лишь проверяю. С радостью увидел бы тебя в чём-нибудь новеньком из одежды..."
     Max 03 "Я тебя всего лишь проверяю. С радостью увидел бы тебя в чём-нибудь новеньком из одежды..."
 
-# game/scripts/story_01/blog.rpy:1899
+# game/scripts/story_01/blog.rpy:1900
 translate crowdin ev_134_fc1cc1dc:
 
     # Alice 02 "А вот это меня уже радует. Сейчас надену и вернусь..."
     Alice 02 "А вот это меня уже радует. Сейчас надену и вернусь..."
 
-# game/scripts/story_01/blog.rpy:1901
+# game/scripts/story_01/blog.rpy:1902
 translate crowdin ev_134_23fb1509:
 
     # Max 12 "Подожди! Ты что, будешь переодеваться снова за кадром, как и на общей трансляции?"
     Max 12 "Подожди! Ты что, будешь переодеваться снова за кадром, как и на общей трансляции?"
 
-# game/scripts/story_01/blog.rpy:1902
+# game/scripts/story_01/blog.rpy:1903
 translate crowdin ev_134_180bea11:
 
     # Alice 12 "Ну-у-у... Мы же с тобой только познакомились, Майк, а ты уже хочешь, чтобы я перед тобой разделась. Я стесняюсь..."
     Alice 12 "Ну-у-у... Мы же с тобой только познакомились, Майк, а ты уже хочешь, чтобы я перед тобой разделась. Я стесняюсь..."
 
-# game/scripts/story_01/blog.rpy:1903
+# game/scripts/story_01/blog.rpy:1904
 translate crowdin ev_134_df6f750f:
 
     # Max 13 "Тогда получается, что этот приват не особо-то и отличается от общей трансляции."
     Max 13 "Тогда получается, что этот приват не особо-то и отличается от общей трансляции."
 
-# game/scripts/story_01/blog.rpy:1904
+# game/scripts/story_01/blog.rpy:1905
 translate crowdin ev_134_6d68a8ed:
 
     # Alice 15 "Я не хочу вот так сразу светить своими прелестями. Возможно, потом..."
     Alice 15 "Я не хочу вот так сразу светить своими прелестями. Возможно, потом..."
 
-# game/scripts/story_01/blog.rpy:1905
+# game/scripts/story_01/blog.rpy:1906
 translate crowdin ev_134_3f3b09ae:
 
     # Max 04 "Так не свети. Можно же красиво переодеться, скрывая самое интересное?"
     Max 04 "Так не свети. Можно же красиво переодеться, скрывая самое интересное?"
 
-# game/scripts/story_01/blog.rpy:1907
+# game/scripts/story_01/blog.rpy:1908
 translate crowdin ev_134_e11abba2:
 
     # Alice 11 "Хм... Пожалуй, такое у меня может получиться. Не знаю, насколько красиво это будет, но надеюсь тебе понравится. Только камеру сейчас подвину..." nointeract
     Alice 11 "Хм... Пожалуй, такое у меня может получиться. Не знаю, насколько красиво это будет, но надеюсь тебе понравится. Только камеру сейчас подвину..." nointeract
 
-# game/scripts/story_01/blog.rpy:1913
+# game/scripts/story_01/blog.rpy:1914
 translate crowdin ev_134_d3ef0d4b:
 
     # Alice 04 "Если я всё-таки что-то засвечу, то считай тебе очень повезло, Майк!"
     Alice 04 "Если я всё-таки что-то засвечу, то считай тебе очень повезло, Майк!"
 
-# game/scripts/story_01/blog.rpy:1914
+# game/scripts/story_01/blog.rpy:1915
 translate crowdin ev_134_21873fae:
 
     # Max 11 "Пока как-то не очень везёт. Но ты смотришься всё-равно классно..."
     Max 11 "Пока как-то не очень везёт. Но ты смотришься всё-равно классно..."
 
-# game/scripts/story_01/blog.rpy:1918
+# game/scripts/story_01/blog.rpy:1919
 translate crowdin ev_134_37bc005c:
 
     # Alice 03 "Мой младший брат постоянно пытается подловить меня на таких моментах. Поэтому некоторый опыт, как скрыть лишнее от глаз, у меня есть."
     Alice 03 "Мой младший брат постоянно пытается подловить меня на таких моментах. Поэтому некоторый опыт, как скрыть лишнее от глаз, у меня есть."
 
-# game/scripts/story_01/blog.rpy:1919
+# game/scripts/story_01/blog.rpy:1920
 translate crowdin ev_134_ed157876:
 
     # Max 04 "Разве его можно за это винить? Ты просто не представляешь, насколько у тебя соблазнительная попка!"
     Max 04 "Разве его можно за это винить? Ты просто не представляешь, насколько у тебя соблазнительная попка!"
 
-# game/scripts/story_01/blog.rpy:1923
+# game/scripts/story_01/blog.rpy:1924
 translate crowdin ev_134_de800b14:
 
     # Alice 05 "Спасибо, Майк! Дальше мне придётся одеваться за кадром, иначе ты слишком многое увидишь для нашего первого привата."
     Alice 05 "Спасибо, Майк! Дальше мне придётся одеваться за кадром, иначе ты слишком многое увидишь для нашего первого привата."
 
-# game/scripts/story_01/blog.rpy:1924
+# game/scripts/story_01/blog.rpy:1925
 translate crowdin ev_134_5818b746:
 
     # Max 14 "Эх..."
     Max 14 "Эх..."
 
-# game/scripts/story_01/blog.rpy:1926
+# game/scripts/story_01/blog.rpy:1927
 translate crowdin ev_134_4d449709:
 
     # Alice 01 "Не скучай, я недолго. Только поверну камеру..." nointeract
     Alice 01 "Не скучай, я недолго. Только поверну камеру..." nointeract
 
-# game/scripts/story_01/blog.rpy:1932
+# game/scripts/story_01/blog.rpy:1933
 translate crowdin ev_134_9d7733f9:
 
     # tMax 16 "Значит, вот так, да, Алиса? Как перед еле знакомыми мужиками раздеваться, так это почти запросто... А если чуть полуголую родной брат увидит, так сразу всё, преступление века!"
     tMax 16 "Значит, вот так, да, Алиса? Как перед еле знакомыми мужиками раздеваться, так это почти запросто... А если чуть полуголую родной брат увидит, так сразу всё, преступление века!"
 
-# game/scripts/story_01/blog.rpy:1933
+# game/scripts/story_01/blog.rpy:1934
 translate crowdin ev_134_b1da3280:
 
     # tMax 13 "Может быть, во время этого привата или следующих, получится узнать у неё больше о себе? Вернее об её отношении ко мне..."
     tMax 13 "Может быть, во время этого привата или следующих, получится узнать у неё больше о себе? Вернее об её отношении ко мне..."
 
-# game/scripts/story_01/blog.rpy:1939
+# game/scripts/story_01/blog.rpy:1940
 translate crowdin ev_134_46b8920c:
 
     # Alice 02 "Эй, Майк! Я же сказала, что недолго. Что скажешь, тебе нравится это нижнее бельё?"
     Alice 02 "Эй, Майк! Я же сказала, что недолго. Что скажешь, тебе нравится это нижнее бельё?"
 
-# game/scripts/story_01/blog.rpy:1940
+# game/scripts/story_01/blog.rpy:1941
 translate crowdin ev_134_30c1321a:
 
     # Max 01 "Хм... Объективную оценку здесь можно дать, только увидев, как оно смотрится на тебе сзади..."
     Max 01 "Хм... Объективную оценку здесь можно дать, только увидев, как оно смотрится на тебе сзади..."
 
-# game/scripts/story_01/blog.rpy:1942
+# game/scripts/story_01/blog.rpy:1943
 translate crowdin ev_134_71654b1a:
 
     # Alice 12 "Сзади? Ну... Даже не знаю. Сзади эти трусики полупрозрачные... А я и так уже тебя немного порадовала, пока была у зеркала..." nointeract
     Alice 12 "Сзади? Ну... Даже не знаю. Сзади эти трусики полупрозрачные... А я и так уже тебя немного порадовала, пока была у зеркала..." nointeract
 
-# game/scripts/story_01/blog.rpy:1951
+# game/scripts/story_01/blog.rpy:1952
 translate crowdin ev_134_047b5706:
 
     # Alice 05 "Ладно, Майк, сегодня я побалую тебя ещё немного..."
     Alice 05 "Ладно, Майк, сегодня я побалую тебя ещё немного..."
 
-# game/scripts/story_01/blog.rpy:1952
+# game/scripts/story_01/blog.rpy:1953
 translate crowdin ev_134_2529dd44:
 
     # Max 05 "Ух ты, класс!"
     Max 05 "Ух ты, класс!"
 
-# game/scripts/story_01/blog.rpy:1953
+# game/scripts/story_01/blog.rpy:1954
 translate crowdin ev_134_8decfe87:
 
     # Alice 04 "Всё, теперь ты в полной мере оценил на мне это бельё. Нравится?"
     Alice 04 "Всё, теперь ты в полной мере оценил на мне это бельё. Нравится?"
 
-# game/scripts/story_01/blog.rpy:1954
+# game/scripts/story_01/blog.rpy:1955
 translate crowdin ev_134_b5edf5e0:
 
     # Max 11 "Не то слово! Правда, такую обалденную попку не должно скрывать столько ткани, даже полупрозрачной. Тебе больше идут трусики поуже..."
     Max 11 "Не то слово! Правда, такую обалденную попку не должно скрывать столько ткани, даже полупрозрачной. Тебе больше идут трусики поуже..."
 
-# game/scripts/story_01/blog.rpy:1958
+# game/scripts/story_01/blog.rpy:1959
 translate crowdin ev_134_3c881205:
 
     # Alice 12 "Ну, вот... А я старалась, выбирала по-сексуальнее..."
     Alice 12 "Ну, вот... А я старалась, выбирала по-сексуальнее..."
 
-# game/scripts/story_01/blog.rpy:1959
+# game/scripts/story_01/blog.rpy:1960
 translate crowdin ev_134_e2087a7d:
 
     # Max 04 "Я всё равно в восторге! А если ты ещё и лифчик приспустишь или трусики..."
     Max 04 "Я всё равно в восторге! А если ты ещё и лифчик приспустишь или трусики..."
 
-# game/scripts/story_01/blog.rpy:1964
+# game/scripts/story_01/blog.rpy:1965
 translate crowdin ev_134_30215588:
 
     # Alice 15 "Нет, Майк, лучше давай в следующий раз... Конечно, если ты снова захочешь увидеть меня в этом белье. Сегодня я ещё пока стесняюсь."
     Alice 15 "Нет, Майк, лучше давай в следующий раз... Конечно, если ты снова захочешь увидеть меня в этом белье. Сегодня я ещё пока стесняюсь."
 
-# game/scripts/story_01/blog.rpy:1965
+# game/scripts/story_01/blog.rpy:1966
 translate crowdin ev_134_e866caf1:
 
     # Max 16 "Эх... Печаль..."
     Max 16 "Эх... Печаль..."
 
-# game/scripts/story_01/blog.rpy:1969
+# game/scripts/story_01/blog.rpy:1970
 translate crowdin ev_134_e35d20cd:
 
     # Alice 03 "Разве что, вот так... Совсем-совсем немножко..."
     Alice 03 "Разве что, вот так... Совсем-совсем немножко..."
 
-# game/scripts/story_01/blog.rpy:1970
+# game/scripts/story_01/blog.rpy:1971
 translate crowdin ev_134_dfd51453:
 
     # Max 03 "Ох! А это неплохо! Вот бы ты ещё лифчик приспустила или трусики..."
     Max 03 "Ох! А это неплохо! Вот бы ты ещё лифчик приспустила или трусики..."
 
-# game/scripts/story_01/blog.rpy:1972
+# game/scripts/story_01/blog.rpy:1973
 translate crowdin ev_134_e59d0eba:
 
     # Alice 11 "Ну, Майк! Вот это уже точно не в этот раз! Может, не очень-то и заметно, но я девушка скромная."
     Alice 11 "Ну, Майк! Вот это уже точно не в этот раз! Может, не очень-то и заметно, но я девушка скромная."
 
-# game/scripts/story_01/blog.rpy:1973
+# game/scripts/story_01/blog.rpy:1974
 translate crowdin ev_134_dd5d274b:
 
     # Max 12 "А, ну, раз так, то ладно. Значит, в другой раз..."
     Max 12 "А, ну, раз так, то ладно. Значит, в другой раз..."
 
-# game/scripts/story_01/blog.rpy:1976
+# game/scripts/story_01/blog.rpy:1977
 translate crowdin ev_134_120b5664:
 
     # Alice 02 "Да, Майк, лучше давай в следующий раз... Конечно, если ты снова захочешь увидеть меня в этом белье. Сегодня я ещё пока стесняюсь."
     Alice 02 "Да, Майк, лучше давай в следующий раз... Конечно, если ты снова захочешь увидеть меня в этом белье. Сегодня я ещё пока стесняюсь."
 
-# game/scripts/story_01/blog.rpy:1977
+# game/scripts/story_01/blog.rpy:1978
 translate crowdin ev_134_e866caf1_1:
 
     # Max 16 "Эх... Печаль..."
     Max 16 "Эх... Печаль..."
 
-# game/scripts/story_01/blog.rpy:1981
+# game/scripts/story_01/blog.rpy:1982
 translate crowdin ev_134_f0988bfb:
 
     # Alice 01 "Думаю, пора нам закругляться. Надеюсь, ещё пообщаемся, Майк. Жду тебя снова в моём привате. Целую..."
     Alice 01 "Думаю, пора нам закругляться. Надеюсь, ещё пообщаемся, Майк. Жду тебя снова в моём привате. Целую..."
 
-# game/scripts/story_01/blog.rpy:1983
+# game/scripts/story_01/blog.rpy:1984
 translate crowdin ev_134_548aa3f2:
 
     # Max 01 "Пока, Мелисса!" nointeract
     Max 01 "Пока, Мелисса!" nointeract
 
-# game/scripts/story_01/blog.rpy:1992
+# game/scripts/story_01/blog.rpy:1993
 translate crowdin ev_134_203d594d:
 
     # tMax 11 "Ох, сестрёнка... Развратница ты у нас. И думается мне, со временем, ты ещё много чего мне покажешь на этих приватных трансляциях..."
     tMax 11 "Ох, сестрёнка... Развратница ты у нас. И думается мне, со временем, ты ещё много чего мне покажешь на этих приватных трансляциях..."
 
-# game/scripts/story_01/blog.rpy:1994
+# game/scripts/story_01/blog.rpy:1995
 translate crowdin ev_134_1039e854:
 
     # tMax 11 "Ох, сестрёнка... Я всё равно знаю, что ты у нас развратница. И думается мне, со временем, ты ещё много чего мне покажешь на этих приватных трансляциях..."
     tMax 11 "Ох, сестрёнка... Я всё равно знаю, что ты у нас развратница. И думается мне, со временем, ты ещё много чего мне покажешь на этих приватных трансляциях..."
 
-# game/scripts/story_01/blog.rpy:2007
+# game/scripts/story_01/blog.rpy:2008
 translate crowdin ev_135_bf853ccf:
 
     # Alice 01 "Приветик, Майк!"
     Alice 01 "Приветик, Майк!"
 
-# game/scripts/story_01/blog.rpy:2008
+# game/scripts/story_01/blog.rpy:2009
 translate crowdin ev_135_7ff080d6:
 
     # Max 01 "Привет, Мелисса!"
     Max 01 "Привет, Мелисса!"
 
-# game/scripts/story_01/blog.rpy:2009
+# game/scripts/story_01/blog.rpy:2010
 translate crowdin ev_135_1edeb294:
 
     # Alice 02 "Я рада, что ты снова решил заглянуть ко мне в приват. Как поживаешь?"
     Alice 02 "Я рада, что ты снова решил заглянуть ко мне в приват. Как поживаешь?"
 
-# game/scripts/story_01/blog.rpy:2010
+# game/scripts/story_01/blog.rpy:2011
 translate crowdin ev_135_918d68df:
 
     # Max 02 "У меня всё супер! А как у тебя?"
     Max 02 "У меня всё супер! А как у тебя?"
 
-# game/scripts/story_01/blog.rpy:2011
+# game/scripts/story_01/blog.rpy:2012
 translate crowdin ev_135_cfb9dd21:
 
     # Alice 04 "Не супер, но тоже неплохо. Пообщаемся так или мне лучше надеть то самое тёмное бельё?"
     Alice 04 "Не супер, но тоже неплохо. Пообщаемся так или мне лучше надеть то самое тёмное бельё?"
 
-# game/scripts/story_01/blog.rpy:2012
+# game/scripts/story_01/blog.rpy:2013
 translate crowdin ev_135_b84c9fec:
 
     # Max 11 "Конечно, надевай! Ведь где ещё я могу увидеть тебя в нём, кроме как не в привате?"
     Max 11 "Конечно, надевай! Ведь где ещё я могу увидеть тебя в нём, кроме как не в привате?"
 
-# game/scripts/story_01/blog.rpy:2014
+# game/scripts/story_01/blog.rpy:2015
 translate crowdin ev_135_640829a8:
 
     # Alice 02 "Сейчас же надену. Только камеру подвину..." nointeract
     Alice 02 "Сейчас же надену. Только камеру подвину..." nointeract
 
-# game/scripts/story_01/blog.rpy:2021
+# game/scripts/story_01/blog.rpy:2022
 translate crowdin ev_135_90a79481:
 
     # Alice 03 "Мне показалось в прошлый раз, что тебе оно не особо понравилось?"
     Alice 03 "Мне показалось в прошлый раз, что тебе оно не особо понравилось?"
 
-# game/scripts/story_01/blog.rpy:2023
+# game/scripts/story_01/blog.rpy:2024
 translate crowdin ev_135_10eeab17:
 
     # Alice 03 "Я что-то в прошлый раз не спросила, но похоже, что тебе понравилось моё тёмное бельё?"
     Alice 03 "Я что-то в прошлый раз не спросила, но похоже, что тебе понравилось моё тёмное бельё?"
 
-# game/scripts/story_01/blog.rpy:2024
+# game/scripts/story_01/blog.rpy:2025
 translate crowdin ev_135_bfc282b7:
 
     # Max 03 "В нём есть и плюсы и минусы, но каким бы оно ни было - это просто аксессуар. Мне больше интересно, на ком это бельё."
     Max 03 "В нём есть и плюсы и минусы, но каким бы оно ни было - это просто аксессуар. Мне больше интересно, на ком это бельё."
 
-# game/scripts/story_01/blog.rpy:2028
+# game/scripts/story_01/blog.rpy:2029
 translate crowdin ev_135_4c8c75c0:
 
     # Alice 11 "Хм... И зачем я тогда всё это на себя надеваю из раза в раз?"
     Alice 11 "Хм... И зачем я тогда всё это на себя надеваю из раза в раз?"
 
-# game/scripts/story_01/blog.rpy:2029
+# game/scripts/story_01/blog.rpy:2030
 translate crowdin ev_135_d38ff598:
 
     # Max 04 "Хороший вопрос... Оставайся всегда голенькой!"
     Max 04 "Хороший вопрос... Оставайся всегда голенькой!"
 
-# game/scripts/story_01/blog.rpy:2034
+# game/scripts/story_01/blog.rpy:2035
 translate crowdin ev_135_70beaa88:
 
     # Alice 06 "Это звучит так заманчиво, Майк! Но... к такому я пока ещё не готова, поэтому надену бельё за кадром. Я отверну камеру, чтобы ты не подглядывал. Я недолго..." nointeract
     Alice 06 "Это звучит так заманчиво, Майк! Но... к такому я пока ещё не готова, поэтому надену бельё за кадром. Я отверну камеру, чтобы ты не подглядывал. Я недолго..." nointeract
 
-# game/scripts/story_01/blog.rpy:2040
+# game/scripts/story_01/blog.rpy:2041
 translate crowdin ev_135_f899ca16:
 
     # tMax 12 "Эх... Всё продолжает скромницу из себя изображать. Знать бы, как долго это будет продолжаться, а то можно кучу денег потерять..."
     tMax 12 "Эх... Всё продолжает скромницу из себя изображать. Знать бы, как долго это будет продолжаться, а то можно кучу денег потерять..."
 
-# game/scripts/story_01/blog.rpy:2045
+# game/scripts/story_01/blog.rpy:2046
 translate crowdin ev_135_33459a8d:
 
     # Alice 04 "А вот и я, Майк! Успел соскучиться по мне?"
     Alice 04 "А вот и я, Майк! Успел соскучиться по мне?"
 
-# game/scripts/story_01/blog.rpy:2046
+# game/scripts/story_01/blog.rpy:2047
 translate crowdin ev_135_ebba2c18:
 
     # Max 02 "Немного... Соблазнительно смотришься!"
     Max 02 "Немного... Соблазнительно смотришься!"
 
-# game/scripts/story_01/blog.rpy:2048
+# game/scripts/story_01/blog.rpy:2049
 translate crowdin ev_135_e30d3d87:
 
     # Alice 05 "Спасибо! Всё же интереснее, когда с девушки есть, что стянуть из одежды, правда ведь?" nointeract
     Alice 05 "Спасибо! Всё же интереснее, когда с девушки есть, что стянуть из одежды, правда ведь?" nointeract
 
-# game/scripts/story_01/blog.rpy:2051
+# game/scripts/story_01/blog.rpy:2052
 translate crowdin ev_135_e89c0722:
 
     # Alice 02 "Ммм... И куда, интересно, шалунишка-Майк потянул бы свои руки, если бы пришлось выбирать, вверх или вниз?" nointeract
     Alice 02 "Ммм... И куда, интересно, шалунишка-Майк потянул бы свои руки, если бы пришлось выбирать, вверх или вниз?" nointeract
 
-# game/scripts/story_01/blog.rpy:2055
+# game/scripts/story_01/blog.rpy:2056
 translate crowdin ev_135_9b7ef66d:
 
     # Alice 11 "В самом деле?! Хм... Даже не представляю, кто бы мог такое обещать..."
     Alice 11 "В самом деле?! Хм... Даже не представляю, кто бы мог такое обещать..."
 
-# game/scripts/story_01/blog.rpy:2056
+# game/scripts/story_01/blog.rpy:2057
 translate crowdin ev_135_1a17eb69:
 
     # Max 16 "Эй! Что за кидалово?!"
     Max 16 "Эй! Что за кидалово?!"
 
-# game/scripts/story_01/blog.rpy:2060
+# game/scripts/story_01/blog.rpy:2061
 translate crowdin ev_135_22bfd1f0:
 
     # Alice 03 "Да я шучу, Майк! Хи-хи... Раз обещала повернуться, значит так и сделаю..."
     Alice 03 "Да я шучу, Майк! Хи-хи... Раз обещала повернуться, значит так и сделаю..."
 
-# game/scripts/story_01/blog.rpy:2061
+# game/scripts/story_01/blog.rpy:2062
 translate crowdin ev_135_2529dd44:
 
     # Max 05 "Ух ты, класс!"
     Max 05 "Ух ты, класс!"
 
-# game/scripts/story_01/blog.rpy:2062
+# game/scripts/story_01/blog.rpy:2063
 translate crowdin ev_135_8decfe87:
 
     # Alice 04 "Всё, теперь ты в полной мере оценил на мне это бельё. Нравится?"
     Alice 04 "Всё, теперь ты в полной мере оценил на мне это бельё. Нравится?"
 
-# game/scripts/story_01/blog.rpy:2063
+# game/scripts/story_01/blog.rpy:2064
 translate crowdin ev_135_b5edf5e0:
 
     # Max 11 "Не то слово! Правда, такую обалденную попку не должно скрывать столько ткани, даже полупрозрачной. Тебе больше идут трусики поуже..."
     Max 11 "Не то слово! Правда, такую обалденную попку не должно скрывать столько ткани, даже полупрозрачной. Тебе больше идут трусики поуже..."
 
-# game/scripts/story_01/blog.rpy:2067
+# game/scripts/story_01/blog.rpy:2068
 translate crowdin ev_135_3c881205:
 
     # Alice 12 "Ну, вот... А я старалась, выбирала по-сексуальнее..."
     Alice 12 "Ну, вот... А я старалась, выбирала по-сексуальнее..."
 
-# game/scripts/story_01/blog.rpy:2068
+# game/scripts/story_01/blog.rpy:2069
 translate crowdin ev_135_e2087a7d:
 
     # Max 04 "Я всё равно в восторге! А если ты ещё и лифчик приспустишь или трусики..."
     Max 04 "Я всё равно в восторге! А если ты ещё и лифчик приспустишь или трусики..."
 
-# game/scripts/story_01/blog.rpy:2069
+# game/scripts/story_01/blog.rpy:2070
 translate crowdin ev_135_a99c6c7d:
 
     # Alice 02 "Как ты разогнался, Майк! Хочешь поиграть в игру, куда шалунишка-Майк потянул бы свои руки, если бы пришлось выбирать, вверх или вниз?" nointeract
     Alice 02 "Как ты разогнался, Майк! Хочешь поиграть в игру, куда шалунишка-Майк потянул бы свои руки, если бы пришлось выбирать, вверх или вниз?" nointeract
 
-# game/scripts/story_01/blog.rpy:2075
+# game/scripts/story_01/blog.rpy:2076
 translate crowdin ev_135_72212630:
 
     # Alice 04 "Похоже, моя грудь не даёт тебе покоя ещё с общей трансляции... Хочешь, я покажу тебе немного больше того, что ты видишь сейчас?"
     Alice 04 "Похоже, моя грудь не даёт тебе покоя ещё с общей трансляции... Хочешь, я покажу тебе немного больше того, что ты видишь сейчас?"
 
-# game/scripts/story_01/blog.rpy:2076
+# game/scripts/story_01/blog.rpy:2077
 translate crowdin ev_135_94e88a0f:
 
     # Max 04 "Естественно!"
     Max 04 "Естественно!"
 
-# game/scripts/story_01/blog.rpy:2080
+# game/scripts/story_01/blog.rpy:2081
 translate crowdin ev_135_47e2a794:
 
     # Alice 03 "Только для тебя, Майк... Ты доволен тем, как я тебя сегодня балую?"
     Alice 03 "Только для тебя, Майк... Ты доволен тем, как я тебя сегодня балую?"
 
-# game/scripts/story_01/blog.rpy:2081
+# game/scripts/story_01/blog.rpy:2082
 translate crowdin ev_135_ea03370e:
 
     # Max 05 "Ты - супер! А можешь стянуть лифчик ещё ниже? Или даже вовсе его снять?!"
     Max 05 "Ты - супер! А можешь стянуть лифчик ещё ниже? Или даже вовсе его снять?!"
 
-# game/scripts/story_01/blog.rpy:2086
+# game/scripts/story_01/blog.rpy:2087
 translate crowdin ev_135_c1accbe4:
 
     # Alice 04 "Похоже, моя попка не даёт тебе покоя ещё с общей трансляции... Хочешь, я покажу тебе немного больше того, что ты видишь сейчас?"
     Alice 04 "Похоже, моя попка не даёт тебе покоя ещё с общей трансляции... Хочешь, я покажу тебе немного больше того, что ты видишь сейчас?"
 
-# game/scripts/story_01/blog.rpy:2087
+# game/scripts/story_01/blog.rpy:2088
 translate crowdin ev_135_eb8bea47:
 
     # Max 04 "А как же!"
     Max 04 "А как же!"
 
-# game/scripts/story_01/blog.rpy:2091
+# game/scripts/story_01/blog.rpy:2092
 translate crowdin ev_135_47e2a794_1:
 
     # Alice 03 "Только для тебя, Майк... Ты доволен тем, как я тебя сегодня балую?"
     Alice 03 "Только для тебя, Майк... Ты доволен тем, как я тебя сегодня балую?"
 
-# game/scripts/story_01/blog.rpy:2092
+# game/scripts/story_01/blog.rpy:2093
 translate crowdin ev_135_c7defae5:
 
     # Max 05 "Ты - обалденная! А можешь стянуть трусики ещё больше? Или даже вовсе их снять?!"
     Max 05 "Ты - обалденная! А можешь стянуть трусики ещё больше? Или даже вовсе их снять?!"
 
-# game/scripts/story_01/blog.rpy:2094
+# game/scripts/story_01/blog.rpy:2095
 translate crowdin ev_135_6f20b4fc:
 
     # Alice 02 "Хи-хи... Очень даже может быть, Майк, но не в этот раз. Я пока не готова так торопиться..."
     Alice 02 "Хи-хи... Очень даже может быть, Майк, но не в этот раз. Я пока не готова так торопиться..."
 
-# game/scripts/story_01/blog.rpy:2095
+# game/scripts/story_01/blog.rpy:2096
 translate crowdin ev_135_e866caf1:
 
     # Max 16 "Эх... Печаль..."
     Max 16 "Эх... Печаль..."
 
-# game/scripts/story_01/blog.rpy:2101
+# game/scripts/story_01/blog.rpy:2102
 translate crowdin ev_135_700f1be5:
 
     # Alice 01 "Не расстраивайся. Лучше расскажи, чем занимаешься?"
     Alice 01 "Не расстраивайся. Лучше расскажи, чем занимаешься?"
 
-# game/scripts/story_01/blog.rpy:2102
+# game/scripts/story_01/blog.rpy:2103
 translate crowdin ev_135_03a2258c:
 
     # Max 11 "Лежу на кровати и смотрю по ноутбуку твоё приватное шоу."
     Max 11 "Лежу на кровати и смотрю по ноутбуку твоё приватное шоу."
 
-# game/scripts/story_01/blog.rpy:2103
+# game/scripts/story_01/blog.rpy:2104
 translate crowdin ev_135_02bbaaf8:
 
     # Alice 02 "Это понятно. Я имела ввиду, кем ты работаешь?"
     Alice 02 "Это понятно. Я имела ввиду, кем ты работаешь?"
 
-# game/scripts/story_01/blog.rpy:2104
+# game/scripts/story_01/blog.rpy:2105
 translate crowdin ev_135_c38d6d83:
 
     # Max 12 "Строю свой бизнес. Пока ничего конкретного, я ещё только на самом начальном этапе, но небольшой доход уже есть."
     Max 12 "Строю свой бизнес. Пока ничего конкретного, я ещё только на самом начальном этапе, но небольшой доход уже есть."
 
-# game/scripts/story_01/blog.rpy:2105
+# game/scripts/story_01/blog.rpy:2106
 translate crowdin ev_135_7068631a:
 
     # Alice 04 "Здорово, что у нас обоих есть небольшой доход! Иначе, мы могли бы и не познакомиться."
     Alice 04 "Здорово, что у нас обоих есть небольшой доход! Иначе, мы могли бы и не познакомиться."
 
-# game/scripts/story_01/blog.rpy:2106
+# game/scripts/story_01/blog.rpy:2107
 translate crowdin ev_135_3af2975d:
 
     # Max 13 "Разве у тебя небольшой доход от этих трансляций?"
     Max 13 "Разве у тебя небольшой доход от этих трансляций?"
 
-# game/scripts/story_01/blog.rpy:2107
+# game/scripts/story_01/blog.rpy:2108
 translate crowdin ev_135_942113e6:
 
     # Alice 11 "Знаешь, здесь приличная комиссия и вывод средств раз в месяц. К тому же заработанное я собираюсь откладывать до поры до времени."
     Alice 11 "Знаешь, здесь приличная комиссия и вывод средств раз в месяц. К тому же заработанное я собираюсь откладывать до поры до времени."
 
-# game/scripts/story_01/blog.rpy:2108
+# game/scripts/story_01/blog.rpy:2109
 translate crowdin ev_135_b7c6cfba:
 
     # Max 11 "И на что будешь копить?"
     Max 11 "И на что будешь копить?"
 
-# game/scripts/story_01/blog.rpy:2109
+# game/scripts/story_01/blog.rpy:2110
 translate crowdin ev_135_8ae04587:
 
     # Alice 12 "На всякий случай. Мало ли у меня тут не заладятся дела и нужно будет поступать в колледж или съезжать от мамы."
     Alice 12 "На всякий случай. Мало ли у меня тут не заладятся дела и нужно будет поступать в колледж или съезжать от мамы."
 
-# game/scripts/story_01/blog.rpy:2110
+# game/scripts/story_01/blog.rpy:2111
 translate crowdin ev_135_02688519:
 
     # Max 01 "Понятно. Мама как, не достаёт тебя?"
     Max 01 "Понятно. Мама как, не достаёт тебя?"
 
-# game/scripts/story_01/blog.rpy:2114
+# game/scripts/story_01/blog.rpy:2115
 translate crowdin ev_135_6a0913de:
 
     # Alice 15 "Немного. Куда больше меня достаёт мой младший брат. У него ещё такой возраст, знаешь, максимально озабоченный..."
     Alice 15 "Немного. Куда больше меня достаёт мой младший брат. У него ещё такой возраст, знаешь, максимально озабоченный..."
 
-# game/scripts/story_01/blog.rpy:2115
+# game/scripts/story_01/blog.rpy:2116
 translate crowdin ev_135_dd7e41e2:
 
     # Max 03 "Понимаю. Ты уж там не сильно на него злись, он же всё-таки не виноват в том, что у него такая горячая сестрёнка."
     Max 03 "Понимаю. Ты уж там не сильно на него злись, он же всё-таки не виноват в том, что у него такая горячая сестрёнка."
 
-# game/scripts/story_01/blog.rpy:2116
+# game/scripts/story_01/blog.rpy:2117
 translate crowdin ev_135_87a3ea41:
 
     # Alice 12 "Я не злюсь. Просто, он ещё в добавок настолько хитрый, везучий и неуёмный, что аж обидно зачастую."
     Alice 12 "Я не злюсь. Просто, он ещё в добавок настолько хитрый, везучий и неуёмный, что аж обидно зачастую."
 
-# game/scripts/story_01/blog.rpy:2117
+# game/scripts/story_01/blog.rpy:2118
 translate crowdin ev_135_f6ccc4d5:
 
     # Max 13 "Обидно? В каком плане?"
     Max 13 "Обидно? В каком плане?"
 
-# game/scripts/story_01/blog.rpy:2118
+# game/scripts/story_01/blog.rpy:2119
 translate crowdin ev_135_4223ecf0:
 
     # Alice 11 "Что он мой брат! Последнее время я ловлю себя на мысли, что мне даже начинают нравится его наглые выходки. Вроде. Не знаю..."
     Alice 11 "Что он мой брат! Последнее время я ловлю себя на мысли, что мне даже начинают нравится его наглые выходки. Вроде. Не знаю..."
 
-# game/scripts/story_01/blog.rpy:2119
+# game/scripts/story_01/blog.rpy:2120
 translate crowdin ev_135_6468ea5a:
 
     # Max 12 "Я в очередной раз убеждаюсь, что вас, женщин, фиг поймёшь."
     Max 12 "Я в очередной раз убеждаюсь, что вас, женщин, фиг поймёшь."
 
-# game/scripts/story_01/blog.rpy:2120
+# game/scripts/story_01/blog.rpy:2121
 translate crowdin ev_135_49a2a8fe:
 
     # Alice 03 "И не говори, Майк... Пожалуй, будем закругляться? А то я что-то разоткровенничалась..."
     Alice 03 "И не говори, Майк... Пожалуй, будем закругляться? А то я что-то разоткровенничалась..."
 
-# game/scripts/story_01/blog.rpy:2121
+# game/scripts/story_01/blog.rpy:2122
 translate crowdin ev_135_35210b5a:
 
     # Max 11 "Пожалуй. Значит, до следующего раза?"
     Max 11 "Пожалуй. Значит, до следующего раза?"
 
-# game/scripts/story_01/blog.rpy:2122
+# game/scripts/story_01/blog.rpy:2123
 translate crowdin ev_135_31e6143e:
 
     # Alice 01 "Ага... Спасибо, что пообщался со мной, Майк. Жду тебя снова на моей приватной трансляции. Уже скучаю!"
     Alice 01 "Ага... Спасибо, что пообщался со мной, Майк. Жду тебя снова на моей приватной трансляции. Уже скучаю!"
 
-# game/scripts/story_01/blog.rpy:2124
+# game/scripts/story_01/blog.rpy:2125
 translate crowdin ev_135_548aa3f2:
 
     # Max 01 "Пока, Мелисса!" nointeract
     Max 01 "Пока, Мелисса!" nointeract
 
-# game/scripts/story_01/blog.rpy:2131
+# game/scripts/story_01/blog.rpy:2132
 translate crowdin ev_135_1218478f:
 
     # tMax 13 "Вон оно, значит, как! Изображает недовольство, когда я к ней пристаю, а на самом деле ей даже это нравится!"
     tMax 13 "Вон оно, значит, как! Изображает недовольство, когда я к ней пристаю, а на самом деле ей даже это нравится!"
 
-# game/scripts/story_01/blog.rpy:2132
+# game/scripts/story_01/blog.rpy:2133
 translate crowdin ev_135_afa5afcb:
 
     # tMax 11 "Хм... Это уже весьма интересная информация, которой я непременно стану в будущем пользоваться..."
     tMax 11 "Хм... Это уже весьма интересная информация, которой я непременно стану в будущем пользоваться..."
 
-# game/scripts/story_01/blog.rpy:2133
+# game/scripts/story_01/blog.rpy:2134
 translate crowdin ev_135_8b930190:
 
     # tMax 01 "Что же касается приватных трансляций Алисы, то и здесь я наверняка ещё что-то интересное увижу и узнаю..."
     tMax 01 "Что же касается приватных трансляций Алисы, то и здесь я наверняка ещё что-то интересное увижу и узнаю..."
 
-# game/scripts/story_01/blog.rpy:2145
+# game/scripts/story_01/blog.rpy:2146
 translate crowdin ev_137_bf853ccf:
 
     # Alice 01 "Приветик, Майк!"
     Alice 01 "Приветик, Майк!"
 
-# game/scripts/story_01/blog.rpy:2146
+# game/scripts/story_01/blog.rpy:2147
 translate crowdin ev_137_7ff080d6:
 
     # Max 01 "Привет, Мелисса!"
     Max 01 "Привет, Мелисса!"
 
-# game/scripts/story_01/blog.rpy:2149
+# game/scripts/story_01/blog.rpy:2150
 translate crowdin ev_137_281deec1:
 
     # Alice 03 "Я рада, что ты снова заглянул ко мне в приват. Как настроение?"
     Alice 03 "Я рада, что ты снова заглянул ко мне в приват. Как настроение?"
 
-# game/scripts/story_01/blog.rpy:2150
+# game/scripts/story_01/blog.rpy:2151
 translate crowdin ev_137_ad67b030:
 
     # Max 11 "У меня всё супер! А как у тебя?"
     Max 11 "У меня всё супер! А как у тебя?"
 
-# game/scripts/story_01/blog.rpy:2151
+# game/scripts/story_01/blog.rpy:2152
 translate crowdin ev_137_e112e053:
 
     # Alice 04 "Тоже порядок. Пообщаемся так или мне лучше надеть что-то другое?" nointeract
     Alice 04 "Тоже порядок. Пообщаемся так или мне лучше надеть что-то другое?" nointeract
 
-# game/scripts/story_01/blog.rpy:2153
+# game/scripts/story_01/blog.rpy:2154
 translate crowdin ev_137_454e6224:
 
     # Alice 03 "В твоей компании я всегда рада провести свой приват. Успел по мне соскучиться?"
     Alice 03 "В твоей компании я всегда рада провести свой приват. Успел по мне соскучиться?"
 
-# game/scripts/story_01/blog.rpy:2154
+# game/scripts/story_01/blog.rpy:2155
 translate crowdin ev_137_628e0e22:
 
     # Max 11 "Немного. Как твои дела?"
     Max 11 "Немного. Как твои дела?"
 
-# game/scripts/story_01/blog.rpy:2155
+# game/scripts/story_01/blog.rpy:2156
 translate crowdin ev_137_b43f1ee2:
 
     # Alice 04 "Всё, как всегда. Хочешь пообщаться так или мне лучше надеть что-то другое?" nointeract
     Alice 04 "Всё, как всегда. Хочешь пообщаться так или мне лучше надеть что-то другое?" nointeract
 
-# game/scripts/story_01/blog.rpy:2177
+# game/scripts/story_01/blog.rpy:2178
 translate crowdin ev_137_save_dress_31ac22af:
 
     # Alice 03 "Правда? Но тогда я мало чем смогу тебя порадовать без переодеваний... Получается, сразу переходим к самому интересному?"
     Alice 03 "Правда? Но тогда я мало чем смогу тебя порадовать без переодеваний... Получается, сразу переходим к самому интересному?"
 
-# game/scripts/story_01/blog.rpy:2178
+# game/scripts/story_01/blog.rpy:2179
 translate crowdin ev_137_save_dress_220191a2:
 
     # Max 02 "Ещё бы! И раз уж трансляция будет короче, то я надеюсь на какой-нибудь приятный бонус. Чтобы было по-честному..."
     Max 02 "Ещё бы! И раз уж трансляция будет короче, то я надеюсь на какой-нибудь приятный бонус. Чтобы было по-честному..."
 
-# game/scripts/story_01/blog.rpy:2180
+# game/scripts/story_01/blog.rpy:2181
 translate crowdin ev_137_save_dress_e97eb956:
 
     # Alice 04 "Хм... Пожалуй, сегодня ты сможешь попробовать стянуть с меня одежду чуть дешевле, чем это было бы, если бы я переодевалась." nointeract
     Alice 04 "Хм... Пожалуй, сегодня ты сможешь попробовать стянуть с меня одежду чуть дешевле, чем это было бы, если бы я переодевалась." nointeract
 
-# game/scripts/story_01/blog.rpy:2185
+# game/scripts/story_01/blog.rpy:2186
 translate crowdin ev_137_save_dress_98f6a74b:
 
     # Alice 02 "Ммм... Раз ты не просишь меня повернуться, то шалунишке-Майку, похоже, ещё с общей трансляции не даёт покоя моя грудь?" nointeract
     Alice 02 "Ммм... Раз ты не просишь меня повернуться, то шалунишке-Майку, похоже, ещё с общей трансляции не даёт покоя моя грудь?" nointeract
 
-# game/scripts/story_01/blog.rpy:2188
+# game/scripts/story_01/blog.rpy:2189
 translate crowdin ev_137_save_dress_e3b5e9d8:
 
     # Alice 04 "Хочешь, я покажу тебе немного больше того, что ты видишь сейчас? Я могу подразнить тебя просто бесплатно приспустив верх, а могу вообще его снять, но за $35. Выбор за тобой..." nointeract
     Alice 04 "Хочешь, я покажу тебе немного больше того, что ты видишь сейчас? Я могу подразнить тебя просто бесплатно приспустив верх, а могу вообще его снять, но за $35. Выбор за тобой..." nointeract
 
-# game/scripts/story_01/blog.rpy:2195
+# game/scripts/story_01/blog.rpy:2196
 translate crowdin ev_137_save_dress_b27cdb68:
 
     # Alice 04 "Хочешь, я покажу тебе немного больше того, что ты видишь сейчас? Я могу подразнить тебя просто бесплатно приспустив верх, а могу приспустить всю одежду или снять верх за $35. Выбор за тобой..." nointeract
     Alice 04 "Хочешь, я покажу тебе немного больше того, что ты видишь сейчас? Я могу подразнить тебя просто бесплатно приспустив верх, а могу приспустить всю одежду или снять верх за $35. Выбор за тобой..." nointeract
 
-# game/scripts/story_01/blog.rpy:2207
+# game/scripts/story_01/blog.rpy:2208
 translate crowdin ev_137_save_dress_0aa05eba:
 
     # Alice 02 "Запросто! Похоже, что шалунишке-Майку ещё с общей трансляции не даёт покоя моя попка, да?" nointeract
     Alice 02 "Запросто! Похоже, что шалунишке-Майку ещё с общей трансляции не даёт покоя моя попка, да?" nointeract
 
-# game/scripts/story_01/blog.rpy:2212
+# game/scripts/story_01/blog.rpy:2213
 translate crowdin ev_137_save_dress_2cc59838:
 
     # Alice 04 "Хочешь, я покажу тебе немного больше того, что ты видишь сейчас? Я могу подразнить тебя просто бесплатно приспустив низ, а могу вообще его снять, но за $35. Выбор за тобой..." nointeract
     Alice 04 "Хочешь, я покажу тебе немного больше того, что ты видишь сейчас? Я могу подразнить тебя просто бесплатно приспустив низ, а могу вообще его снять, но за $35. Выбор за тобой..." nointeract
 
-# game/scripts/story_01/blog.rpy:2221
+# game/scripts/story_01/blog.rpy:2222
 translate crowdin ev_137_save_dress_3a6fae1d:
 
     # Alice 04 "Хочешь, я покажу тебе немного больше того, что ты видишь сейчас? Я могу подразнить тебя просто бесплатно приспустив низ, а могу приспустить всю одежду или снять низ за $35. Выбор за тобой..." nointeract
     Alice 04 "Хочешь, я покажу тебе немного больше того, что ты видишь сейчас? Я могу подразнить тебя просто бесплатно приспустив низ, а могу приспустить всю одежду или снять низ за $35. Выбор за тобой..." nointeract
 
-# game/scripts/story_01/blog.rpy:2231
+# game/scripts/story_01/blog.rpy:2232
 translate crowdin ev_137_dressing_640829a8:
 
     # Alice 02 "Сейчас же надену. Только камеру подвину..." nointeract
     Alice 02 "Сейчас же надену. Только камеру подвину..." nointeract
 
-# game/scripts/story_01/blog.rpy:2239
+# game/scripts/story_01/blog.rpy:2240
 translate crowdin ev_137_dressing_d8cf19d3:
 
     # Alice 04 "Можешь подглядывать сколько хочешь, Майк, но я прекрасно умею раздеваться так, чтобы самое желанное не было видно."
     Alice 04 "Можешь подглядывать сколько хочешь, Майк, но я прекрасно умею раздеваться так, чтобы самое желанное не было видно."
 
-# game/scripts/story_01/blog.rpy:2240
+# game/scripts/story_01/blog.rpy:2241
 translate crowdin ev_137_dressing_fdd2dda0:
 
     # Max 03 "Мне нравится и в целом за этим наблюдать. Каждый раз красиво..."
     Max 03 "Мне нравится и в целом за этим наблюдать. Каждый раз красиво..."
 
-# game/scripts/story_01/blog.rpy:2245
+# game/scripts/story_01/blog.rpy:2246
 translate crowdin ev_137_dressing_fc9cfe4b:
 
     # Alice 03 "Надеюсь, ты успел насладиться моим стриптизом? Потому что я уже почти разделась..."
     Alice 03 "Надеюсь, ты успел насладиться моим стриптизом? Потому что я уже почти разделась..."
 
-# game/scripts/story_01/blog.rpy:2246
+# game/scripts/story_01/blog.rpy:2247
 translate crowdin ev_137_dressing_726f0a34:
 
     # Max 04 "Само собой!"
     Max 04 "Само собой!"
 
-# game/scripts/story_01/blog.rpy:2251
+# game/scripts/story_01/blog.rpy:2252
 translate crowdin ev_137_dressing_945ebcad:
 
     # Alice 06 "Вот и отлично! Надену то, что ты просил за кадром, чтобы оставалась хоть какая-то интрига. Я отверну камеру, чтобы ты не подглядывал. Скоро вернусь..." nointeract
     Alice 06 "Вот и отлично! Надену то, что ты просил за кадром, чтобы оставалась хоть какая-то интрига. Я отверну камеру, чтобы ты не подглядывал. Скоро вернусь..." nointeract
 
-# game/scripts/story_01/blog.rpy:2256
+# game/scripts/story_01/blog.rpy:2257
 translate crowdin ev_137_dressing_517f19ab:
 
     # tMax 01 "Ничего... Когда-нибудь я увижу и это, сестрёнка. Обязательно..."
     tMax 01 "Ничего... Когда-нибудь я увижу и это, сестрёнка. Обязательно..."
 
-# game/scripts/story_01/blog.rpy:2261
+# game/scripts/story_01/blog.rpy:2262
 translate crowdin ev_137_dressing_97eb2e50:
 
     # Alice 04 "А вот и я, Майк! При чём на мне то, что ты хотел. Не успел заскучать, пока меня не было?"
     Alice 04 "А вот и я, Майк! При чём на мне то, что ты хотел. Не успел заскучать, пока меня не было?"
 
-# game/scripts/story_01/blog.rpy:2262
+# game/scripts/story_01/blog.rpy:2263
 translate crowdin ev_137_dressing_ebba2c18:
 
     # Max 02 "Немного... Соблазнительно смотришься!"
     Max 02 "Немного... Соблазнительно смотришься!"
 
-# game/scripts/story_01/blog.rpy:2264
+# game/scripts/story_01/blog.rpy:2265
 translate crowdin ev_137_dressing_e30d3d87:
 
     # Alice 05 "Спасибо! Всё же интереснее, когда с девушки есть, что стянуть из одежды, правда ведь?" nointeract
     Alice 05 "Спасибо! Всё же интереснее, когда с девушки есть, что стянуть из одежды, правда ведь?" nointeract
 
-# game/scripts/story_01/blog.rpy:2269
+# game/scripts/story_01/blog.rpy:2270
 translate crowdin ev_137_dressing_98f6a74b:
 
     # Alice 02 "Ммм... Раз ты не просишь меня повернуться, то шалунишке-Майку, похоже, ещё с общей трансляции не даёт покоя моя грудь?" nointeract
     Alice 02 "Ммм... Раз ты не просишь меня повернуться, то шалунишке-Майку, похоже, ещё с общей трансляции не даёт покоя моя грудь?" nointeract
 
-# game/scripts/story_01/blog.rpy:2272
+# game/scripts/story_01/blog.rpy:2273
 translate crowdin ev_137_dressing_eb71b7cb:
 
     # Alice 04 "Хочешь, я покажу тебе немного больше того, что ты видишь сейчас? Я могу подразнить тебя просто бесплатно приспустив верх, а могу вообще его снять, но за $50. Выбор за тобой..." nointeract
     Alice 04 "Хочешь, я покажу тебе немного больше того, что ты видишь сейчас? Я могу подразнить тебя просто бесплатно приспустив верх, а могу вообще его снять, но за $50. Выбор за тобой..." nointeract
 
-# game/scripts/story_01/blog.rpy:2279
+# game/scripts/story_01/blog.rpy:2280
 translate crowdin ev_137_dressing_434f625d:
 
     # Alice 04 "Хочешь, я покажу тебе немного больше того, что ты видишь сейчас? Я могу подразнить тебя просто бесплатно приспустив верх, а могу приспустить всю одежду или снять верх за $50. Выбор за тобой..." nointeract
     Alice 04 "Хочешь, я покажу тебе немного больше того, что ты видишь сейчас? Я могу подразнить тебя просто бесплатно приспустив верх, а могу приспустить всю одежду или снять верх за $50. Выбор за тобой..." nointeract
 
-# game/scripts/story_01/blog.rpy:2291
+# game/scripts/story_01/blog.rpy:2292
 translate crowdin ev_137_dressing_0aa05eba:
 
     # Alice 02 "Запросто! Похоже, что шалунишке-Майку ещё с общей трансляции не даёт покоя моя попка, да?" nointeract
     Alice 02 "Запросто! Похоже, что шалунишке-Майку ещё с общей трансляции не даёт покоя моя попка, да?" nointeract
 
-# game/scripts/story_01/blog.rpy:2296
+# game/scripts/story_01/blog.rpy:2297
 translate crowdin ev_137_dressing_dac24f7c:
 
     # Alice 04 "Хочешь, я покажу тебе немного больше того, что ты видишь сейчас? Я могу подразнить тебя просто бесплатно приспустив низ, а могу вообще его снять, но за $50. Выбор за тобой..." nointeract
     Alice 04 "Хочешь, я покажу тебе немного больше того, что ты видишь сейчас? Я могу подразнить тебя просто бесплатно приспустив низ, а могу вообще его снять, но за $50. Выбор за тобой..." nointeract
 
-# game/scripts/story_01/blog.rpy:2305
+# game/scripts/story_01/blog.rpy:2306
 translate crowdin ev_137_dressing_33202afa:
 
     # Alice 04 "Хочешь, я покажу тебе немного больше того, что ты видишь сейчас? Я могу подразнить тебя просто бесплатно приспустив низ, а могу приспустить всю одежду или снять низ за $50. Выбор за тобой..." nointeract
     Alice 04 "Хочешь, я покажу тебе немного больше того, что ты видишь сейчас? Я могу подразнить тебя просто бесплатно приспустив низ, а могу приспустить всю одежду или снять низ за $50. Выбор за тобой..." nointeract
 
-# game/scripts/story_01/blog.rpy:2317
+# game/scripts/story_01/blog.rpy:2318
 translate crowdin ev_137_loose_dress_d370e0d9:
 
     # Alice 13 "Ух ты! Спасибо, Майк... Специально для тебя, я побуду в таком виде до самого конца приватной трансляции! Ты доволен?"
     Alice 13 "Ух ты! Спасибо, Майк... Специально для тебя, я побуду в таком виде до самого конца приватной трансляции! Ты доволен?"
 
-# game/scripts/story_01/blog.rpy:2318
+# game/scripts/story_01/blog.rpy:2319
 translate crowdin ev_137_loose_dress_a5cf070a:
 
     # Max 06 "Очень! Так ты смотришься ещё лучше..."
     Max 06 "Очень! Так ты смотришься ещё лучше..."
 
-# game/scripts/story_01/blog.rpy:2319
+# game/scripts/story_01/blog.rpy:2320
 translate crowdin ev_137_loose_dress_82738593:
 
     # Alice 04 "Хи-хи... Ты уже представил, что бы делал, если бы был сейчас со мной на этой кровати?"
     Alice 04 "Хи-хи... Ты уже представил, что бы делал, если бы был сейчас со мной на этой кровати?"
 
-# game/scripts/story_01/blog.rpy:2320
+# game/scripts/story_01/blog.rpy:2321
 translate crowdin ev_137_loose_dress_8bba3667:
 
     # Max 04 "Ага, кое-какие похотливые мыслишки есть..."
     Max 04 "Ага, кое-какие похотливые мыслишки есть..."
 
-# game/scripts/story_01/blog.rpy:2328
+# game/scripts/story_01/blog.rpy:2329
 translate crowdin ev_137_remove_top_d749d045:
 
     # Alice 13 "Ух ты! Спасибо, Майк... Специально для тебя, я побуду без верха до самого конца приватной трансляции! Ты доволен?"
     Alice 13 "Ух ты! Спасибо, Майк... Специально для тебя, я побуду без верха до самого конца приватной трансляции! Ты доволен?"
 
-# game/scripts/story_01/blog.rpy:2329
+# game/scripts/story_01/blog.rpy:2330
 translate crowdin ev_137_remove_top_a5cf070a:
 
     # Max 06 "Очень! Так ты смотришься ещё лучше..."
     Max 06 "Очень! Так ты смотришься ещё лучше..."
 
-# game/scripts/story_01/blog.rpy:2330
+# game/scripts/story_01/blog.rpy:2331
 translate crowdin ev_137_remove_top_15d2d585:
 
     # Alice 04 "Хи-хи... Ты уже представил, что бы делал, если бы я сейчас сидела на тебе в таком виде?"
     Alice 04 "Хи-хи... Ты уже представил, что бы делал, если бы я сейчас сидела на тебе в таком виде?"
 
-# game/scripts/story_01/blog.rpy:2331
+# game/scripts/story_01/blog.rpy:2332
 translate crowdin ev_137_remove_top_8bba3667:
 
     # Max 04 "Ага, кое-какие похотливые мыслишки есть..."
     Max 04 "Ага, кое-какие похотливые мыслишки есть..."
 
-# game/scripts/story_01/blog.rpy:2339
+# game/scripts/story_01/blog.rpy:2340
 translate crowdin ev_137_remove_bottom_ddf542c0:
 
     # Alice 13 "Ух ты! Спасибо, Майк... Специально для тебя, я побуду без низа до самого конца приватной трансляции! Ты доволен?"
     Alice 13 "Ух ты! Спасибо, Майк... Специально для тебя, я побуду без низа до самого конца приватной трансляции! Ты доволен?"
 
-# game/scripts/story_01/blog.rpy:2340
+# game/scripts/story_01/blog.rpy:2341
 translate crowdin ev_137_remove_bottom_a5cf070a:
 
     # Max 06 "Очень! Так ты смотришься ещё лучше..."
     Max 06 "Очень! Так ты смотришься ещё лучше..."
 
-# game/scripts/story_01/blog.rpy:2341
+# game/scripts/story_01/blog.rpy:2342
 translate crowdin ev_137_remove_bottom_fde742a2:
 
     # Alice 04 "Хи-хи... Ты уже представил, что бы делал со мной, если бы я в таком виде сейчас нагнулась при тебе?"
     Alice 04 "Хи-хи... Ты уже представил, что бы делал со мной, если бы я в таком виде сейчас нагнулась при тебе?"
 
-# game/scripts/story_01/blog.rpy:2342
+# game/scripts/story_01/blog.rpy:2343
 translate crowdin ev_137_remove_bottom_8bba3667:
 
     # Max 04 "Ага, кое-какие похотливые мыслишки есть..."
     Max 04 "Ага, кое-какие похотливые мыслишки есть..."
 
-# game/scripts/story_01/blog.rpy:2349
+# game/scripts/story_01/blog.rpy:2350
 translate crowdin ev_137_save_top_0e69d85b:
 
     # Alice 03 "Ну, Майк... Если ты скромничаешь, то и мне придётся вести себя так же. Ты доволен тем, как я тебя сегодня балую?"
     Alice 03 "Ну, Майк... Если ты скромничаешь, то и мне придётся вести себя так же. Ты доволен тем, как я тебя сегодня балую?"
 
-# game/scripts/story_01/blog.rpy:2350
+# game/scripts/story_01/blog.rpy:2351
 translate crowdin ev_137_save_top_33d72394:
 
     # Max 05 "Ты - супер! Мне нравится и так..."
     Max 05 "Ты - супер! Мне нравится и так..."
 
-# game/scripts/story_01/blog.rpy:2351
+# game/scripts/story_01/blog.rpy:2352
 translate crowdin ev_137_save_top_9c0d3415:
 
     # Alice 02 "Хи-хи... А вот если бы ты оставил меня в одних трусиках, то можно было бы даже немного пофантазировать..."
     Alice 02 "Хи-хи... А вот если бы ты оставил меня в одних трусиках, то можно было бы даже немного пофантазировать..."
 
-# game/scripts/story_01/blog.rpy:2352
+# game/scripts/story_01/blog.rpy:2353
 translate crowdin ev_137_save_top_5fbf004c:
 
     # Max 16 "Эх... Похоже, что в другой раз..."
     Max 16 "Эх... Похоже, что в другой раз..."
 
-# game/scripts/story_01/blog.rpy:2359
+# game/scripts/story_01/blog.rpy:2360
 translate crowdin ev_137_save_bottom_0e69d85b:
 
     # Alice 03 "Ну, Майк... Если ты скромничаешь, то и мне придётся вести себя так же. Ты доволен тем, как я тебя сегодня балую?"
     Alice 03 "Ну, Майк... Если ты скромничаешь, то и мне придётся вести себя так же. Ты доволен тем, как я тебя сегодня балую?"
 
-# game/scripts/story_01/blog.rpy:2360
+# game/scripts/story_01/blog.rpy:2361
 translate crowdin ev_137_save_bottom_33d72394:
 
     # Max 05 "Ты - супер! Мне нравится и так..."
     Max 05 "Ты - супер! Мне нравится и так..."
 
-# game/scripts/story_01/blog.rpy:2361
+# game/scripts/story_01/blog.rpy:2362
 translate crowdin ev_137_save_bottom_ae9ea66e:
 
     # Alice 02 "Хи-хи... А вот если бы ты оставил меня без трусиков, то можно было бы даже немного пофантазировать..."
     Alice 02 "Хи-хи... А вот если бы ты оставил меня без трусиков, то можно было бы даже немного пофантазировать..."
 
-# game/scripts/story_01/blog.rpy:2362
+# game/scripts/story_01/blog.rpy:2363
 translate crowdin ev_137_save_bottom_5fbf004c:
 
     # Max 16 "Эх... Похоже, что в другой раз..."
     Max 16 "Эх... Похоже, что в другой раз..."
 
-# game/scripts/story_01/blog.rpy:2368
+# game/scripts/story_01/blog.rpy:2369
 translate crowdin ev_137_fantasy_loose_f47b1abf:
 
     # Alice 06 "Ммм... Всё, о чём я сейчас могу думать, это как ты неспеша пристраиваешься между моих ножек так, что я начинаю чувствовать киской твоё горячее дыхание..."
     Alice 06 "Ммм... Всё, о чём я сейчас могу думать, это как ты неспеша пристраиваешься между моих ножек так, что я начинаю чувствовать киской твоё горячее дыхание..."
 
-# game/scripts/story_01/blog.rpy:2369
+# game/scripts/story_01/blog.rpy:2370
 translate crowdin ev_137_fantasy_loose_b5060166:
 
     # Max 05 "Да, детка, я уже очень близко и сейчас попробую тебя на вкус!"
     Max 05 "Да, детка, я уже очень близко и сейчас попробую тебя на вкус!"
 
-# game/scripts/story_01/blog.rpy:2373
+# game/scripts/story_01/blog.rpy:2374
 translate crowdin ev_137_fantasy_loose_0ccb7107:
 
     # Alice 07 "Да-а-а! Твои сильные руки так крепко держат меня... Ахх..."
     Alice 07 "Да-а-а! Твои сильные руки так крепко держат меня... Ахх..."
 
-# game/scripts/story_01/blog.rpy:2374
+# game/scripts/story_01/blog.rpy:2375
 translate crowdin ev_137_fantasy_loose_e99908d5:
 
     # Max 07 "Ммм... Такую нежную киску я готов ласкать не отрываясь!"
     Max 07 "Ммм... Такую нежную киску я готов ласкать не отрываясь!"
 
-# game/scripts/story_01/blog.rpy:2375
+# game/scripts/story_01/blog.rpy:2376
 translate crowdin ev_137_fantasy_loose_ff52e298:
 
     # Alice 08 "Ах-х-х! Как же классно ты управляешься своим ловким язычком! Д-а-а... Меня это очень возбуждает..."
     Alice 08 "Ах-х-х! Как же классно ты управляешься своим ловким язычком! Д-а-а... Меня это очень возбуждает..."
 
-# game/scripts/story_01/blog.rpy:2376
+# game/scripts/story_01/blog.rpy:2377
 translate crowdin ev_137_fantasy_loose_58ccb714:
 
     # Max 03 "А что будет, когда я стяну с тебя трусики и проникну в тебя своим большим и горячим членом..."
     Max 03 "А что будет, когда я стяну с тебя трусики и проникну в тебя своим большим и горячим членом..."
 
-# game/scripts/story_01/blog.rpy:2380
+# game/scripts/story_01/blog.rpy:2381
 translate crowdin ev_137_fantasy_loose_44e3e19c:
 
     # Alice 14 "Нет, Майк, подожди... Лучше нам притормозить, а то я уже потянулась поласкать себя там... внизу..."
     Alice 14 "Нет, Майк, подожди... Лучше нам притормозить, а то я уже потянулась поласкать себя там... внизу..."
 
-# game/scripts/story_01/blog.rpy:2381
+# game/scripts/story_01/blog.rpy:2382
 translate crowdin ev_137_fantasy_loose_359652be:
 
     # Max 13 "А мы разве не для этого сейчас фантазировали?"
     Max 13 "А мы разве не для этого сейчас фантазировали?"
 
-# game/scripts/story_01/blog.rpy:2382
+# game/scripts/story_01/blog.rpy:2383
 translate crowdin ev_137_fantasy_loose_1486334c:
 
     # Alice 12 "Да, но... Я пока ещё не готова к таким... откровенным моментам... Мне нужно время..."
     Alice 12 "Да, но... Я пока ещё не готова к таким... откровенным моментам... Мне нужно время..."
 
-# game/scripts/story_01/blog.rpy:2383
+# game/scripts/story_01/blog.rpy:2384
 translate crowdin ev_137_fantasy_loose_e866caf1:
 
     # Max 16 "Эх... Печаль..."
     Max 16 "Эх... Печаль..."
 
-# game/scripts/story_01/blog.rpy:2387
+# game/scripts/story_01/blog.rpy:2388
 translate crowdin ev_137_fantasy_loose_c28f7105:
 
     # Alice 02 "Как-нибудь в другой раз, когда я почувствую, что готова... Наверно, будем закругляться?"
     Alice 02 "Как-нибудь в другой раз, когда я почувствую, что готова... Наверно, будем закругляться?"
 
-# game/scripts/story_01/blog.rpy:2388
+# game/scripts/story_01/blog.rpy:2389
 translate crowdin ev_137_fantasy_loose_35210b5a:
 
     # Max 11 "Пожалуй. Значит, до следующего раза?"
     Max 11 "Пожалуй. Значит, до следующего раза?"
 
-# game/scripts/story_01/blog.rpy:2389
+# game/scripts/story_01/blog.rpy:2390
 translate crowdin ev_137_fantasy_loose_31e6143e:
 
     # Alice 01 "Ага... Спасибо, что пообщался со мной, Майк. Жду тебя снова на моей приватной трансляции. Уже скучаю!"
     Alice 01 "Ага... Спасибо, что пообщался со мной, Майк. Жду тебя снова на моей приватной трансляции. Уже скучаю!"
 
-# game/scripts/story_01/blog.rpy:2391
+# game/scripts/story_01/blog.rpy:2392
 translate crowdin ev_137_fantasy_loose_548aa3f2:
 
     # Max 01 "Пока, Мелисса!" nointeract
     Max 01 "Пока, Мелисса!" nointeract
 
-# game/scripts/story_01/blog.rpy:2396
+# game/scripts/story_01/blog.rpy:2397
 translate crowdin ev_137_fantasy_loose_075e5561:
 
     # tMax 11 "Хорошо, что Лиза пошла принимать ванну, а то я вряд ли бы смог скрыть от неё свой мощный стояк. Вот же, Алиса, даёт!"
     tMax 11 "Хорошо, что Лиза пошла принимать ванну, а то я вряд ли бы смог скрыть от неё свой мощный стояк. Вот же, Алиса, даёт!"
 
-# game/scripts/story_01/blog.rpy:2398
+# game/scripts/story_01/blog.rpy:2399
 translate crowdin ev_137_fantasy_loose_674c74fa:
 
     # tMax 11 "Надо бы как-то осторожно встать с кровати, чтобы Лиза не увидела мой мощный стояк. Вот же, Алиса, даёт!"
     tMax 11 "Надо бы как-то осторожно встать с кровати, чтобы Лиза не увидела мой мощный стояк. Вот же, Алиса, даёт!"
 
-# game/scripts/story_01/blog.rpy:2403
+# game/scripts/story_01/blog.rpy:2404
 translate crowdin ev_137_fantasy_topless_ded66dc1:
 
     # Alice 06 "Ммм... Я бы очень хотела прижаться к тебе и медленно провести грудью по твоему телу так, чтобы она оказалась около твоего лица..."
     Alice 06 "Ммм... Я бы очень хотела прижаться к тебе и медленно провести грудью по твоему телу так, чтобы она оказалась около твоего лица..."
 
-# game/scripts/story_01/blog.rpy:2404
+# game/scripts/story_01/blog.rpy:2405
 translate crowdin ev_137_fantasy_topless_96ac98b2:
 
     # Max 05 "Ух ты, какая она у тебя нежная и упругая!"
     Max 05 "Ух ты, какая она у тебя нежная и упругая!"
 
-# game/scripts/story_01/blog.rpy:2408
+# game/scripts/story_01/blog.rpy:2409
 translate crowdin ev_137_fantasy_topless_0b8686a9:
 
     # Alice 07 "Да-а-а! Твои сильные руки так крепко сжимают её... Ахх..."
     Alice 07 "Да-а-а! Твои сильные руки так крепко сжимают её... Ахх..."
 
-# game/scripts/story_01/blog.rpy:2409
+# game/scripts/story_01/blog.rpy:2410
 translate crowdin ev_137_fantasy_topless_3f2491ad:
 
     # Max 07 "Ммм... С твоими твёрденькими и сладкими сосочками хочется играться без остановки!"
     Max 07 "Ммм... С твоими твёрденькими и сладкими сосочками хочется играться без остановки!"
 
-# game/scripts/story_01/blog.rpy:2410
+# game/scripts/story_01/blog.rpy:2411
 translate crowdin ev_137_fantasy_topless_173dd1d3:
 
     # Alice 08 "Ох-х-х! Как же приятно ты посасываешь их... Ммм... Твой дружок подо мной становится всё твёрже и больше! Меня это очень возбуждает..."
     Alice 08 "Ох-х-х! Как же приятно ты посасываешь их... Ммм... Твой дружок подо мной становится всё твёрже и больше! Меня это очень возбуждает..."
 
-# game/scripts/story_01/blog.rpy:2411
+# game/scripts/story_01/blog.rpy:2412
 translate crowdin ev_137_fantasy_topless_60138b2d:
 
     # Max 03 "Да, я чувствую сквозь твои трусики, какая ты мокренькая! Давай же, снимай их скорее..."
     Max 03 "Да, я чувствую сквозь твои трусики, какая ты мокренькая! Давай же, снимай их скорее..."
 
-# game/scripts/story_01/blog.rpy:2415
+# game/scripts/story_01/blog.rpy:2416
 translate crowdin ev_137_fantasy_topless_44e3e19c:
 
     # Alice 14 "Нет, Майк, подожди... Лучше нам притормозить, а то я уже потянулась поласкать себя там... внизу..."
     Alice 14 "Нет, Майк, подожди... Лучше нам притормозить, а то я уже потянулась поласкать себя там... внизу..."
 
-# game/scripts/story_01/blog.rpy:2416
+# game/scripts/story_01/blog.rpy:2417
 translate crowdin ev_137_fantasy_topless_359652be:
 
     # Max 13 "А мы разве не для этого сейчас фантазировали?"
     Max 13 "А мы разве не для этого сейчас фантазировали?"
 
-# game/scripts/story_01/blog.rpy:2417
+# game/scripts/story_01/blog.rpy:2418
 translate crowdin ev_137_fantasy_topless_1486334c:
 
     # Alice 12 "Да, но... Я пока ещё не готова к таким... откровенным моментам... Мне нужно время..."
     Alice 12 "Да, но... Я пока ещё не готова к таким... откровенным моментам... Мне нужно время..."
 
-# game/scripts/story_01/blog.rpy:2418
+# game/scripts/story_01/blog.rpy:2419
 translate crowdin ev_137_fantasy_topless_e866caf1:
 
     # Max 16 "Эх... Печаль..."
     Max 16 "Эх... Печаль..."
 
-# game/scripts/story_01/blog.rpy:2422
+# game/scripts/story_01/blog.rpy:2423
 translate crowdin ev_137_fantasy_topless_c28f7105:
 
     # Alice 02 "Как-нибудь в другой раз, когда я почувствую, что готова... Наверно, будем закругляться?"
     Alice 02 "Как-нибудь в другой раз, когда я почувствую, что готова... Наверно, будем закругляться?"
 
-# game/scripts/story_01/blog.rpy:2423
+# game/scripts/story_01/blog.rpy:2424
 translate crowdin ev_137_fantasy_topless_35210b5a:
 
     # Max 11 "Пожалуй. Значит, до следующего раза?"
     Max 11 "Пожалуй. Значит, до следующего раза?"
 
-# game/scripts/story_01/blog.rpy:2424
+# game/scripts/story_01/blog.rpy:2425
 translate crowdin ev_137_fantasy_topless_31e6143e:
 
     # Alice 01 "Ага... Спасибо, что пообщался со мной, Майк. Жду тебя снова на моей приватной трансляции. Уже скучаю!"
     Alice 01 "Ага... Спасибо, что пообщался со мной, Майк. Жду тебя снова на моей приватной трансляции. Уже скучаю!"
 
-# game/scripts/story_01/blog.rpy:2426
+# game/scripts/story_01/blog.rpy:2427
 translate crowdin ev_137_fantasy_topless_548aa3f2:
 
     # Max 01 "Пока, Мелисса!" nointeract
     Max 01 "Пока, Мелисса!" nointeract
 
-# game/scripts/story_01/blog.rpy:2431
+# game/scripts/story_01/blog.rpy:2432
 translate crowdin ev_137_fantasy_topless_075e5561:
 
     # tMax 11 "Хорошо, что Лиза пошла принимать ванну, а то я вряд ли бы смог скрыть от неё свой мощный стояк. Вот же, Алиса, даёт!"
     tMax 11 "Хорошо, что Лиза пошла принимать ванну, а то я вряд ли бы смог скрыть от неё свой мощный стояк. Вот же, Алиса, даёт!"
 
-# game/scripts/story_01/blog.rpy:2433
+# game/scripts/story_01/blog.rpy:2434
 translate crowdin ev_137_fantasy_topless_674c74fa:
 
     # tMax 11 "Надо бы как-то осторожно встать с кровати, чтобы Лиза не увидела мой мощный стояк. Вот же, Алиса, даёт!"
     tMax 11 "Надо бы как-то осторожно встать с кровати, чтобы Лиза не увидела мой мощный стояк. Вот же, Алиса, даёт!"
 
-# game/scripts/story_01/blog.rpy:2438
+# game/scripts/story_01/blog.rpy:2439
 translate crowdin ev_137_fantasy_bottomless_36c316e4:
 
     # Alice 06 "Ммм... Как же сильно мне хочется, чтобы ты неспеша подошёл ко мне сзади и прижался своим телом так, чтобы твой дружок упёрся мне в попку..."
     Alice 06 "Ммм... Как же сильно мне хочется, чтобы ты неспеша подошёл ко мне сзади и прижался своим телом так, чтобы твой дружок упёрся мне в попку..."
 
-# game/scripts/story_01/blog.rpy:2439
+# game/scripts/story_01/blog.rpy:2440
 translate crowdin ev_137_fantasy_bottomless_a7ddc3c8:
 
     # Max 05 "Чёрт, какая же она у тебя классная!"
     Max 05 "Чёрт, какая же она у тебя классная!"
 
-# game/scripts/story_01/blog.rpy:2443
+# game/scripts/story_01/blog.rpy:2444
 translate crowdin ev_137_fantasy_bottomless_0b8686a9:
 
     # Alice 07 "Да-а-а! Твои сильные руки так крепко сжимают её... Ахх..."
     Alice 07 "Да-а-а! Твои сильные руки так крепко сжимают её... Ахх..."
 
-# game/scripts/story_01/blog.rpy:2444
+# game/scripts/story_01/blog.rpy:2445
 translate crowdin ev_137_fantasy_bottomless_353f9387:
 
     # Max 07 "Ммм... Твою мягкую и упругую попку хочется тискать без отрыва!"
     Max 07 "Ммм... Твою мягкую и упругую попку хочется тискать без отрыва!"
 
-# game/scripts/story_01/blog.rpy:2445
+# game/scripts/story_01/blog.rpy:2446
 translate crowdin ev_137_fantasy_bottomless_dbd6106c:
 
     # Alice 08 "Ух-х-х! Какой же он у тебя большой и горячий! Тебе нравится тереться о мою нежную киску, да? Меня это очень возбуждает..."
     Alice 08 "Ух-х-х! Какой же он у тебя большой и горячий! Тебе нравится тереться о мою нежную киску, да? Меня это очень возбуждает..."
 
-# game/scripts/story_01/blog.rpy:2446
+# game/scripts/story_01/blog.rpy:2447
 translate crowdin ev_137_fantasy_bottomless_cdc4c9e4:
 
     # Max 03 "Ох, детка... Как же мощно я тебя сейчас оттрахаю!"
     Max 03 "Ох, детка... Как же мощно я тебя сейчас оттрахаю!"
 
-# game/scripts/story_01/blog.rpy:2450
+# game/scripts/story_01/blog.rpy:2451
 translate crowdin ev_137_fantasy_bottomless_44e3e19c:
 
     # Alice 14 "Нет, Майк, подожди... Лучше нам притормозить, а то я уже потянулась поласкать себя там... внизу..."
     Alice 14 "Нет, Майк, подожди... Лучше нам притормозить, а то я уже потянулась поласкать себя там... внизу..."
 
-# game/scripts/story_01/blog.rpy:2451
+# game/scripts/story_01/blog.rpy:2452
 translate crowdin ev_137_fantasy_bottomless_359652be:
 
     # Max 13 "А мы разве не для этого сейчас фантазировали?"
     Max 13 "А мы разве не для этого сейчас фантазировали?"
 
-# game/scripts/story_01/blog.rpy:2452
+# game/scripts/story_01/blog.rpy:2453
 translate crowdin ev_137_fantasy_bottomless_1486334c:
 
     # Alice 12 "Да, но... Я пока ещё не готова к таким... откровенным моментам... Мне нужно время..."
     Alice 12 "Да, но... Я пока ещё не готова к таким... откровенным моментам... Мне нужно время..."
 
-# game/scripts/story_01/blog.rpy:2453
+# game/scripts/story_01/blog.rpy:2454
 translate crowdin ev_137_fantasy_bottomless_e866caf1:
 
     # Max 16 "Эх... Печаль..."
     Max 16 "Эх... Печаль..."
 
-# game/scripts/story_01/blog.rpy:2457
+# game/scripts/story_01/blog.rpy:2458
 translate crowdin ev_137_fantasy_bottomless_c28f7105:
 
     # Alice 02 "Как-нибудь в другой раз, когда я почувствую, что готова... Наверно, будем закругляться?"
     Alice 02 "Как-нибудь в другой раз, когда я почувствую, что готова... Наверно, будем закругляться?"
 
-# game/scripts/story_01/blog.rpy:2458
+# game/scripts/story_01/blog.rpy:2459
 translate crowdin ev_137_fantasy_bottomless_35210b5a:
 
     # Max 11 "Пожалуй. Значит, до следующего раза?"
     Max 11 "Пожалуй. Значит, до следующего раза?"
 
-# game/scripts/story_01/blog.rpy:2459
+# game/scripts/story_01/blog.rpy:2460
 translate crowdin ev_137_fantasy_bottomless_31e6143e:
 
     # Alice 01 "Ага... Спасибо, что пообщался со мной, Майк. Жду тебя снова на моей приватной трансляции. Уже скучаю!"
     Alice 01 "Ага... Спасибо, что пообщался со мной, Майк. Жду тебя снова на моей приватной трансляции. Уже скучаю!"
 
-# game/scripts/story_01/blog.rpy:2461
+# game/scripts/story_01/blog.rpy:2462
 translate crowdin ev_137_fantasy_bottomless_548aa3f2:
 
     # Max 01 "Пока, Мелисса!" nointeract
     Max 01 "Пока, Мелисса!" nointeract
 
-# game/scripts/story_01/blog.rpy:2466
+# game/scripts/story_01/blog.rpy:2467
 translate crowdin ev_137_fantasy_bottomless_075e5561:
 
     # tMax 11 "Хорошо, что Лиза пошла принимать ванну, а то я вряд ли бы смог скрыть от неё свой мощный стояк. Вот же, Алиса, даёт!"
     tMax 11 "Хорошо, что Лиза пошла принимать ванну, а то я вряд ли бы смог скрыть от неё свой мощный стояк. Вот же, Алиса, даёт!"
 
-# game/scripts/story_01/blog.rpy:2468
+# game/scripts/story_01/blog.rpy:2469
 translate crowdin ev_137_fantasy_bottomless_674c74fa:
 
     # tMax 11 "Надо бы как-то осторожно встать с кровати, чтобы Лиза не увидела мой мощный стояк. Вот же, Алиса, даёт!"
     tMax 11 "Надо бы как-то осторожно встать с кровати, чтобы Лиза не увидела мой мощный стояк. Вот же, Алиса, даёт!"
 
-# game/scripts/story_01/blog.rpy:2475
+# game/scripts/story_01/blog.rpy:2476
 translate crowdin ev_137_simple_ending_66c54e56:
 
     # Alice 12 "Похоже на то. И мне как-то даже нечем тебя больше развлечь сегодня. Наверно, будем закругляться?"
     Alice 12 "Похоже на то. И мне как-то даже нечем тебя больше развлечь сегодня. Наверно, будем закругляться?"
 
-# game/scripts/story_01/blog.rpy:2476
+# game/scripts/story_01/blog.rpy:2477
 translate crowdin ev_137_simple_ending_35210b5a:
 
     # Max 11 "Пожалуй. Значит, до следующего раза?"
     Max 11 "Пожалуй. Значит, до следующего раза?"
 
-# game/scripts/story_01/blog.rpy:2477
+# game/scripts/story_01/blog.rpy:2478
 translate crowdin ev_137_simple_ending_31e6143e:
 
     # Alice 01 "Ага... Спасибо, что пообщался со мной, Майк. Жду тебя снова на моей приватной трансляции. Уже скучаю!"
     Alice 01 "Ага... Спасибо, что пообщался со мной, Майк. Жду тебя снова на моей приватной трансляции. Уже скучаю!"
 
-# game/scripts/story_01/blog.rpy:2479
+# game/scripts/story_01/blog.rpy:2480
 translate crowdin ev_137_simple_ending_548aa3f2:
 
     # Max 01 "Пока, Мелисса!" nointeract
     Max 01 "Пока, Мелисса!" nointeract
 
-# game/scripts/story_01/blog.rpy:2483
+# game/scripts/story_01/blog.rpy:2484
 translate crowdin ev_137_simple_ending_ddce51ad:
 
     # tMax 11 "Вот сэкономил и стояк теперь не мучает. А шоу Алисы, в целом, неплохое."
     tMax 11 "Вот сэкономил и стояк теперь не мучает. А шоу Алисы, в целом, неплохое."
 
-# game/scripts/story_01/blog.rpy:2491
+# game/scripts/story_01/blog.rpy:2492
 translate crowdin ev_137_end_7cab3d99:
 
     # tMax 03 "Так, что в итоге получается? За деньги я могу снять с Алисы на приватной трансляции и верх и низ... Это уже весьма неплохо!"
     tMax 03 "Так, что в итоге получается? За деньги я могу снять с Алисы на приватной трансляции и верх и низ... Это уже весьма неплохо!"
 
-# game/scripts/story_01/blog.rpy:2492
+# game/scripts/story_01/blog.rpy:2493
 translate crowdin ev_137_end_3ebf4650:
 
     # tMax 11 "Снять с неё всю одежду я вряд ли пока смогу, но что-то ещё за деньги она вполне может предложить, посмотрим..."
     tMax 11 "Снять с неё всю одежду я вряд ли пока смогу, но что-то ещё за деньги она вполне может предложить, посмотрим..."
 
-# game/scripts/story_01/blog.rpy:2493
+# game/scripts/story_01/blog.rpy:2494
 translate crowdin ev_137_end_f1691852:
 
     # tMax 01 "Самое главное, что есть перспективы в этих приватах. Остаётся только не ляпнуть в будущем общении с ней что-то лишнее или разоблачающее."
@@ -4360,107 +4360,107 @@ translate crowdin strings:
     old "{i}приватная трансляция{/i}"
     new "{i}приватная трансляция{/i}"
 
-    # game/scripts/story_01/blog.rpy:1893
+    # game/scripts/story_01/blog.rpy:1894
     old "Да, я хочу увидеть тебя в чём-нибудь новеньком..."
     new "Да, я хочу увидеть тебя в чём-нибудь новеньком..."
 
-    # game/scripts/story_01/blog.rpy:1896
+    # game/scripts/story_01/blog.rpy:1897
     old "Лучше вообще без одежды..."
     new "Лучше вообще без одежды..."
 
-    # game/scripts/story_01/blog.rpy:1944
+    # game/scripts/story_01/blog.rpy:1945
     old "Именно, что немного. А хочется ещё..."
     new "Именно, что немного. А хочется ещё..."
 
-    # game/scripts/story_01/blog.rpy:1975
+    # game/scripts/story_01/blog.rpy:1976
     old "Значит, в другой раз?"
     new "Значит, в другой раз?"
 
-    # game/scripts/story_01/blog.rpy:2050
+    # game/scripts/story_01/blog.rpy:2051
     old "О да! Я бы с удовольствием кое-что из этого стянул с тебя..."
     new "О да! Я бы с удовольствием кое-что из этого стянул с тебя..."
 
-    # game/scripts/story_01/blog.rpy:2054
+    # game/scripts/story_01/blog.rpy:2055
     old "Кое-кто в прошлый раз обещал мне повернуться..."
     new "Кое-кто в прошлый раз обещал мне повернуться..."
 
-    # game/scripts/story_01/blog.rpy:2073
+    # game/scripts/story_01/blog.rpy:2074
     old "Определённо, вверх..."
     new "Определённо, вверх..."
 
-    # game/scripts/story_01/blog.rpy:2084
+    # game/scripts/story_01/blog.rpy:2085
     old "Однозначно, вниз..."
     new "Однозначно, вниз..."
 
-    # game/scripts/story_01/blog.rpy:2159
+    # game/scripts/story_01/blog.rpy:2160
     old "Мне нравится, когда на тебе маечка с трусиками..."
     new "Мне нравится, когда на тебе маечка с трусиками..."
 
-    # game/scripts/story_01/blog.rpy:2162
+    # game/scripts/story_01/blog.rpy:2163
     old "Я люблю, когда ты в синем нижнем белье..."
     new "Я люблю, когда ты в синем нижнем белье..."
 
-    # game/scripts/story_01/blog.rpy:2165
+    # game/scripts/story_01/blog.rpy:2166
     old "Ты прекрасно смотришься в бикини..."
     new "Ты прекрасно смотришься в бикини..."
 
-    # game/scripts/story_01/blog.rpy:2168
+    # game/scripts/story_01/blog.rpy:2169
     old "Тебе очень идёт тёмное нижнее бельё..."
     new "Тебе очень идёт тёмное нижнее бельё..."
 
-    # game/scripts/story_01/blog.rpy:2171
+    # game/scripts/story_01/blog.rpy:2172
     old "Обожаю видеть тебя в том, что сейчас..."
     new "Обожаю видеть тебя в том, что сейчас..."
 
-    # game/scripts/story_01/blog.rpy:2182
+    # game/scripts/story_01/blog.rpy:2183
     old "О да! Мне уже хочется..."
     new "О да! Мне уже хочется..."
 
-    # game/scripts/story_01/blog.rpy:2187
+    # game/scripts/story_01/blog.rpy:2188
     old "Определённо..."
     new "Определённо..."
 
-    # game/scripts/story_01/blog.rpy:2189
+    # game/scripts/story_01/blog.rpy:2190
     old "{i}внести $35 на снятие верха{/i}"
     new "{i}внести $35 на снятие верха{/i}"
 
-    # game/scripts/story_01/blog.rpy:2191
+    # game/scripts/story_01/blog.rpy:2192
     old "{i}сэкономить{/i}"
     new "{i}сэкономить{/i}"
 
-    # game/scripts/story_01/blog.rpy:2194
+    # game/scripts/story_01/blog.rpy:2195
     old "И не только она..."
     new "И не только она..."
 
-    # game/scripts/story_01/blog.rpy:2196
+    # game/scripts/story_01/blog.rpy:2197
     old "{i}внести $35 на приспускание всей одежды{/i}"
     new "{i}внести $35 на приспускание всей одежды{/i}"
 
-    # game/scripts/story_01/blog.rpy:2204
+    # game/scripts/story_01/blog.rpy:2205
     old "Особенно, если ты повернёшься..."
     new "Особенно, если ты повернёшься..."
 
-    # game/scripts/story_01/blog.rpy:2209
+    # game/scripts/story_01/blog.rpy:2210
     old "Однозначно..."
     new "Однозначно..."
 
-    # game/scripts/story_01/blog.rpy:2213
+    # game/scripts/story_01/blog.rpy:2214
     old "{i}внести $35 на снятие низа{/i}"
     new "{i}внести $35 на снятие низа{/i}"
 
-    # game/scripts/story_01/blog.rpy:2273
+    # game/scripts/story_01/blog.rpy:2274
     old "{i}внести $50 на снятие верха{/i}"
     new "{i}внести $50 на снятие верха{/i}"
 
-    # game/scripts/story_01/blog.rpy:2280
+    # game/scripts/story_01/blog.rpy:2281
     old "{i}внести $50 на приспускание всей одежды{/i}"
     new "{i}внести $50 на приспускание всей одежды{/i}"
 
-    # game/scripts/story_01/blog.rpy:2288
+    # game/scripts/story_01/blog.rpy:2289
     old "Это точно! Особенно, если ты повернёшься..."
     new "Это точно! Особенно, если ты повернёшься..."
 
-    # game/scripts/story_01/blog.rpy:2297
+    # game/scripts/story_01/blog.rpy:2298
     old "{i}внести $50 на снятие низа{/i}"
     new "{i}внести $50 на снятие низа{/i}"
 

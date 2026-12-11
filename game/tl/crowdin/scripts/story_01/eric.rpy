@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-07-03 17:21
+﻿# TODO: Translation updated at 2026-11-29 18:28
 
 # game/scripts/story_01/eric.rpy:11
 translate crowdin ev_055_e6d21536:
@@ -403,10 +403,10 @@ translate crowdin ev_056_dont_meet_c8d23669:
     tMax 13 "Я вовремя успел выключить ТВ и притаиться на диване. Жаль, что отсюда ничего не видно, но попка у мамы всё равно зачётная. Пойти что ли за ней..."
 
 # game/scripts/story_01/eric.rpy:183
-translate crowdin ev_056_dont_meet_cd25b863:
+translate crowdin ev_056_dont_meet_d6526e8a:
 
-    # tMax 11 "Мама там во всю уже должна переодеваться... Если не тормозить, то можно увидеть её без нижнего белья. Рискнуть или нет?" nointeract
-    tMax 11 "Мама там во всю уже должна переодеваться... Если не тормозить, то можно увидеть её без нижнего белья. Рискнуть или нет?" nointeract
+    # tMax 11 "Мама там вовсю уже должна переодеваться... Если не тормозить, то можно увидеть её без нижнего белья. Рискнуть или нет?" nointeract
+    tMax 11 "Мама там вовсю уже должна переодеваться... Если не тормозить, то можно увидеть её без нижнего белья. Рискнуть или нет?" nointeract
 
 # game/scripts/story_01/eric.rpy:194
 translate crowdin ev_056_dont_meet_7de786c8:

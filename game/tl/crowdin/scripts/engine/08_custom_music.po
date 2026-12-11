@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-07-03 17:21 #|#|# # §translate crowdin strings: #|#|# # game/scripts/engine/08_custom_music.rpy:575
+﻿# TODO: Translation updated at 2026-11-29 18:28 #|#|# # §translate crowdin strings: #|#|# # game/scripts/engine/08_custom_music.rpy:575
 msgid "Фоновая музыка"
 msgstr "Фоновая музыка"
 
@@ -61,6 +61,10 @@ msgstr "События Лизы"
 # game/scripts/engine/08_custom_music.rpy:575
 msgid "События Мии"
 msgstr "События Мии"
+
+# game/scripts/engine/08_custom_music.rpy:575
+msgid "События Киры"
+msgstr "События Киры"
 
 # game/scripts/engine/08_custom_music.rpy:575
 msgid "Отдельные события"

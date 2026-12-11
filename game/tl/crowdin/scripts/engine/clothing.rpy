@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-07-03 17:21
+﻿# TODO: Translation updated at 2026-11-29 18:28
 
 translate crowdin strings:
 
@@ -313,10 +313,6 @@ translate crowdin strings:
     # game/scripts/engine/clothing.rpy:1083
     old "Шортики от домашнего белья (красные)"
     new "Шортики от домашнего белья (красные)"
-
-    # game/scripts/engine/clothing.rpy:1083
-    old "Монокини, съехавшее сверху"
-    new "Монокини, съехавшее сверху"
 
     # game/scripts/engine/clothing.rpy:1083
     old "Съехавшие трусики (чёрные)"

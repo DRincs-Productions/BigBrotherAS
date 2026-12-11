@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-07-03 17:20
+﻿# TODO: Translation updated at 2026-11-29 18:28
 
 # game/scripts/engine/special.rpy:6
 translate crowdin after_load_aa0b946c:

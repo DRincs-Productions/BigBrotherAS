@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-07-03 17:20
+﻿# TODO: Translation updated at 2026-11-29 18:28
 
 # game/scripts/story_01/arachnophobia.rpy:7
 translate crowdin ev_032_247fb4c6:
@@ -846,1273 +846,1285 @@ translate crowdin ev_070_3a8dfdab:
     # Alice 11 "Макс, какой же ты... И что ты опять хочешь за то, чтобы этот паук оказался за нашей оградой?" nointeract
     Alice 11 "Макс, какой же ты... И что ты опять хочешь за то, чтобы этот паук оказался за нашей оградой?" nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:585
+# game/scripts/story_01/arachnophobia.rpy:579
+translate crowdin ev_070_1df7193f:
+
+    # Alice 06 "Серьёзно?! Даже ничего из своих любимых извращений не станешь выпрашивать? Как-то странно..."
+    Alice 06 "Серьёзно?! Даже ничего из своих любимых извращений не станешь выпрашивать? Как-то странно..."
+
+# game/scripts/story_01/arachnophobia.rpy:580
+translate crowdin ev_070_bad0ce88:
+
+    # Max 04 "Спать сильно хочется. Так что бери конфетку, заодно успокоишься. Так, где там этот твой паук..."
+    Max 04 "Спать сильно хочется. Так что бери конфетку, заодно успокоишься. Так, где там этот твой паук..."
+
+# game/scripts/story_01/arachnophobia.rpy:593
 translate crowdin ev_070_money_ce136314:
 
     # Alice 14 "Вот ты паршивец, Макс! Знаешь же, что у меня сейчас туго с деньгами и всё равно просишь!"
     Alice 14 "Вот ты паршивец, Макс! Знаешь же, что у меня сейчас туго с деньгами и всё равно просишь!"
 
-# game/scripts/story_01/arachnophobia.rpy:586
+# game/scripts/story_01/arachnophobia.rpy:594
 translate crowdin ev_070_money_6f555264:
 
     # Max 16 "А нечего было меня будить..."
     Max 16 "А нечего было меня будить..."
 
-# game/scripts/story_01/arachnophobia.rpy:591
+# game/scripts/story_01/arachnophobia.rpy:599
 translate crowdin ev_070_money_0d35b189:
 
     # Alice 11 "Ладно, держи $10, только убери его быстрее!!!"
     Alice 11 "Ладно, держи $10, только убери его быстрее!!!"
 
-# game/scripts/story_01/arachnophobia.rpy:592
+# game/scripts/story_01/arachnophobia.rpy:600
 translate crowdin ev_070_money_58be5cd7:
 
     # Max 04 "Деньги всегда пригодятся! Ладно, где этот твой паук..."
     Max 04 "Деньги всегда пригодятся! Ладно, где этот твой паук..."
 
-# game/scripts/story_01/arachnophobia.rpy:601
+# game/scripts/story_01/arachnophobia.rpy:609
 translate crowdin ev_070_money_037bb2a0:
 
     # Alice 16 "Нет у меня сейчас денег, понятно?! Значит так... Ты сейчас возьмёшь этого паука и либо ПОЙДЁШЬ его выкидывать за ворота, либо ПОПОЛЗЁШЬ его выкидывать за ворота. Дать подсказку, что я сделаю с твоими ногами?"
     Alice 16 "Нет у меня сейчас денег, понятно?! Значит так... Ты сейчас возьмёшь этого паука и либо ПОЙДЁШЬ его выкидывать за ворота, либо ПОПОЛЗЁШЬ его выкидывать за ворота. Дать подсказку, что я сделаю с твоими ногами?"
 
-# game/scripts/story_01/arachnophobia.rpy:602
+# game/scripts/story_01/arachnophobia.rpy:610
 translate crowdin ev_070_money_d718a4ed:
 
     # Max 12 "Ясно, ты не в настроении. Ладно, где этот твой паук..."
     Max 12 "Ясно, ты не в настроении. Ладно, где этот твой паук..."
 
-# game/scripts/story_01/arachnophobia.rpy:612
+# game/scripts/story_01/arachnophobia.rpy:620
 translate crowdin ev_070_bust_b552e0d7:
 
     # Alice 14 "Ах! Ну и хам же ты, Макс... Нельзя же так нагло пользоваться тем, что я боюсь пауков!"
     Alice 14 "Ах! Ну и хам же ты, Макс... Нельзя же так нагло пользоваться тем, что я боюсь пауков!"
 
-# game/scripts/story_01/arachnophobia.rpy:613
+# game/scripts/story_01/arachnophobia.rpy:621
 translate crowdin ev_070_bust_43fab80a:
 
     # Max 16 "Давай вот без этого. Сиськи, пожалуйста..."
     Max 16 "Давай вот без этого. Сиськи, пожалуйста..."
 
-# game/scripts/story_01/arachnophobia.rpy:618
+# game/scripts/story_01/arachnophobia.rpy:626
 translate crowdin ev_070_bust_246ca5f6:
 
     # Alice 11 "Ладно, морда нахальная, любуйся... Я сегодня добрая. И убери уже наконец этого паука!!!"
     Alice 11 "Ладно, морда нахальная, любуйся... Я сегодня добрая. И убери уже наконец этого паука!!!"
 
-# game/scripts/story_01/arachnophobia.rpy:619
+# game/scripts/story_01/arachnophobia.rpy:627
 translate crowdin ev_070_bust_f8780e0b:
 
     # Max 04 "О да! Благодарю, сиськи - что надо! Ладно, где этот твой паук..."
     Max 04 "О да! Благодарю, сиськи - что надо! Ладно, где этот твой паук..."
 
-# game/scripts/story_01/arachnophobia.rpy:627
+# game/scripts/story_01/arachnophobia.rpy:635
 translate crowdin ev_070_bust_1afc8065:
 
     # Alice 16 "Сиськи тебе значит подавай, да?! Значит так... Иди-ка ты спать, а паука я как-нибудь сама вышвырну. И не вздумай больше ко мне подходить, потому что я на тебя буду сильно обижена."
     Alice 16 "Сиськи тебе значит подавай, да?! Значит так... Иди-ка ты спать, а паука я как-нибудь сама вышвырну. И не вздумай больше ко мне подходить, потому что я на тебя буду сильно обижена."
 
-# game/scripts/story_01/arachnophobia.rpy:628
+# game/scripts/story_01/arachnophobia.rpy:636
 translate crowdin ev_070_bust_d718a4ed:
 
     # Max 12 "Ясно, ты не в настроении. Ладно, где этот твой паук..."
     Max 12 "Ясно, ты не в настроении. Ладно, где этот твой паук..."
 
-# game/scripts/story_01/arachnophobia.rpy:638
+# game/scripts/story_01/arachnophobia.rpy:646
 translate crowdin ev_070_ass_ac593ea8:
 
     # Alice 14 "Какой же ты извращенец, Макс! Я тебе стриптизёрша что ли тут полуголым задом крутить? Не стыдно такое просить у родной сестры?!"
     Alice 14 "Какой же ты извращенец, Макс! Я тебе стриптизёрша что ли тут полуголым задом крутить? Не стыдно такое просить у родной сестры?!"
 
-# game/scripts/story_01/arachnophobia.rpy:639
+# game/scripts/story_01/arachnophobia.rpy:647
 translate crowdin ev_070_ass_7a8f4159:
 
     # Max 03 "Если у неё отпадный зад, то точно не стыдно! Давай уже, показывай..."
     Max 03 "Если у неё отпадный зад, то точно не стыдно! Давай уже, показывай..."
 
-# game/scripts/story_01/arachnophobia.rpy:645
+# game/scripts/story_01/arachnophobia.rpy:653
 translate crowdin ev_070_ass_cd90df84:
 
     # Alice 12 "Да пожалуйста, смотри... И не говори, что этого мало! Большего не покажу! Давай убирай уже наконец этого паука отсюда!!!"
     Alice 12 "Да пожалуйста, смотри... И не говори, что этого мало! Большего не покажу! Давай убирай уже наконец этого паука отсюда!!!"
 
-# game/scripts/story_01/arachnophobia.rpy:646
+# game/scripts/story_01/arachnophobia.rpy:654
 translate crowdin ev_070_ass_3d953ddd:
 
     # Max 04 "Попка у тебя просто супер, Алиса! Ладно, где этот твой паук..."
     Max 04 "Попка у тебя просто супер, Алиса! Ладно, где этот твой паук..."
 
-# game/scripts/story_01/arachnophobia.rpy:654
+# game/scripts/story_01/arachnophobia.rpy:662
 translate crowdin ev_070_ass_b109d666:
 
     # Alice 16 "Да я тебя сейчас придушу с такими запросами! В отличие от пауков, тебя-то я не боюсь. Живо убрал его отсюда, пока я ещё добрая!!!"
     Alice 16 "Да я тебя сейчас придушу с такими запросами! В отличие от пауков, тебя-то я не боюсь. Живо убрал его отсюда, пока я ещё добрая!!!"
 
-# game/scripts/story_01/arachnophobia.rpy:655
+# game/scripts/story_01/arachnophobia.rpy:663
 translate crowdin ev_070_ass_6a7583f8:
 
     # Max 12 "Тише ты, разбудишь всех. Ладно, где этот твой паук..."
     Max 12 "Тише ты, разбудишь всех. Ладно, где этот твой паук..."
 
-# game/scripts/story_01/arachnophobia.rpy:664
+# game/scripts/story_01/arachnophobia.rpy:672
 translate crowdin ev_070_touch_bust_b3c3cfbe:
 
     # Alice 15 "Ну, Макс! Я тут в беде, а у тебя на уме одни сиськи! Вот скажи мне, ты совсем больной?"
     Alice 15 "Ну, Макс! Я тут в беде, а у тебя на уме одни сиськи! Вот скажи мне, ты совсем больной?"
 
-# game/scripts/story_01/arachnophobia.rpy:665
+# game/scripts/story_01/arachnophobia.rpy:673
 translate crowdin ev_070_touch_bust_5a42c609:
 
     # Max 16 "Да кто знает, что это за паук! Может, я из-за него без рук останусь..."
     Max 16 "Да кто знает, что это за паук! Может, я из-за него без рук останусь..."
 
-# game/scripts/story_01/arachnophobia.rpy:670
+# game/scripts/story_01/arachnophobia.rpy:678
 translate crowdin ev_070_touch_bust_32f09df4:
 
     # Alice 12 "Ой, всё понятно... Так уж и быть, сжалюсь над тобой. Я в лифчике, так что переживу... Подходи быстрее, пока я добрая!" nointeract
     Alice 12 "Ой, всё понятно... Так уж и быть, сжалюсь над тобой. Я в лифчике, так что переживу... Подходи быстрее, пока я добрая!" nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:675
+# game/scripts/story_01/arachnophobia.rpy:683
 translate crowdin ev_070_touch_bust_73ed86c8:
 
     # tMax 06 "Ухх, какая... Хоть и через лифчик, а всё равно отпадно тискать её сисечки! Такие мягкие и приятные, что аж отпускать не хочется..."
     tMax 06 "Ухх, какая... Хоть и через лифчик, а всё равно отпадно тискать её сисечки! Такие мягкие и приятные, что аж отпускать не хочется..."
 
-# game/scripts/story_01/arachnophobia.rpy:676
+# game/scripts/story_01/arachnophobia.rpy:684
 translate crowdin ev_070_touch_bust_f35c3d6e:
 
     # Alice 14 "Макс, ты вообще в край офигел или как? Это что такое?!"
     Alice 14 "Макс, ты вообще в край офигел или как? Это что такое?!"
 
-# game/scripts/story_01/arachnophobia.rpy:677
+# game/scripts/story_01/arachnophobia.rpy:685
 translate crowdin ev_070_touch_bust_ef1edf4d:
 
     # Max 03 "Алиса, ну что ты как маленькая! Это я трогаю твою грудь... К слову, очень приятные ощущения!"
     Max 03 "Алиса, ну что ты как маленькая! Это я трогаю твою грудь... К слову, очень приятные ощущения!"
 
-# game/scripts/story_01/arachnophobia.rpy:678
+# game/scripts/story_01/arachnophobia.rpy:686
 translate crowdin ev_070_touch_bust_4fd19675:
 
     # Alice 15 "Я про то, что у тебя из трусов член торчит, остряк..."
     Alice 15 "Я про то, что у тебя из трусов член торчит, остряк..."
 
-# game/scripts/story_01/arachnophobia.rpy:682
+# game/scripts/story_01/arachnophobia.rpy:690
 translate crowdin ev_070_touch_bust_90a70c77:
 
     # Max 01 "Да?! А я и не заметил! Знаешь, моё внимание было целиком и полностью сосредоточено на другом..."
     Max 01 "Да?! А я и не заметил! Знаешь, моё внимание было целиком и полностью сосредоточено на другом..."
 
-# game/scripts/story_01/arachnophobia.rpy:683
+# game/scripts/story_01/arachnophobia.rpy:691
 translate crowdin ev_070_touch_bust_198f5df7:
 
     # Alice 11 "Слушай, извращуга, я вообще-то твоя сестра... Если бы не паук, то тебя бы уже везли в скорой собирать яйца из кусочков, на которые бы я их расшибла."
     Alice 11 "Слушай, извращуга, я вообще-то твоя сестра... Если бы не паук, то тебя бы уже везли в скорой собирать яйца из кусочков, на которые бы я их расшибла."
 
-# game/scripts/story_01/arachnophobia.rpy:684
+# game/scripts/story_01/arachnophobia.rpy:692
 translate crowdin ev_070_touch_bust_f54519e7:
 
     # Max 11 "Ужасы какие..."
     Max 11 "Ужасы какие..."
 
-# game/scripts/story_01/arachnophobia.rpy:685
+# game/scripts/story_01/arachnophobia.rpy:693
 translate crowdin ev_070_touch_bust_6d1d2178:
 
     # Alice 12 "Вот-вот... Поэтому давай-ка убирай с меня эти свои культяпки и хватай паука. Бегом!!!"
     Alice 12 "Вот-вот... Поэтому давай-ка убирай с меня эти свои культяпки и хватай паука. Бегом!!!"
 
-# game/scripts/story_01/arachnophobia.rpy:686
+# game/scripts/story_01/arachnophobia.rpy:694
 translate crowdin ev_070_touch_bust_f01b7c02:
 
     # Max 04 "Спать что ли торопишься? Ладно, где этот твой паук..."
     Max 04 "Спать что ли торопишься? Ладно, где этот твой паук..."
 
-# game/scripts/story_01/arachnophobia.rpy:691
+# game/scripts/story_01/arachnophobia.rpy:699
 translate crowdin ev_070_touch_bust_ac3dc7d8:
 
     # Alice 11 "Если бы на мне был лифчик, то может я и согласилась бы на это. Но вот мои голые сиськи ты сможешь потрогать разве что только в своих фантазиях извращенских... Понял?" nointeract
     Alice 11 "Если бы на мне был лифчик, то может я и согласилась бы на это. Но вот мои голые сиськи ты сможешь потрогать разве что только в своих фантазиях извращенских... Понял?" nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:695
+# game/scripts/story_01/arachnophobia.rpy:703
 translate crowdin ev_070_touch_bust_f0ecb9d2:
 
     # Alice 14 "Эй! Нифига себе ты наглый! То, что я руками грудь прикрываю не значит, что ты не отхватишь за свои проделки..."
     Alice 14 "Эй! Нифига себе ты наглый! То, что я руками грудь прикрываю не значит, что ты не отхватишь за свои проделки..."
 
-# game/scripts/story_01/arachnophobia.rpy:696
+# game/scripts/story_01/arachnophobia.rpy:704
 translate crowdin ev_070_touch_bust_3fd20a2b:
 
     # Max 06 "Так я уже отхватил кое-что мягкое и упругое..."
     Max 06 "Так я уже отхватил кое-что мягкое и упругое..."
 
-# game/scripts/story_01/arachnophobia.rpy:702
+# game/scripts/story_01/arachnophobia.rpy:710
 translate crowdin ev_070_touch_bust_922e8ad4:
 
     # Alice 11 "Так, ну всё! Давай-ка убирай руки с моего зада, пока я ещё даю тебе такую возможность. Иначе кое-кому будет плохо!{p=[lag]}{nw}"
     Alice 11 "Так, ну всё! Давай-ка убирай руки с моего зада, пока я ещё даю тебе такую возможность. Иначе кое-кому будет плохо!{p=[lag]}{nw}"
 
-# game/scripts/story_01/arachnophobia.rpy:704
+# game/scripts/story_01/arachnophobia.rpy:712
 translate crowdin ev_070_touch_bust_11fdb519:
 
     # extend "" nointeract
     extend "" nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:714
+# game/scripts/story_01/arachnophobia.rpy:722
 translate crowdin ev_070_touch_bust_36c2908d:
 
     # Alice 12 "А теперь, морда нахальная, убери уже наконец этого паука!!!"
     Alice 12 "А теперь, морда нахальная, убери уже наконец этого паука!!!"
 
-# game/scripts/story_01/arachnophobia.rpy:715
+# game/scripts/story_01/arachnophobia.rpy:723
 translate crowdin ev_070_touch_bust_3d953ddd:
 
     # Max 04 "Попка у тебя просто супер, Алиса! Ладно, где этот твой паук..."
     Max 04 "Попка у тебя просто супер, Алиса! Ладно, где этот твой паук..."
 
-# game/scripts/story_01/arachnophobia.rpy:723
+# game/scripts/story_01/arachnophobia.rpy:731
 translate crowdin ev_070_touch_ass_topless_fall_ad924ddc:
 
     # Max 15 "А-а-ай! Мне же больно, Алиса! Перестань!"
     Max 15 "А-а-ай! Мне же больно, Алиса! Перестань!"
 
-# game/scripts/story_01/arachnophobia.rpy:724
+# game/scripts/story_01/arachnophobia.rpy:732
 translate crowdin ev_070_touch_ass_topless_fall_45aadd5a:
 
     # Alice 16 "А я ведь тебя предупреждала! Наверно, раз до тебя не дошло, нужно крутануть ещё сильнее..."
     Alice 16 "А я ведь тебя предупреждала! Наверно, раз до тебя не дошло, нужно крутануть ещё сильнее..."
 
-# game/scripts/story_01/arachnophobia.rpy:725
+# game/scripts/story_01/arachnophobia.rpy:733
 translate crowdin ev_070_touch_ass_topless_fall_bcf32352:
 
     # Max 16 "Ой! Я понял... Больше не буду так делать! Отпусти уже..."
     Max 16 "Ой! Я понял... Больше не буду так делать! Отпусти уже..."
 
-# game/scripts/story_01/arachnophobia.rpy:726
+# game/scripts/story_01/arachnophobia.rpy:734
 translate crowdin ev_070_touch_ass_topless_fall_dd1b1b59:
 
     # Alice 12 "То-то же! А теперь живо убирай из моей комнаты паука, иначе я тебе и второе ухо откручу, понял?"
     Alice 12 "То-то же! А теперь живо убирай из моей комнаты паука, иначе я тебе и второе ухо откручу, понял?"
 
-# game/scripts/story_01/arachnophobia.rpy:727
+# game/scripts/story_01/arachnophobia.rpy:735
 translate crowdin ev_070_touch_ass_topless_fall_fdf4ff0f:
 
     # Max 14 "Ой! Понял-понял! Где этот твой паук..."
     Max 14 "Ой! Понял-понял! Где этот твой паук..."
 
-# game/scripts/story_01/arachnophobia.rpy:735
+# game/scripts/story_01/arachnophobia.rpy:743
 translate crowdin ev_070_touch_ass_topless_fall_1afc8065:
 
     # Alice 16 "Сиськи тебе значит подавай, да?! Значит так... Иди-ка ты спать, а паука я как-нибудь сама вышвырну. И не вздумай больше ко мне подходить, потому что я на тебя буду сильно обижена."
     Alice 16 "Сиськи тебе значит подавай, да?! Значит так... Иди-ка ты спать, а паука я как-нибудь сама вышвырну. И не вздумай больше ко мне подходить, потому что я на тебя буду сильно обижена."
 
-# game/scripts/story_01/arachnophobia.rpy:736
+# game/scripts/story_01/arachnophobia.rpy:744
 translate crowdin ev_070_touch_ass_topless_fall_d718a4ed:
 
     # Max 12 "Ясно, ты не в настроении. Ладно, где этот твой паук..."
     Max 12 "Ясно, ты не в настроении. Ладно, где этот твой паук..."
 
-# game/scripts/story_01/arachnophobia.rpy:742
+# game/scripts/story_01/arachnophobia.rpy:750
 translate crowdin ev_070_spider_2f62b1f6:
 
     # Alice 15 "Он всё там же на кровати за подушками! Лови его..."
     Alice 15 "Он всё там же на кровати за подушками! Лови его..."
 
-# game/scripts/story_01/arachnophobia.rpy:746
+# game/scripts/story_01/arachnophobia.rpy:754
 translate crowdin ev_070_spider_ff00698c:
 
     # Max 11 "Вот он и попался! Пойду выпущу его в ближайшую траву во дворе..."
     Max 11 "Вот он и попался! Пойду выпущу его в ближайшую траву во дворе..."
 
-# game/scripts/story_01/arachnophobia.rpy:747
+# game/scripts/story_01/arachnophobia.rpy:755
 translate crowdin ev_070_spider_287c0ff3:
 
     # Alice 14 "Во дворе?! Нет уж, Макс! Ты должен выкинуть его за ограду, иначе я просто не смогу заснуть!"
     Alice 14 "Во дворе?! Нет уж, Макс! Ты должен выкинуть его за ограду, иначе я просто не смогу заснуть!"
 
-# game/scripts/story_01/arachnophobia.rpy:748
+# game/scripts/story_01/arachnophobia.rpy:756
 translate crowdin ev_070_spider_0fad188b:
 
     # Max 13 "Как скажешь. За ограду, так за ограду..."
     Max 13 "Как скажешь. За ограду, так за ограду..."
 
-# game/scripts/story_01/arachnophobia.rpy:753
+# game/scripts/story_01/arachnophobia.rpy:761
 translate crowdin ev_070_spider_740197c6:
 
     # tMax 16 "Эх, если бы Алиса не стала снова смотреть с балкона, как я выбрасываю паука за ворота, то можно было бы оставить его себе..."
     tMax 16 "Эх, если бы Алиса не стала снова смотреть с балкона, как я выбрасываю паука за ворота, то можно было бы оставить его себе..."
 
-# game/scripts/story_01/arachnophobia.rpy:758
+# game/scripts/story_01/arachnophobia.rpy:766
 translate crowdin ev_070_spider_e7a251cd:
 
     # tMax 17 "Но не выйдет. Глаз с меня не сводит, пока я с пауком."
     tMax 17 "Но не выйдет. Глаз с меня не сводит, пока я с пауком."
 
-# game/scripts/story_01/arachnophobia.rpy:760
+# game/scripts/story_01/arachnophobia.rpy:771
 translate crowdin ev_070_spider_e5c8be86:
 
     # Alice 11 "И что стоим?! Давай шуруй быстрее к воротам и выбрасывай паука! Я спать хочу и не успокоюсь, пока он у нас на участке." nointeract
     Alice 11 "И что стоим?! Давай шуруй быстрее к воротам и выбрасывай паука! Я спать хочу и не успокоюсь, пока он у нас на участке." nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:768
+# game/scripts/story_01/arachnophobia.rpy:779
 translate crowdin ev_070_spider_2b0436e2:
 
     # Alice 12 "Да серьёзно что ли, Макс?! Это что, так сложно сделать без всего этого ребячества?"
     Alice 12 "Да серьёзно что ли, Макс?! Это что, так сложно сделать без всего этого ребячества?"
 
-# game/scripts/story_01/arachnophobia.rpy:769
+# game/scripts/story_01/arachnophobia.rpy:780
 translate crowdin ev_070_spider_d1259b63:
 
     # Max 11 "Не сложно, а опасно! Кто знает, что на меня там за воротами из темноты может напасть..."
     Max 11 "Не сложно, а опасно! Кто знает, что на меня там за воротами из темноты может напасть..."
 
-# game/scripts/story_01/arachnophobia.rpy:774
+# game/scripts/story_01/arachnophobia.rpy:785
 translate crowdin ev_070_spider_df9c637b:
 
     # Alice 11 "Ой, всё понятно с тобой! Вот тебе, на здоровье, любуйся... И выкидывай уже наконец этого долбанного паука!!!"
     Alice 11 "Ой, всё понятно с тобой! Вот тебе, на здоровье, любуйся... И выкидывай уже наконец этого долбанного паука!!!"
 
-# game/scripts/story_01/arachnophobia.rpy:776
+# game/scripts/story_01/arachnophobia.rpy:787
 translate crowdin ev_070_spider_a5d1e9d4:
 
     # Max 04 "Ммм... Какие красивые сиськи! Спасибо! После такого мне уже ничего не страшно..." nointeract
     Max 04 "Ммм... Какие красивые сиськи! Спасибо! После такого мне уже ничего не страшно..." nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:782
+# game/scripts/story_01/arachnophobia.rpy:793
 translate crowdin ev_070_spider_782b85bf:
 
     # Alice 16 "Ты сейчас у меня вместе с этим пауком останешься ночевать на улице, понял? Если нет, то я сейчас спущусь и выпну вас обоих за ворота..."
     Alice 16 "Ты сейчас у меня вместе с этим пауком останешься ночевать на улице, понял? Если нет, то я сейчас спущусь и выпну вас обоих за ворота..."
 
-# game/scripts/story_01/arachnophobia.rpy:784
+# game/scripts/story_01/arachnophobia.rpy:795
 translate crowdin ev_070_spider_8f0adfee:
 
     # Max 12 "Нет-нет! Не надо. Всё понятно..." nointeract
     Max 12 "Нет-нет! Не надо. Всё понятно..." nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:794
+# game/scripts/story_01/arachnophobia.rpy:805
 translate crowdin ev_070_spider_2291fc7c:
 
     # tMax 01 "Не зря я всё-таки паука в комнату Алисы подкинул! Пускай, доброй ночи она словами и не пожелала, но зато пожелала своими голыми сисечками... А это куда лучше!" nointeract
     tMax 01 "Не зря я всё-таки паука в комнату Алисы подкинул! Пускай, доброй ночи она словами и не пожелала, но зато пожелала своими голыми сисечками... А это куда лучше!" nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:796
+# game/scripts/story_01/arachnophobia.rpy:807
 translate crowdin ev_070_spider_568bb8da:
 
     # tMax 01 "Не зря я всё-таки паука в комнату Алисы подкинул! Теперь и засыпать приятнее будет..." nointeract
     tMax 01 "Не зря я всё-таки паука в комнату Алисы подкинул! Теперь и засыпать приятнее будет..." nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:798
+# game/scripts/story_01/arachnophobia.rpy:809
 translate crowdin ev_070_spider_20d13ebb:
 
     # tMax 13 "И зачем я вообще подкинул этого паука в комнату Алисы?! Ведь можно было столько всего у неё выпросить, а я..." nointeract
     tMax 13 "И зачем я вообще подкинул этого паука в комнату Алисы?! Ведь можно было столько всего у неё выпросить, а я..." nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:854
+# game/scripts/story_01/arachnophobia.rpy:865
 translate crowdin ev_071_581ae9b0:
 
     # Max 11 "Э-э-э... Алиса, ты только не пугайся, просто лежи, как лежала..."
     Max 11 "Э-э-э... Алиса, ты только не пугайся, просто лежи, как лежала..."
 
-# game/scripts/story_01/arachnophobia.rpy:855
+# game/scripts/story_01/arachnophobia.rpy:866
 translate crowdin ev_071_bb9b5795:
 
     # Alice 11 "А что такое? Чего мне не нужно пугаться?"
     Alice 11 "А что такое? Чего мне не нужно пугаться?"
 
-# game/scripts/story_01/arachnophobia.rpy:856
+# game/scripts/story_01/arachnophobia.rpy:867
 translate crowdin ev_071_bfb74207:
 
     # Max 01 "Просто у нас тут одна проблемка подкралась..."
     Max 01 "Просто у нас тут одна проблемка подкралась..."
 
-# game/scripts/story_01/arachnophobia.rpy:859
+# game/scripts/story_01/arachnophobia.rpy:870
 translate crowdin ev_071_6b14c591:
 
     # Alice 12 "Что? Подкралась?! Это же не то, о чём я подумала?"
     Alice 12 "Что? Подкралась?! Это же не то, о чём я подумала?"
 
-# game/scripts/story_01/arachnophobia.rpy:860
+# game/scripts/story_01/arachnophobia.rpy:871
 translate crowdin ev_071_6fbf3e27:
 
     # Max 01 "Ну... Ты лучше не дёргайся!"
     Max 01 "Ну... Ты лучше не дёргайся!"
 
-# game/scripts/story_01/arachnophobia.rpy:864
+# game/scripts/story_01/arachnophobia.rpy:875
 translate crowdin ev_071_1f65ac07:
 
     # Alice 14 "А-а-а! Макс! Вот чёрт! Какой он здоровенный!"
     Alice 14 "А-а-а! Макс! Вот чёрт! Какой он здоровенный!"
 
-# game/scripts/story_01/arachnophobia.rpy:865
+# game/scripts/story_01/arachnophobia.rpy:876
 translate crowdin ev_071_6b66e73b:
 
     # Max 11 "И не говори!"
     Max 11 "И не говори!"
 
-# game/scripts/story_01/arachnophobia.rpy:866
+# game/scripts/story_01/arachnophobia.rpy:877
 translate crowdin ev_071_80cec4c7:
 
     # Alice 15 "Макс, и что ты встал-то?! Убери его отсюда! Быстро!!!"
     Alice 15 "Макс, и что ты встал-то?! Убери его отсюда! Быстро!!!"
 
-# game/scripts/story_01/arachnophobia.rpy:867
+# game/scripts/story_01/arachnophobia.rpy:878
 translate crowdin ev_071_0d8880fd:
 
     # Max 02 "Да мне как-то не хочется."
     Max 02 "Да мне как-то не хочется."
 
-# game/scripts/story_01/arachnophobia.rpy:871
+# game/scripts/story_01/arachnophobia.rpy:882
 translate crowdin ev_071_48f0d31b:
 
     # Alice 14 "В смысле, не хочется?! Охренеть, он страшный!!!"
     Alice 14 "В смысле, не хочется?! Охренеть, он страшный!!!"
 
-# game/scripts/story_01/arachnophobia.rpy:872
+# game/scripts/story_01/arachnophobia.rpy:883
 translate crowdin ev_071_1339ed5c:
 
     # Max 04 "А мне нравится, как ты устроилась. К тому же он, похоже, сваливает отсюда. Ну да, вон он в сторону пополз..."
     Max 04 "А мне нравится, как ты устроилась. К тому же он, похоже, сваливает отсюда. Ну да, вон он в сторону пополз..."
 
-# game/scripts/story_01/arachnophobia.rpy:873
+# game/scripts/story_01/arachnophobia.rpy:884
 translate crowdin ev_071_901bd064:
 
     # Alice 12 "Да плевать мне, куда он ползёт! Я хочу, чтобы его не было!"
     Alice 12 "Да плевать мне, куда он ползёт! Я хочу, чтобы его не было!"
 
-# game/scripts/story_01/arachnophobia.rpy:874
+# game/scripts/story_01/arachnophobia.rpy:885
 translate crowdin ev_071_1ced2dc6:
 
     # Max 01 "Ладно, тогда слезай, я с ним разберусь."
     Max 01 "Ладно, тогда слезай, я с ним разберусь."
 
-# game/scripts/story_01/arachnophobia.rpy:875
+# game/scripts/story_01/arachnophobia.rpy:886
 translate crowdin ev_071_c733b5b5:
 
     # Alice 15 "Не-е-ет, он тогда сразу ко мне поползёт! Что я их, не знаю что ли..."
     Alice 15 "Не-е-ет, он тогда сразу ко мне поползёт! Что я их, не знаю что ли..."
 
-# game/scripts/story_01/arachnophobia.rpy:876
+# game/scripts/story_01/arachnophobia.rpy:887
 translate crowdin ev_071_8df5ce4c:
 
     # Max 13 "Ты определись уже, чего хочешь? Я бы просто немного подождал, он должен в траву спрятаться от такой жары..."
     Max 13 "Ты определись уже, чего хочешь? Я бы просто немного подождал, он должен в траву спрятаться от такой жары..."
 
-# game/scripts/story_01/arachnophobia.rpy:880
+# game/scripts/story_01/arachnophobia.rpy:891
 translate crowdin ev_071_06bd7e25:
 
     # Alice 12 "Ты уверен?!"
     Alice 12 "Ты уверен?!"
 
-# game/scripts/story_01/arachnophobia.rpy:881
+# game/scripts/story_01/arachnophobia.rpy:892
 translate crowdin ev_071_ef5265c4:
 
     # Max 03 "Ага. Видишь? Он уже там, около газона..."
     Max 03 "Ага. Видишь? Он уже там, около газона..."
 
-# game/scripts/story_01/arachnophobia.rpy:882
+# game/scripts/story_01/arachnophobia.rpy:893
 translate crowdin ev_071_1e150a64:
 
     # Alice 11 "Вижу... А ещё я вижу, что твои руки совсем обнаглели!"
     Alice 11 "Вижу... А ещё я вижу, что твои руки совсем обнаглели!"
 
-# game/scripts/story_01/arachnophobia.rpy:883
+# game/scripts/story_01/arachnophobia.rpy:894
 translate crowdin ev_071_0108b58c:
 
     # Max 04 "Так ты же слезать не хотела, вот я и держу твою... тебя..."
     Max 04 "Так ты же слезать не хотела, вот я и держу твою... тебя..."
 
-# game/scripts/story_01/arachnophobia.rpy:885
+# game/scripts/story_01/arachnophobia.rpy:896
 translate crowdin ev_071_957ed10a:
 
     # Alice 16 "Отцепись от моей задницы, Макс! Пока я..." nointeract
     Alice 16 "Отцепись от моей задницы, Макс! Пока я..." nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:890
+# game/scripts/story_01/arachnophobia.rpy:901
 translate crowdin ev_071_abea4a7a:
 
     # Alice 04 "Какой ты послушный! Раз так, то ещё посматривай временами, чтобы в мою сторону никто больше не полз."
     Alice 04 "Какой ты послушный! Раз так, то ещё посматривай временами, чтобы в мою сторону никто больше не полз."
 
-# game/scripts/story_01/arachnophobia.rpy:891
+# game/scripts/story_01/arachnophobia.rpy:902
 translate crowdin ev_071_caa4933d:
 
     # Max 03 "Хорошо. А ты, если соскучишься, зови. На меня можно хоть весь день запрыгивать."
     Max 03 "Хорошо. А ты, если соскучишься, зови. На меня можно хоть весь день запрыгивать."
 
-# game/scripts/story_01/arachnophobia.rpy:897
+# game/scripts/story_01/arachnophobia.rpy:908
 translate crowdin ev_071_b0c0e906:
 
     # Alice 02 "Тебе хватит. Не обольщайся..."
     Alice 02 "Тебе хватит. Не обольщайся..."
 
-# game/scripts/story_01/arachnophobia.rpy:898
+# game/scripts/story_01/arachnophobia.rpy:909
 translate crowdin ev_071_fa9bb1de:
 
     # Max 01 "Как хочешь."
     Max 01 "Как хочешь."
 
-# game/scripts/story_01/arachnophobia.rpy:899
+# game/scripts/story_01/arachnophobia.rpy:910
 translate crowdin ev_071_4eb85f27:
 
     # Alice 01 "Слушай, Макс... Спасибо, что спасаешь меня от этих монстров. Не знаю даже, чтобы я без тебя делала."
     Alice 01 "Слушай, Макс... Спасибо, что спасаешь меня от этих монстров. Не знаю даже, чтобы я без тебя делала."
 
-# game/scripts/story_01/arachnophobia.rpy:900
+# game/scripts/story_01/arachnophobia.rpy:911
 translate crowdin ev_071_f74e101b:
 
     # Max 02 "Не за что. Это пустяк."
     Max 02 "Не за что. Это пустяк."
 
-# game/scripts/story_01/arachnophobia.rpy:901
+# game/scripts/story_01/arachnophobia.rpy:912
 translate crowdin ev_071_3b253987:
 
     # Alice 11 "И почему они лезут именно ко мне?"
     Alice 11 "И почему они лезут именно ко мне?"
 
-# game/scripts/story_01/arachnophobia.rpy:902
+# game/scripts/story_01/arachnophobia.rpy:913
 translate crowdin ev_071_53142c30:
 
     # Max 11 "Может они чувствуют, что ты их боишься или пахнешь как-нибудь приятно..."
     Max 11 "Может они чувствуют, что ты их боишься или пахнешь как-нибудь приятно..."
 
-# game/scripts/story_01/arachnophobia.rpy:903
+# game/scripts/story_01/arachnophobia.rpy:914
 translate crowdin ev_071_fb7bad3e:
 
     # Alice 12 "Если ты прав, то спасу от них, видимо, не будет."
     Alice 12 "Если ты прав, то спасу от них, видимо, не будет."
 
-# game/scripts/story_01/arachnophobia.rpy:904
+# game/scripts/story_01/arachnophobia.rpy:915
 translate crowdin ev_071_740f4788:
 
     # Max 13 "Просто сразу зови меня, как тогда ночью и всё. Я разберусь."
     Max 13 "Просто сразу зови меня, как тогда ночью и всё. Я разберусь."
 
-# game/scripts/story_01/arachnophobia.rpy:905
+# game/scripts/story_01/arachnophobia.rpy:916
 translate crowdin ev_071_005cef43:
 
     # Alice 15 "То, что ты разберёшься, я знаю. Вот только я всё время оказываюсь в крайне неудобном положении при этом..."
     Alice 15 "То, что ты разберёшься, я знаю. Вот только я всё время оказываюсь в крайне неудобном положении при этом..."
 
-# game/scripts/story_01/arachnophobia.rpy:906
+# game/scripts/story_01/arachnophobia.rpy:917
 translate crowdin ev_071_fa11ed73:
 
     # Max 11 "Ой, подумаешь... Зато потом всё спокойно!"
     Max 11 "Ой, подумаешь... Зато потом всё спокойно!"
 
-# game/scripts/story_01/arachnophobia.rpy:907
+# game/scripts/story_01/arachnophobia.rpy:918
 translate crowdin ev_071_9da4397f:
 
     # Alice 02 "Да, одно утешение. Как бы там ни было, я тебе признательна за помощь."
     Alice 02 "Да, одно утешение. Как бы там ни было, я тебе признательна за помощь."
 
-# game/scripts/story_01/arachnophobia.rpy:911
+# game/scripts/story_01/arachnophobia.rpy:922
 translate crowdin ev_071_88435f22:
 
     # tMax 04 "Вот и хорошо! Как раз этого я и добивался. Теперь можно попробовать быть понахальнее с Алисой не боясь, что она меня прибьёт."
     tMax 04 "Вот и хорошо! Как раз этого я и добивался. Теперь можно попробовать быть понахальнее с Алисой не боясь, что она меня прибьёт."
 
-# game/scripts/story_01/arachnophobia.rpy:913
+# game/scripts/story_01/arachnophobia.rpy:924
 translate crowdin ev_071_9b8f70fa:
 
     # tMax 11 "Конечно, нахальнее до относительно разумных пределов. Вроде, я где-то слышал, что стервозные девчонки именно такое и любят отношение к себе..." nointeract
     tMax 11 "Конечно, нахальнее до относительно разумных пределов. Вроде, я где-то слышал, что стервозные девчонки именно такое и любят отношение к себе..." nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:938
+# game/scripts/story_01/arachnophobia.rpy:949
 translate crowdin ev_074_6346f7cd:
 
     # Max 11 "Э-э-э... Алиса, ты только не пугайся, но у нас тут одна проблемка подкралась..."
     Max 11 "Э-э-э... Алиса, ты только не пугайся, но у нас тут одна проблемка подкралась..."
 
-# game/scripts/story_01/arachnophobia.rpy:939
+# game/scripts/story_01/arachnophobia.rpy:950
 translate crowdin ev_074_6b14c591:
 
     # Alice 12 "Что? Подкралась?! Это же не то, о чём я подумала?"
     Alice 12 "Что? Подкралась?! Это же не то, о чём я подумала?"
 
-# game/scripts/story_01/arachnophobia.rpy:940
+# game/scripts/story_01/arachnophobia.rpy:951
 translate crowdin ev_074_6fbf3e27:
 
     # Max 01 "Ну... Ты лучше не дёргайся!"
     Max 01 "Ну... Ты лучше не дёргайся!"
 
-# game/scripts/story_01/arachnophobia.rpy:956
+# game/scripts/story_01/arachnophobia.rpy:967
 translate crowdin ev_074_jumps_1f65ac07:
 
     # Alice 14 "А-а-а! Макс! Вот чёрт! Какой он здоровенный!"
     Alice 14 "А-а-а! Макс! Вот чёрт! Какой он здоровенный!"
 
-# game/scripts/story_01/arachnophobia.rpy:957
+# game/scripts/story_01/arachnophobia.rpy:968
 translate crowdin ev_074_jumps_6b66e73b:
 
     # Max 11 "И не говори!"
     Max 11 "И не говори!"
 
-# game/scripts/story_01/arachnophobia.rpy:958
+# game/scripts/story_01/arachnophobia.rpy:969
 translate crowdin ev_074_jumps_80cec4c7:
 
     # Alice 15 "Макс, и что ты встал-то?! Убери его отсюда! Быстро!!!"
     Alice 15 "Макс, и что ты встал-то?! Убери его отсюда! Быстро!!!"
 
-# game/scripts/story_01/arachnophobia.rpy:959
+# game/scripts/story_01/arachnophobia.rpy:970
 translate crowdin ev_074_jumps_0d8880fd:
 
     # Max 02 "Да мне как-то не хочется."
     Max 02 "Да мне как-то не хочется."
 
-# game/scripts/story_01/arachnophobia.rpy:963
+# game/scripts/story_01/arachnophobia.rpy:974
 translate crowdin ev_074_jumps_48f0d31b:
 
     # Alice 14 "В смысле, не хочется?! Охренеть, он страшный!!!"
     Alice 14 "В смысле, не хочется?! Охренеть, он страшный!!!"
 
-# game/scripts/story_01/arachnophobia.rpy:964
+# game/scripts/story_01/arachnophobia.rpy:975
 translate crowdin ev_074_jumps_1339ed5c:
 
     # Max 04 "А мне нравится, как ты устроилась. К тому же он, похоже, сваливает отсюда. Ну да, вон он в сторону пополз..."
     Max 04 "А мне нравится, как ты устроилась. К тому же он, похоже, сваливает отсюда. Ну да, вон он в сторону пополз..."
 
-# game/scripts/story_01/arachnophobia.rpy:966
+# game/scripts/story_01/arachnophobia.rpy:977
 translate crowdin ev_074_jumps_120111ae:
 
     # Alice 12 "Да плевать мне, куда он ползёт! Я хочу, чтобы его не было!" nointeract
     Alice 12 "Да плевать мне, куда он ползёт! Я хочу, чтобы его не было!" nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:975
+# game/scripts/story_01/arachnophobia.rpy:986
 translate crowdin ev_074_jumps_b7795481:
 
     # Alice 14 "Ой-ё-ёй! Может, если мы будем просто стоять и не двигаться, то он свалит?"
     Alice 14 "Ой-ё-ёй! Может, если мы будем просто стоять и не двигаться, то он свалит?"
 
-# game/scripts/story_01/arachnophobia.rpy:976
+# game/scripts/story_01/arachnophobia.rpy:987
 translate crowdin ev_074_jumps_8df5ce4c:
 
     # Max 13 "Ты определись уже, чего хочешь? Я бы просто немного подождал, он должен в траву спрятаться от такой жары..."
     Max 13 "Ты определись уже, чего хочешь? Я бы просто немного подождал, он должен в траву спрятаться от такой жары..."
 
-# game/scripts/story_01/arachnophobia.rpy:980
+# game/scripts/story_01/arachnophobia.rpy:991
 translate crowdin ev_074_jumps_06bd7e25:
 
     # Alice 12 "Ты уверен?!"
     Alice 12 "Ты уверен?!"
 
-# game/scripts/story_01/arachnophobia.rpy:981
+# game/scripts/story_01/arachnophobia.rpy:992
 translate crowdin ev_074_jumps_ef5265c4:
 
     # Max 03 "Ага. Видишь? Он уже там, около газона..."
     Max 03 "Ага. Видишь? Он уже там, около газона..."
 
-# game/scripts/story_01/arachnophobia.rpy:983
+# game/scripts/story_01/arachnophobia.rpy:994
 translate crowdin ev_074_jumps_b0a3b170:
 
     # Alice 11 "Вижу... А ещё я вижу, что твои руки совсем обнаглели! Отцепись от моей груди, Макс! Пока я тебе не устроила..." nointeract
     Alice 11 "Вижу... А ещё я вижу, что твои руки совсем обнаглели! Отцепись от моей груди, Макс! Пока я тебе не устроила..." nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:992
+# game/scripts/story_01/arachnophobia.rpy:1003
 translate crowdin ev_074_jumps_c733b5b5:
 
     # Alice 15 "Не-е-ет, он тогда сразу ко мне поползёт! Что я их, не знаю что ли..."
     Alice 15 "Не-е-ет, он тогда сразу ко мне поползёт! Что я их, не знаю что ли..."
 
-# game/scripts/story_01/arachnophobia.rpy:993
+# game/scripts/story_01/arachnophobia.rpy:1004
 translate crowdin ev_074_jumps_8df5ce4c_1:
 
     # Max 13 "Ты определись уже, чего хочешь? Я бы просто немного подождал, он должен в траву спрятаться от такой жары..."
     Max 13 "Ты определись уже, чего хочешь? Я бы просто немного подождал, он должен в траву спрятаться от такой жары..."
 
-# game/scripts/story_01/arachnophobia.rpy:997
+# game/scripts/story_01/arachnophobia.rpy:1008
 translate crowdin ev_074_jumps_06bd7e25_1:
 
     # Alice 12 "Ты уверен?!"
     Alice 12 "Ты уверен?!"
 
-# game/scripts/story_01/arachnophobia.rpy:998
+# game/scripts/story_01/arachnophobia.rpy:1009
 translate crowdin ev_074_jumps_ef5265c4_1:
 
     # Max 03 "Ага. Видишь? Он уже там, около газона..."
     Max 03 "Ага. Видишь? Он уже там, около газона..."
 
-# game/scripts/story_01/arachnophobia.rpy:1000
+# game/scripts/story_01/arachnophobia.rpy:1011
 translate crowdin ev_074_jumps_a4fad0d6:
 
     # Alice 11 "Вижу... А ещё я вижу, что твои руки совсем обнаглели! Отцепись от моей задницы, Макс! Пока я тебе не устроила..." nointeract
     Alice 11 "Вижу... А ещё я вижу, что твои руки совсем обнаглели! Отцепись от моей задницы, Макс! Пока я тебе не устроила..." nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:1009
+# game/scripts/story_01/arachnophobia.rpy:1020
 translate crowdin ev_074_jumps_fe787fef:
 
     # Alice 15 "Да уж конечно! Ведь тогда можно будет и дальше меня за попу держать, да?"
     Alice 15 "Да уж конечно! Ведь тогда можно будет и дальше меня за попу держать, да?"
 
-# game/scripts/story_01/arachnophobia.rpy:1010
+# game/scripts/story_01/arachnophobia.rpy:1021
 translate crowdin ev_074_jumps_9a639e51:
 
     # Max 01 "Мы же с тобой не хотим, чтобы до неё паук допрыгнул?"
     Max 01 "Мы же с тобой не хотим, чтобы до неё паук допрыгнул?"
 
-# game/scripts/story_01/arachnophobia.rpy:1011
+# game/scripts/story_01/arachnophobia.rpy:1022
 translate crowdin ev_074_jumps_9b052b88:
 
     # Alice 14 "Так он же, вроде, куда-то в сторону уползал?! Разве нет?"
     Alice 14 "Так он же, вроде, куда-то в сторону уползал?! Разве нет?"
 
-# game/scripts/story_01/arachnophobia.rpy:1012
+# game/scripts/story_01/arachnophobia.rpy:1023
 translate crowdin ev_074_jumps_23a4a7fd:
 
     # Max 04 "Ах да, точно! Он же уже в траву спрятался от такой жары... Видишь?"
     Max 04 "Ах да, точно! Он же уже в траву спрятался от такой жары... Видишь?"
 
-# game/scripts/story_01/arachnophobia.rpy:1014
+# game/scripts/story_01/arachnophobia.rpy:1025
 translate crowdin ev_074_jumps_a4fad0d6_1:
 
     # Alice 11 "Вижу... А ещё я вижу, что твои руки совсем обнаглели! Отцепись от моей задницы, Макс! Пока я тебе не устроила..." nointeract
     Alice 11 "Вижу... А ещё я вижу, что твои руки совсем обнаглели! Отцепись от моей задницы, Макс! Пока я тебе не устроила..." nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:1025
+# game/scripts/story_01/arachnophobia.rpy:1036
 translate crowdin ev_074_back_1f65ac07:
 
     # Alice 14 "А-а-а! Макс! Вот чёрт! Какой он здоровенный!"
     Alice 14 "А-а-а! Макс! Вот чёрт! Какой он здоровенный!"
 
-# game/scripts/story_01/arachnophobia.rpy:1026
+# game/scripts/story_01/arachnophobia.rpy:1037
 translate crowdin ev_074_back_6b66e73b:
 
     # Max 11 "И не говори!"
     Max 11 "И не говори!"
 
-# game/scripts/story_01/arachnophobia.rpy:1027
+# game/scripts/story_01/arachnophobia.rpy:1038
 translate crowdin ev_074_back_80cec4c7:
 
     # Alice 15 "Макс, и что ты встал-то?! Убери его отсюда! Быстро!!!"
     Alice 15 "Макс, и что ты встал-то?! Убери его отсюда! Быстро!!!"
 
-# game/scripts/story_01/arachnophobia.rpy:1028
+# game/scripts/story_01/arachnophobia.rpy:1039
 translate crowdin ev_074_back_0d8880fd:
 
     # Max 02 "Да мне как-то не хочется."
     Max 02 "Да мне как-то не хочется."
 
-# game/scripts/story_01/arachnophobia.rpy:1032
+# game/scripts/story_01/arachnophobia.rpy:1043
 translate crowdin ev_074_back_48f0d31b:
 
     # Alice 14 "В смысле, не хочется?! Охренеть, он страшный!!!"
     Alice 14 "В смысле, не хочется?! Охренеть, он страшный!!!"
 
-# game/scripts/story_01/arachnophobia.rpy:1033
+# game/scripts/story_01/arachnophobia.rpy:1044
 translate crowdin ev_074_back_b0966d9e:
 
     # Max 04 "А смысл мне его ловить, когда он и так сваливает отсюда? По крайней мере, мне так кажется. Ну да, вон он в сторону пополз..."
     Max 04 "А смысл мне его ловить, когда он и так сваливает отсюда? По крайней мере, мне так кажется. Ну да, вон он в сторону пополз..."
 
-# game/scripts/story_01/arachnophobia.rpy:1035
+# game/scripts/story_01/arachnophobia.rpy:1046
 translate crowdin ev_074_back_120111ae:
 
     # Alice 12 "Да плевать мне, куда он ползёт! Я хочу, чтобы его не было!" nointeract
     Alice 12 "Да плевать мне, куда он ползёт! Я хочу, чтобы его не было!" nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:1043
+# game/scripts/story_01/arachnophobia.rpy:1054
 translate crowdin ev_074_back_c9ec1c9a:
 
     # Alice 14 "Не-е-ет, только не это! Сделай с ним что-нибудь, Макс!"
     Alice 14 "Не-е-ет, только не это! Сделай с ним что-нибудь, Макс!"
 
-# game/scripts/story_01/arachnophobia.rpy:1044
+# game/scripts/story_01/arachnophobia.rpy:1055
 translate crowdin ev_074_back_126a468b:
 
     # Max 13 "И как ты себе это представляешь? Я бы просто немного подождал, он должен в траву спрятаться от такой жары..."
     Max 13 "И как ты себе это представляешь? Я бы просто немного подождал, он должен в траву спрятаться от такой жары..."
 
-# game/scripts/story_01/arachnophobia.rpy:1048
+# game/scripts/story_01/arachnophobia.rpy:1059
 translate crowdin ev_074_back_06bd7e25:
 
     # Alice 12 "Ты уверен?!"
     Alice 12 "Ты уверен?!"
 
-# game/scripts/story_01/arachnophobia.rpy:1049
+# game/scripts/story_01/arachnophobia.rpy:1060
 translate crowdin ev_074_back_ef5265c4:
 
     # Max 03 "Ага. Видишь? Он уже там, около газона..."
     Max 03 "Ага. Видишь? Он уже там, около газона..."
 
-# game/scripts/story_01/arachnophobia.rpy:1051
+# game/scripts/story_01/arachnophobia.rpy:1062
 translate crowdin ev_074_back_a4fad0d6:
 
     # Alice 11 "Вижу... А ещё я вижу, что твои руки совсем обнаглели! Отцепись от моей задницы, Макс! Пока я тебе не устроила..." nointeract
     Alice 11 "Вижу... А ещё я вижу, что твои руки совсем обнаглели! Отцепись от моей задницы, Макс! Пока я тебе не устроила..." nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:1060
+# game/scripts/story_01/arachnophobia.rpy:1071
 translate crowdin ev_074_back_b7795481:
 
     # Alice 14 "Ой-ё-ёй! Может, если мы будем просто стоять и не двигаться, то он свалит?"
     Alice 14 "Ой-ё-ёй! Может, если мы будем просто стоять и не двигаться, то он свалит?"
 
-# game/scripts/story_01/arachnophobia.rpy:1061
+# game/scripts/story_01/arachnophobia.rpy:1072
 translate crowdin ev_074_back_16166030:
 
     # Max 13 "Сейчас узнаем. Он должен в траву спрятаться от такой жары..."
     Max 13 "Сейчас узнаем. Он должен в траву спрятаться от такой жары..."
 
-# game/scripts/story_01/arachnophobia.rpy:1065
+# game/scripts/story_01/arachnophobia.rpy:1076
 translate crowdin ev_074_back_06bd7e25_1:
 
     # Alice 12 "Ты уверен?!"
     Alice 12 "Ты уверен?!"
 
-# game/scripts/story_01/arachnophobia.rpy:1066
+# game/scripts/story_01/arachnophobia.rpy:1077
 translate crowdin ev_074_back_ef5265c4_1:
 
     # Max 03 "Ага. Видишь? Он уже там, около газона..."
     Max 03 "Ага. Видишь? Он уже там, около газона..."
 
-# game/scripts/story_01/arachnophobia.rpy:1068
+# game/scripts/story_01/arachnophobia.rpy:1079
 translate crowdin ev_074_back_b0a3b170:
 
     # Alice 11 "Вижу... А ещё я вижу, что твои руки совсем обнаглели! Отцепись от моей груди, Макс! Пока я тебе не устроила..." nointeract
     Alice 11 "Вижу... А ещё я вижу, что твои руки совсем обнаглели! Отцепись от моей груди, Макс! Пока я тебе не устроила..." nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:1077
+# game/scripts/story_01/arachnophobia.rpy:1088
 translate crowdin ev_074_back_b14068bc:
 
     # Alice 15 "А я вот смотрю руки твои ждать не стали и лапают меня везде, куда только дотягиваются!"
     Alice 15 "А я вот смотрю руки твои ждать не стали и лапают меня везде, куда только дотягиваются!"
 
-# game/scripts/story_01/arachnophobia.rpy:1078
+# game/scripts/story_01/arachnophobia.rpy:1089
 translate crowdin ev_074_back_ebf2a4fd:
 
     # Max 01 "Я прикрываю всё то, что паук может посчитать соблазнительным для нападения."
     Max 01 "Я прикрываю всё то, что паук может посчитать соблазнительным для нападения."
 
-# game/scripts/story_01/arachnophobia.rpy:1079
+# game/scripts/story_01/arachnophobia.rpy:1090
 translate crowdin ev_074_back_9b052b88:
 
     # Alice 14 "Так он же, вроде, куда-то в сторону уползал?! Разве нет?"
     Alice 14 "Так он же, вроде, куда-то в сторону уползал?! Разве нет?"
 
-# game/scripts/story_01/arachnophobia.rpy:1080
+# game/scripts/story_01/arachnophobia.rpy:1091
 translate crowdin ev_074_back_23a4a7fd:
 
     # Max 04 "Ах да, точно! Он же уже в траву спрятался от такой жары... Видишь?"
     Max 04 "Ах да, точно! Он же уже в траву спрятался от такой жары... Видишь?"
 
-# game/scripts/story_01/arachnophobia.rpy:1082
+# game/scripts/story_01/arachnophobia.rpy:1093
 translate crowdin ev_074_back_b0a3b170_1:
 
     # Alice 11 "Вижу... А ещё я вижу, что твои руки совсем обнаглели! Отцепись от моей груди, Макс! Пока я тебе не устроила..." nointeract
     Alice 11 "Вижу... А ещё я вижу, что твои руки совсем обнаглели! Отцепись от моей груди, Макс! Пока я тебе не устроила..." nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:1092
+# game/scripts/story_01/arachnophobia.rpy:1103
 translate crowdin ev_074_jumps_topless_1f65ac07:
 
     # Alice 14 "А-а-а! Макс! Вот чёрт! Какой он здоровенный!"
     Alice 14 "А-а-а! Макс! Вот чёрт! Какой он здоровенный!"
 
-# game/scripts/story_01/arachnophobia.rpy:1093
+# game/scripts/story_01/arachnophobia.rpy:1104
 translate crowdin ev_074_jumps_topless_6b66e73b:
 
     # Max 11 "И не говори!"
     Max 11 "И не говори!"
 
-# game/scripts/story_01/arachnophobia.rpy:1094
+# game/scripts/story_01/arachnophobia.rpy:1105
 translate crowdin ev_074_jumps_topless_80cec4c7:
 
     # Alice 15 "Макс, и что ты встал-то?! Убери его отсюда! Быстро!!!"
     Alice 15 "Макс, и что ты встал-то?! Убери его отсюда! Быстро!!!"
 
-# game/scripts/story_01/arachnophobia.rpy:1095
+# game/scripts/story_01/arachnophobia.rpy:1106
 translate crowdin ev_074_jumps_topless_0d8880fd:
 
     # Max 02 "Да мне как-то не хочется."
     Max 02 "Да мне как-то не хочется."
 
-# game/scripts/story_01/arachnophobia.rpy:1099
+# game/scripts/story_01/arachnophobia.rpy:1110
 translate crowdin ev_074_jumps_topless_48f0d31b:
 
     # Alice 14 "В смысле, не хочется?! Охренеть, он страшный!!!"
     Alice 14 "В смысле, не хочется?! Охренеть, он страшный!!!"
 
-# game/scripts/story_01/arachnophobia.rpy:1100
+# game/scripts/story_01/arachnophobia.rpy:1111
 translate crowdin ev_074_jumps_topless_1339ed5c:
 
     # Max 04 "А мне нравится, как ты устроилась. К тому же он, похоже, сваливает отсюда. Ну да, вон он в сторону пополз..."
     Max 04 "А мне нравится, как ты устроилась. К тому же он, похоже, сваливает отсюда. Ну да, вон он в сторону пополз..."
 
-# game/scripts/story_01/arachnophobia.rpy:1102
+# game/scripts/story_01/arachnophobia.rpy:1113
 translate crowdin ev_074_jumps_topless_120111ae:
 
     # Alice 12 "Да плевать мне, куда он ползёт! Я хочу, чтобы его не было!" nointeract
     Alice 12 "Да плевать мне, куда он ползёт! Я хочу, чтобы его не было!" nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:1111
+# game/scripts/story_01/arachnophobia.rpy:1122
 translate crowdin ev_074_jumps_topless_b7795481:
 
     # Alice 14 "Ой-ё-ёй! Может, если мы будем просто стоять и не двигаться, то он свалит?"
     Alice 14 "Ой-ё-ёй! Может, если мы будем просто стоять и не двигаться, то он свалит?"
 
-# game/scripts/story_01/arachnophobia.rpy:1112
+# game/scripts/story_01/arachnophobia.rpy:1123
 translate crowdin ev_074_jumps_topless_b9689b59:
 
     # Max 13 "Ты права, главное не двигаться! Я бы просто немного подождал, он должен в траву спрятаться от такой жары..."
     Max 13 "Ты права, главное не двигаться! Я бы просто немного подождал, он должен в траву спрятаться от такой жары..."
 
-# game/scripts/story_01/arachnophobia.rpy:1116
+# game/scripts/story_01/arachnophobia.rpy:1127
 translate crowdin ev_074_jumps_topless_06bd7e25:
 
     # Alice 12 "Ты уверен?!"
     Alice 12 "Ты уверен?!"
 
-# game/scripts/story_01/arachnophobia.rpy:1117
+# game/scripts/story_01/arachnophobia.rpy:1128
 translate crowdin ev_074_jumps_topless_ef5265c4:
 
     # Max 03 "Ага. Видишь? Он уже там, около газона..."
     Max 03 "Ага. Видишь? Он уже там, около газона..."
 
-# game/scripts/story_01/arachnophobia.rpy:1119
+# game/scripts/story_01/arachnophobia.rpy:1130
 translate crowdin ev_074_jumps_topless_b0a3b170:
 
     # Alice 11 "Вижу... А ещё я вижу, что твои руки совсем обнаглели! Отцепись от моей груди, Макс! Пока я тебе не устроила..." nointeract
     Alice 11 "Вижу... А ещё я вижу, что твои руки совсем обнаглели! Отцепись от моей груди, Макс! Пока я тебе не устроила..." nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:1129
+# game/scripts/story_01/arachnophobia.rpy:1140
 translate crowdin ev_074_jumps_topless_c733b5b5:
 
     # Alice 15 "Не-е-ет, он тогда сразу ко мне поползёт! Что я их, не знаю что ли..."
     Alice 15 "Не-е-ет, он тогда сразу ко мне поползёт! Что я их, не знаю что ли..."
 
-# game/scripts/story_01/arachnophobia.rpy:1130
+# game/scripts/story_01/arachnophobia.rpy:1141
 translate crowdin ev_074_jumps_topless_b9689b59_1:
 
     # Max 13 "Ты права, главное не двигаться! Я бы просто немного подождал, он должен в траву спрятаться от такой жары..."
     Max 13 "Ты права, главное не двигаться! Я бы просто немного подождал, он должен в траву спрятаться от такой жары..."
 
-# game/scripts/story_01/arachnophobia.rpy:1134
+# game/scripts/story_01/arachnophobia.rpy:1145
 translate crowdin ev_074_jumps_topless_06bd7e25_1:
 
     # Alice 12 "Ты уверен?!"
     Alice 12 "Ты уверен?!"
 
-# game/scripts/story_01/arachnophobia.rpy:1135
+# game/scripts/story_01/arachnophobia.rpy:1146
 translate crowdin ev_074_jumps_topless_ef5265c4_1:
 
     # Max 03 "Ага. Видишь? Он уже там, около газона..."
     Max 03 "Ага. Видишь? Он уже там, около газона..."
 
-# game/scripts/story_01/arachnophobia.rpy:1137
+# game/scripts/story_01/arachnophobia.rpy:1148
 translate crowdin ev_074_jumps_topless_7f972d6a:
 
     # Alice 11 "Вижу... А ещё я вижу насколько тебе чертовски повезло, что я сняла верх купальника! Хватит уже глазеть, Макс! Опускай меня вниз, пока я тебе не устроила..." nointeract
     Alice 11 "Вижу... А ещё я вижу насколько тебе чертовски повезло, что я сняла верх купальника! Хватит уже глазеть, Макс! Опускай меня вниз, пока я тебе не устроила..." nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:1147
+# game/scripts/story_01/arachnophobia.rpy:1158
 translate crowdin ev_074_jumps_topless_62930073:
 
     # Alice 15 "Да уж конечно! Ведь тебе сегодня чертовски повезло, что я сняла верх купальника, да?"
     Alice 15 "Да уж конечно! Ведь тебе сегодня чертовски повезло, что я сняла верх купальника, да?"
 
-# game/scripts/story_01/arachnophobia.rpy:1148
+# game/scripts/story_01/arachnophobia.rpy:1159
 translate crowdin ev_074_jumps_topless_36fb0a35:
 
     # Max 01 "А я даже и не заметил! Видишь ли, был занят спасением твоей попки от паука..."
     Max 01 "А я даже и не заметил! Видишь ли, был занят спасением твоей попки от паука..."
 
-# game/scripts/story_01/arachnophobia.rpy:1149
+# game/scripts/story_01/arachnophobia.rpy:1160
 translate crowdin ev_074_jumps_topless_9b052b88:
 
     # Alice 14 "Так он же, вроде, куда-то в сторону уползал?! Разве нет?"
     Alice 14 "Так он же, вроде, куда-то в сторону уползал?! Разве нет?"
 
-# game/scripts/story_01/arachnophobia.rpy:1150
+# game/scripts/story_01/arachnophobia.rpy:1161
 translate crowdin ev_074_jumps_topless_23a4a7fd:
 
     # Max 04 "Ах да, точно! Он же уже в траву спрятался от такой жары... Видишь?"
     Max 04 "Ах да, точно! Он же уже в траву спрятался от такой жары... Видишь?"
 
-# game/scripts/story_01/arachnophobia.rpy:1152
+# game/scripts/story_01/arachnophobia.rpy:1163
 translate crowdin ev_074_jumps_topless_39b22cd3:
 
     # Alice 11 "Вижу... А ещё я вижу, что твои руки совсем обнаглели! Хватит уже глазеть, Макс! Опускай меня вниз, пока я тебе не устроила..." nointeract
     Alice 11 "Вижу... А ещё я вижу, что твои руки совсем обнаглели! Хватит уже глазеть, Макс! Опускай меня вниз, пока я тебе не устроила..." nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:1162
+# game/scripts/story_01/arachnophobia.rpy:1173
 translate crowdin ev_074_jumps_topless_5d74940a:
 
     # Alice 14 "Нет, Макс! А-а-а... Я ведь сняла верх купальника... Не смотри на меня!!!"
     Alice 14 "Нет, Макс! А-а-а... Я ведь сняла верх купальника... Не смотри на меня!!!"
 
-# game/scripts/story_01/arachnophobia.rpy:1163
+# game/scripts/story_01/arachnophobia.rpy:1174
 translate crowdin ev_074_jumps_topless_cfe760a3:
 
     # Max 01 "А куда тогда смотреть?"
     Max 01 "А куда тогда смотреть?"
 
-# game/scripts/story_01/arachnophobia.rpy:1164
+# game/scripts/story_01/arachnophobia.rpy:1175
 translate crowdin ev_074_jumps_topless_90f56096:
 
     # Alice 15 "Куда угодно, только не на мою грудь!"
     Alice 15 "Куда угодно, только не на мою грудь!"
 
-# game/scripts/story_01/arachnophobia.rpy:1165
+# game/scripts/story_01/arachnophobia.rpy:1176
 translate crowdin ev_074_jumps_topless_ce238d26:
 
     # Max 04 "Вот видишь, паук - уже не самое страшное, что могло случиться..."
     Max 04 "Вот видишь, паук - уже не самое страшное, что могло случиться..."
 
-# game/scripts/story_01/arachnophobia.rpy:1167
+# game/scripts/story_01/arachnophobia.rpy:1178
 translate crowdin ev_074_jumps_topless_d7b79856:
 
     # Alice 11 "Вижу... Опускай меня вниз, пока я тебе не устроила..." nointeract
     Alice 11 "Вижу... Опускай меня вниз, пока я тебе не устроила..." nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:1178
+# game/scripts/story_01/arachnophobia.rpy:1189
 translate crowdin ev_074_back_topless_1f65ac07:
 
     # Alice 14 "А-а-а! Макс! Вот чёрт! Какой он здоровенный!"
     Alice 14 "А-а-а! Макс! Вот чёрт! Какой он здоровенный!"
 
-# game/scripts/story_01/arachnophobia.rpy:1179
+# game/scripts/story_01/arachnophobia.rpy:1190
 translate crowdin ev_074_back_topless_6b66e73b:
 
     # Max 11 "И не говори!"
     Max 11 "И не говори!"
 
-# game/scripts/story_01/arachnophobia.rpy:1180
+# game/scripts/story_01/arachnophobia.rpy:1191
 translate crowdin ev_074_back_topless_80cec4c7:
 
     # Alice 15 "Макс, и что ты встал-то?! Убери его отсюда! Быстро!!!"
     Alice 15 "Макс, и что ты встал-то?! Убери его отсюда! Быстро!!!"
 
-# game/scripts/story_01/arachnophobia.rpy:1181
+# game/scripts/story_01/arachnophobia.rpy:1192
 translate crowdin ev_074_back_topless_0d8880fd:
 
     # Max 02 "Да мне как-то не хочется."
     Max 02 "Да мне как-то не хочется."
 
-# game/scripts/story_01/arachnophobia.rpy:1185
+# game/scripts/story_01/arachnophobia.rpy:1196
 translate crowdin ev_074_back_topless_48f0d31b:
 
     # Alice 14 "В смысле, не хочется?! Охренеть, он страшный!!!"
     Alice 14 "В смысле, не хочется?! Охренеть, он страшный!!!"
 
-# game/scripts/story_01/arachnophobia.rpy:1186
+# game/scripts/story_01/arachnophobia.rpy:1197
 translate crowdin ev_074_back_topless_b0966d9e:
 
     # Max 04 "А смысл мне его ловить, когда он и так сваливает отсюда? По крайней мере, мне так кажется. Ну да, вон он в сторону пополз..."
     Max 04 "А смысл мне его ловить, когда он и так сваливает отсюда? По крайней мере, мне так кажется. Ну да, вон он в сторону пополз..."
 
-# game/scripts/story_01/arachnophobia.rpy:1188
+# game/scripts/story_01/arachnophobia.rpy:1199
 translate crowdin ev_074_back_topless_120111ae:
 
     # Alice 12 "Да плевать мне, куда он ползёт! Я хочу, чтобы его не было!" nointeract
     Alice 12 "Да плевать мне, куда он ползёт! Я хочу, чтобы его не было!" nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:1197
+# game/scripts/story_01/arachnophobia.rpy:1208
 translate crowdin ev_074_back_topless_c9ec1c9a:
 
     # Alice 14 "Не-е-ет, только не это! Сделай с ним что-нибудь, Макс!"
     Alice 14 "Не-е-ет, только не это! Сделай с ним что-нибудь, Макс!"
 
-# game/scripts/story_01/arachnophobia.rpy:1198
+# game/scripts/story_01/arachnophobia.rpy:1209
 translate crowdin ev_074_back_topless_126a468b:
 
     # Max 13 "И как ты себе это представляешь? Я бы просто немного подождал, он должен в траву спрятаться от такой жары..."
     Max 13 "И как ты себе это представляешь? Я бы просто немного подождал, он должен в траву спрятаться от такой жары..."
 
-# game/scripts/story_01/arachnophobia.rpy:1202
+# game/scripts/story_01/arachnophobia.rpy:1213
 translate crowdin ev_074_back_topless_06bd7e25:
 
     # Alice 12 "Ты уверен?!"
     Alice 12 "Ты уверен?!"
 
-# game/scripts/story_01/arachnophobia.rpy:1203
+# game/scripts/story_01/arachnophobia.rpy:1214
 translate crowdin ev_074_back_topless_ef5265c4:
 
     # Max 03 "Ага. Видишь? Он уже там, около газона..."
     Max 03 "Ага. Видишь? Он уже там, около газона..."
 
-# game/scripts/story_01/arachnophobia.rpy:1205
+# game/scripts/story_01/arachnophobia.rpy:1216
 translate crowdin ev_074_back_topless_7f972d6a:
 
     # Alice 11 "Вижу... А ещё я вижу насколько тебе чертовски повезло, что я сняла верх купальника! Хватит уже глазеть, Макс! Опускай меня вниз, пока я тебе не устроила..." nointeract
     Alice 11 "Вижу... А ещё я вижу насколько тебе чертовски повезло, что я сняла верх купальника! Хватит уже глазеть, Макс! Опускай меня вниз, пока я тебе не устроила..." nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:1214
+# game/scripts/story_01/arachnophobia.rpy:1225
 translate crowdin ev_074_back_topless_b7795481:
 
     # Alice 14 "Ой-ё-ёй! Может, если мы будем просто стоять и не двигаться, то он свалит?"
     Alice 14 "Ой-ё-ёй! Может, если мы будем просто стоять и не двигаться, то он свалит?"
 
-# game/scripts/story_01/arachnophobia.rpy:1215
+# game/scripts/story_01/arachnophobia.rpy:1226
 translate crowdin ev_074_back_topless_16166030:
 
     # Max 13 "Сейчас узнаем. Он должен в траву спрятаться от такой жары..."
     Max 13 "Сейчас узнаем. Он должен в траву спрятаться от такой жары..."
 
-# game/scripts/story_01/arachnophobia.rpy:1219
+# game/scripts/story_01/arachnophobia.rpy:1230
 translate crowdin ev_074_back_topless_06bd7e25_1:
 
     # Alice 12 "Ты уверен?!"
     Alice 12 "Ты уверен?!"
 
-# game/scripts/story_01/arachnophobia.rpy:1220
+# game/scripts/story_01/arachnophobia.rpy:1231
 translate crowdin ev_074_back_topless_ef5265c4_1:
 
     # Max 03 "Ага. Видишь? Он уже там, около газона..."
     Max 03 "Ага. Видишь? Он уже там, около газона..."
 
-# game/scripts/story_01/arachnophobia.rpy:1222
+# game/scripts/story_01/arachnophobia.rpy:1233
 translate crowdin ev_074_back_topless_b0a3b170:
 
     # Alice 11 "Вижу... А ещё я вижу, что твои руки совсем обнаглели! Отцепись от моей груди, Макс! Пока я тебе не устроила..." nointeract
     Alice 11 "Вижу... А ещё я вижу, что твои руки совсем обнаглели! Отцепись от моей груди, Макс! Пока я тебе не устроила..." nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:1232
+# game/scripts/story_01/arachnophobia.rpy:1243
 translate crowdin ev_074_back_topless_b14068bc:
 
     # Alice 15 "А я вот смотрю руки твои ждать не стали и лапают меня везде, куда только дотягиваются!"
     Alice 15 "А я вот смотрю руки твои ждать не стали и лапают меня везде, куда только дотягиваются!"
 
-# game/scripts/story_01/arachnophobia.rpy:1233
+# game/scripts/story_01/arachnophobia.rpy:1244
 translate crowdin ev_074_back_topless_ebf2a4fd:
 
     # Max 01 "Я прикрываю всё то, что паук может посчитать соблазнительным для нападения."
     Max 01 "Я прикрываю всё то, что паук может посчитать соблазнительным для нападения."
 
-# game/scripts/story_01/arachnophobia.rpy:1234
+# game/scripts/story_01/arachnophobia.rpy:1245
 translate crowdin ev_074_back_topless_9b052b88:
 
     # Alice 14 "Так он же, вроде, куда-то в сторону уползал?! Разве нет?"
     Alice 14 "Так он же, вроде, куда-то в сторону уползал?! Разве нет?"
 
-# game/scripts/story_01/arachnophobia.rpy:1235
+# game/scripts/story_01/arachnophobia.rpy:1246
 translate crowdin ev_074_back_topless_23a4a7fd:
 
     # Max 04 "Ах да, точно! Он же уже в траву спрятался от такой жары... Видишь?"
     Max 04 "Ах да, точно! Он же уже в траву спрятался от такой жары... Видишь?"
 
-# game/scripts/story_01/arachnophobia.rpy:1237
+# game/scripts/story_01/arachnophobia.rpy:1248
 translate crowdin ev_074_back_topless_b0a3b170_1:
 
     # Alice 11 "Вижу... А ещё я вижу, что твои руки совсем обнаглели! Отцепись от моей груди, Макс! Пока я тебе не устроила..." nointeract
     Alice 11 "Вижу... А ещё я вижу, что твои руки совсем обнаглели! Отцепись от моей груди, Макс! Пока я тебе не устроила..." nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:1247
+# game/scripts/story_01/arachnophobia.rpy:1258
 translate crowdin ev_074_back_topless_5d74940a:
 
     # Alice 14 "Нет, Макс! А-а-а... Я ведь сняла верх купальника... Не смотри на меня!!!"
     Alice 14 "Нет, Макс! А-а-а... Я ведь сняла верх купальника... Не смотри на меня!!!"
 
-# game/scripts/story_01/arachnophobia.rpy:1248
+# game/scripts/story_01/arachnophobia.rpy:1259
 translate crowdin ev_074_back_topless_cfe760a3:
 
     # Max 01 "А куда тогда смотреть?"
     Max 01 "А куда тогда смотреть?"
 
-# game/scripts/story_01/arachnophobia.rpy:1249
+# game/scripts/story_01/arachnophobia.rpy:1260
 translate crowdin ev_074_back_topless_90f56096:
 
     # Alice 15 "Куда угодно, только не на мою грудь!"
     Alice 15 "Куда угодно, только не на мою грудь!"
 
-# game/scripts/story_01/arachnophobia.rpy:1250
+# game/scripts/story_01/arachnophobia.rpy:1261
 translate crowdin ev_074_back_topless_ce238d26:
 
     # Max 04 "Вот видишь, паук - уже не самое страшное, что могло случиться..."
     Max 04 "Вот видишь, паук - уже не самое страшное, что могло случиться..."
 
-# game/scripts/story_01/arachnophobia.rpy:1252
+# game/scripts/story_01/arachnophobia.rpy:1263
 translate crowdin ev_074_back_topless_d7b79856:
 
     # Alice 11 "Вижу... Опускай меня вниз, пока я тебе не устроила..." nointeract
     Alice 11 "Вижу... Опускай меня вниз, пока я тебе не устроила..." nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:1278
+# game/scripts/story_01/arachnophobia.rpy:1289
 translate crowdin ev_074_terminate_abea4a7a:
 
     # Alice 04 "Какой ты послушный! Раз так, то ещё посматривай временами, чтобы в мою сторону никто больше не полз."
     Alice 04 "Какой ты послушный! Раз так, то ещё посматривай временами, чтобы в мою сторону никто больше не полз."
 
-# game/scripts/story_01/arachnophobia.rpy:1279
+# game/scripts/story_01/arachnophobia.rpy:1290
 translate crowdin ev_074_terminate_caa4933d:
 
     # Max 03 "Хорошо. А ты, если соскучишься, зови. На меня можно хоть весь день запрыгивать."
     Max 03 "Хорошо. А ты, если соскучишься, зови. На меня можно хоть весь день запрыгивать."
 
-# game/scripts/story_01/arachnophobia.rpy:1280
+# game/scripts/story_01/arachnophobia.rpy:1291
 translate crowdin ev_074_terminate_b0c0e906:
 
     # Alice 02 "Тебе хватит. Не обольщайся..."
     Alice 02 "Тебе хватит. Не обольщайся..."
 
-# game/scripts/story_01/arachnophobia.rpy:1282
+# game/scripts/story_01/arachnophobia.rpy:1293
 translate crowdin ev_074_terminate_226028e6:
 
     # Max 01 "Как хочешь." nointeract
     Max 01 "Как хочешь." nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:1295
+# game/scripts/story_01/arachnophobia.rpy:1306
 translate crowdin ev_074_proceed_2a24dbf8:
 
     # Alice 16 "Я ведь тебя предупреждала! Наверно, раз до тебя не дошло, то нужно крутануть ухо посильнее..."
     Alice 16 "Я ведь тебя предупреждала! Наверно, раз до тебя не дошло, то нужно крутануть ухо посильнее..."
 
-# game/scripts/story_01/arachnophobia.rpy:1296
+# game/scripts/story_01/arachnophobia.rpy:1307
 translate crowdin ev_074_proceed_ad924ddc:
 
     # Max 15 "А-а-ай! Мне же больно, Алиса! Перестань!"
     Max 15 "А-а-ай! Мне же больно, Алиса! Перестань!"
 
-# game/scripts/story_01/arachnophobia.rpy:1298
+# game/scripts/story_01/arachnophobia.rpy:1309
 translate crowdin ev_074_proceed_6a9cfb51:
 
     # Alice 11 "Всё, давай, шуруй отсюда. Бегом! А то я живо тебе по заднице напинаю!" nointeract
     Alice 11 "Всё, давай, шуруй отсюда. Бегом! А то я живо тебе по заднице напинаю!" nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:1326
+# game/scripts/story_01/arachnophobia.rpy:1337
 translate crowdin ev_076_f2c1fea3:
 
     # Alice 01 "Спасибо, буду знать. А теперь кыш, я сейчас буду переодеваться к завтраку..." nointeract
     Alice 01 "Спасибо, буду знать. А теперь кыш, я сейчас буду переодеваться к завтраку..." nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:1331
+# game/scripts/story_01/arachnophobia.rpy:1342
 translate crowdin ev_076_67a71c3f:
 
     # Alice 11 "Макс, ты слышал, что я сказала? Я сейчас буду переодеваться и ты мне тут совершенно не нужен." nointeract
     Alice 11 "Макс, ты слышал, что я сказала? Я сейчас буду переодеваться и ты мне тут совершенно не нужен." nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:1344
+# game/scripts/story_01/arachnophobia.rpy:1355
 translate crowdin ev_076_3dfd4f9e:
 
     # Alice 02 "Вот и прекрасно. Дверь закрой!" nointeract
     Alice 02 "Вот и прекрасно. Дверь закрой!" nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:1352
+# game/scripts/story_01/arachnophobia.rpy:1363
 translate crowdin ev_076_lvl_0_d4054a11:
 
     # Alice 06 "Да? Ну, если очень хочется, то можешь остаться и посмотреть..."
     Alice 06 "Да? Ну, если очень хочется, то можешь остаться и посмотреть..."
 
-# game/scripts/story_01/arachnophobia.rpy:1353
+# game/scripts/story_01/arachnophobia.rpy:1364
 translate crowdin ev_076_lvl_0_a0d42b38:
 
     # Max 05 "Правда?!"
     Max 05 "Правда?!"
 
-# game/scripts/story_01/arachnophobia.rpy:1355
+# game/scripts/story_01/arachnophobia.rpy:1366
 translate crowdin ev_076_lvl_0_2536cf0b:
 
     # Alice 11 "Конечно нет! Ты дурак что ли, Макс?! Иди давай отсюда и дверь за собой закрой..." nointeract
     Alice 11 "Конечно нет! Ты дурак что ли, Макс?! Иди давай отсюда и дверь за собой закрой..." nointeract
 
-# game/scripts/story_01/arachnophobia.rpy:1361
+# game/scripts/story_01/arachnophobia.rpy:1372
 translate crowdin ev_076_lvl_1_d4054a11:
 
     # Alice 06 "Да? Ну, если очень хочется, то можешь остаться и посмотреть..."
     Alice 06 "Да? Ну, если очень хочется, то можешь остаться и посмотреть..."
 
-# game/scripts/story_01/arachnophobia.rpy:1362
+# game/scripts/story_01/arachnophobia.rpy:1373
 translate crowdin ev_076_lvl_1_6bccd5bd:
 
     # Max 04 "Очень хочу!"
     Max 04 "Очень хочу!"
 
-# game/scripts/story_01/arachnophobia.rpy:1364
+# game/scripts/story_01/arachnophobia.rpy:1375
 translate crowdin ev_076_lvl_1_3379a11e:
 
     # Alice 04 "А вот обойдёшься! Маленький ещё для такого. Иди давай отсюда и дверь за собой закрой..." nointeract
@@ -2216,79 +2228,83 @@ translate crowdin strings:
     old "Дай потрогать твои сиськи и я его уберу!"
     new "Дай потрогать твои сиськи и я его уберу!"
 
-    # game/scripts/story_01/arachnophobia.rpy:577
+    # game/scripts/story_01/arachnophobia.rpy:578
+    old "Да ничего, расслабься. Конфетку хочешь?"
+    new "Да ничего, расслабься. Конфетку хочешь?"
+
+    # game/scripts/story_01/arachnophobia.rpy:585
     old "Знаешь, ничего. Я сегодня добрый, так поймаю..."
     new "Знаешь, ничего. Я сегодня добрый, так поймаю..."
 
-    # game/scripts/story_01/arachnophobia.rpy:671
+    # game/scripts/story_01/arachnophobia.rpy:679
     old "{i}трогать грудь Алисы{/i}"
     new "{i}трогать грудь Алисы{/i}"
 
-    # game/scripts/story_01/arachnophobia.rpy:693
+    # game/scripts/story_01/arachnophobia.rpy:701
     old "Тогда я потрогаю там, где есть одежда! \n{i}(обнять её за попку){/i}"
     new "Тогда я потрогаю там, где есть одежда! \n{i}(обнять её за попку){/i}"
 
-    # game/scripts/story_01/arachnophobia.rpy:763
+    # game/scripts/story_01/arachnophobia.rpy:774
     old "А сиськи за это покажешь?"
     new "А сиськи за это покажешь?"
 
-    # game/scripts/story_01/arachnophobia.rpy:886
+    # game/scripts/story_01/arachnophobia.rpy:897
     old "{i}перестать лапать Алису{/i}"
     new "{i}перестать лапать Алису{/i}"
 
-    # game/scripts/story_01/arachnophobia.rpy:919
+    # game/scripts/story_01/arachnophobia.rpy:930
     old "Открыто новое задание «{}»!"
     new "Открыто новое задание «{}»!"
 
-    # game/scripts/story_01/arachnophobia.rpy:920
+    # game/scripts/story_01/arachnophobia.rpy:931
     old "Взаимоотношения с Алисой стали лучше!"
     new "Взаимоотношения с Алисой стали лучше!"
 
-    # game/scripts/story_01/arachnophobia.rpy:923
+    # game/scripts/story_01/arachnophobia.rpy:934
     old "Масло для загара закончилось"
     new "Масло для загара закончилось"
 
-    # game/scripts/story_01/arachnophobia.rpy:925
+    # game/scripts/story_01/arachnophobia.rpy:936
     old "Масло для загара почти закончилось"
     new "Масло для загара почти закончилось"
 
-    # game/scripts/story_01/arachnophobia.rpy:968
+    # game/scripts/story_01/arachnophobia.rpy:979
     old "Ладно, тогда слезай, я с ним разберусь..."
     new "Ладно, тогда слезай, я с ним разберусь..."
 
-    # game/scripts/story_01/arachnophobia.rpy:986
+    # game/scripts/story_01/arachnophobia.rpy:997
     old "{i}лапать Алису дальше{/i}"
     new "{i}лапать Алису дальше{/i}"
 
-    # game/scripts/story_01/arachnophobia.rpy:1007
+    # game/scripts/story_01/arachnophobia.rpy:1018
     old "Я бы просто немного подождал..."
     new "Я бы просто немного подождал..."
 
-    # game/scripts/story_01/arachnophobia.rpy:1037
+    # game/scripts/story_01/arachnophobia.rpy:1048
     old "Он остановился! Сейчас может развернуться и на нас побежать..."
     new "Он остановился! Сейчас может развернуться и на нас побежать..."
 
-    # game/scripts/story_01/arachnophobia.rpy:1138
+    # game/scripts/story_01/arachnophobia.rpy:1149
     old "{i}опустить Алису{/i}"
     new "{i}опустить Алису{/i}"
 
-    # game/scripts/story_01/arachnophobia.rpy:1141
+    # game/scripts/story_01/arachnophobia.rpy:1152
     old "{i}глазеть на Алису дальше{/i}"
     new "{i}глазеть на Алису дальше{/i}"
 
-    # game/scripts/story_01/arachnophobia.rpy:1160
+    # game/scripts/story_01/arachnophobia.rpy:1171
     old "Давай, я спрячу тебя повыше..."
     new "Давай, я спрячу тебя повыше..."
 
-    # game/scripts/story_01/arachnophobia.rpy:1328
+    # game/scripts/story_01/arachnophobia.rpy:1339
     old "{i}присесть на кровать{/i}"
     new "{i}присесть на кровать{/i}"
 
-    # game/scripts/story_01/arachnophobia.rpy:1333
+    # game/scripts/story_01/arachnophobia.rpy:1344
     old "Жалко! А я бы на это посмотрел..."
     new "Жалко! А я бы на это посмотрел..."
 
-    # game/scripts/story_01/arachnophobia.rpy:1341
+    # game/scripts/story_01/arachnophobia.rpy:1352
     old "Жалко! Тогда не буду мешать..."
     new "Жалко! Тогда не буду мешать..."
 

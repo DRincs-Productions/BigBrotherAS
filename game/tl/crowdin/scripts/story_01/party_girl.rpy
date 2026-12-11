@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-07-03 17:21
+﻿# TODO: Translation updated at 2026-11-29 18:28
 
 # game/scripts/story_01/party_girl.rpy:14
 translate crowdin ev_147_056d8b95:
@@ -462,55 +462,55 @@ translate crowdin ev_149_18e0f2c7:
     # tMax 11 "Сейчас Алиса должна собираться в ночной клуб..." nointeract
     tMax 11 "Сейчас Алиса должна собираться в ночной клуб..." nointeract
 
-# game/scripts/story_01/party_girl.rpy:280
+# game/scripts/story_01/party_girl.rpy:282
 translate crowdin ev_149_0bdcccc9:
 
     # Alice 11 "Опять ты! Совсем что ли обнаглел, извращенец? Я отправляюсь в клуб, так что говори быстрее, что хотел..." nointeract
     Alice 11 "Опять ты! Совсем что ли обнаглел, извращенец? Я отправляюсь в клуб, так что говори быстрее, что хотел..." nointeract
 
-# game/scripts/story_01/party_girl.rpy:283
+# game/scripts/story_01/party_girl.rpy:285
 translate crowdin ev_149_8839831a:
 
     # Alice 16 "Вот как будто ты не знаешь, что без! И доказывать это я не собираюсь, ты уже видел всё что можно и нельзя!"
     Alice 16 "Вот как будто ты не знаешь, что без! И доказывать это я не собираюсь, ты уже видел всё что можно и нельзя!"
 
-# game/scripts/story_01/party_girl.rpy:284
+# game/scripts/story_01/party_girl.rpy:286
 translate crowdin ev_149_e0480c63:
 
     # Max 01 "Ну, тогда хорошего тебе вечера..."
     Max 01 "Ну, тогда хорошего тебе вечера..."
 
-# game/scripts/story_01/party_girl.rpy:293
+# game/scripts/story_01/party_girl.rpy:295
 translate crowdin ev_149_f964e034:
 
     # Alice 02 "И что это ты тут нарисовался, Макс? Я отправляюсь в клуб, так что говори быстрее, что хотел..." nointeract
     Alice 02 "И что это ты тут нарисовался, Макс? Я отправляюсь в клуб, так что говори быстрее, что хотел..." nointeract
 
-# game/scripts/story_01/party_girl.rpy:299
+# game/scripts/story_01/party_girl.rpy:301
 translate crowdin ev_149_bf74a2c6:
 
     # Alice 11 "Серьёзно?! Ну, облажалась я один раз и что, каждый раз теперь будешь с этим приставать?"
     Alice 11 "Серьёзно?! Ну, облажалась я один раз и что, каждый раз теперь будешь с этим приставать?"
 
-# game/scripts/story_01/party_girl.rpy:300
+# game/scripts/story_01/party_girl.rpy:302
 translate crowdin ev_149_1a35d62c:
 
     # Max 02 "А ты докажи и я сразу же отстану."
     Max 02 "А ты докажи и я сразу же отстану."
 
-# game/scripts/story_01/party_girl.rpy:304
+# game/scripts/story_01/party_girl.rpy:306
 translate crowdin ev_149_e6839689:
 
     # Alice 12 "Да пожалуйста, смотри... Никаких трусиков на мне нет. И не говори, что этого мало!"
     Alice 12 "Да пожалуйста, смотри... Никаких трусиков на мне нет. И не говори, что этого мало!"
 
-# game/scripts/story_01/party_girl.rpy:305
+# game/scripts/story_01/party_girl.rpy:307
 translate crowdin ev_149_0f3a4148:
 
     # Max 04 "Теперь я спокоен, а попка у тебя просто супер, Алиса! Хорошего тебе вечера..."
     Max 04 "Теперь я спокоен, а попка у тебя просто супер, Алиса! Хорошего тебе вечера..."
 
-# game/scripts/story_01/party_girl.rpy:313
+# game/scripts/story_01/party_girl.rpy:315
 translate crowdin ev_149_85095d10:
 
     # Alice 01 "Приятно слышать... И не вздумай шариться в комнате, пока меня нет..."
@@ -530,11 +530,11 @@ translate crowdin strings:
     old "{i}оплатить покупку ($599) и подождать Алису{/i}"
     new "{i}оплатить покупку ($599) и подождать Алису{/i}"
 
-    # game/scripts/story_01/party_girl.rpy:282
+    # game/scripts/story_01/party_girl.rpy:284
     old "Ты же без трусиков?"
     new "Ты же без трусиков?"
 
-    # game/scripts/story_01/party_girl.rpy:286
+    # game/scripts/story_01/party_girl.rpy:288
     old "Шикарно выглядишь! Хорошего тебе вечера..."
     new "Шикарно выглядишь! Хорошего тебе вечера..."
 

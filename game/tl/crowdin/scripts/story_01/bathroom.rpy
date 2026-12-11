@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-07-03 17:20
+﻿# TODO: Translation updated at 2026-11-29 18:28
 
 # game/scripts/story_01/bathroom.rpy:10
 translate crowdin ev_ann_shower_c167172f:
@@ -265,10 +265,10 @@ translate crowdin ev_ann_shower_ladder_01_2239ed38:
     tMax 04 "Ухх... В такие моменты лучше не моргать! Жаль, что за всей этой красотой не получится так же отчётливо наблюдать со стремянки, когда мама будет принимать душ." nointeract
 
 # game/scripts/story_01/bathroom.rpy:320
-translate crowdin ev_ann_shower_ladder_02_699b49c4:
+translate crowdin ev_ann_shower_ladder_02_8840dfd3:
 
-    # tMax 13 "В это время она уже во всю принимает душ и со стремянки я ничего интересного не увижу. Лучше подсматривать в начале или в конце часа..." nointeract
-    tMax 13 "В это время она уже во всю принимает душ и со стремянки я ничего интересного не увижу. Лучше подсматривать в начале или в конце часа..." nointeract
+    # tMax 13 "В это время она уже вовсю принимает душ и со стремянки я ничего интересного не увижу. Лучше подсматривать в начале или в конце часа..." nointeract
+    tMax 13 "В это время она уже вовсю принимает душ и со стремянки я ничего интересного не увижу. Лучше подсматривать в начале или в конце часа..." nointeract
 
 # game/scripts/story_01/bathroom.rpy:337
 translate crowdin ev_ann_shower_ladder_03_1d136386:
@@ -589,10 +589,10 @@ translate crowdin ev_lisa_shower_ladder_01_c9d75200:
     tMax 13 "Вот только мама занимается йогой и будет очень опасно пытаться подсмотреть за Лизой..." nointeract
 
 # game/scripts/story_01/bathroom.rpy:745
-translate crowdin ev_lisa_shower_ladder_02_699b49c4:
+translate crowdin ev_lisa_shower_ladder_02_be1fabc2:
 
-    # tMax 13 "В это время она уже во всю принимает душ и со стремянки я ничего интересного не увижу. Лучше подсматривать в начале или в конце часа..." nointeract
-    tMax 13 "В это время она уже во всю принимает душ и со стремянки я ничего интересного не увижу. Лучше подсматривать в начале или в конце часа..." nointeract
+    # tMax 13 "В это время она уже вовсюпринимает душ и со стремянки я ничего интересного не увижу. Лучше подсматривать в начале или в конце часа..." nointeract
+    tMax 13 "В это время она уже вовсюпринимает душ и со стремянки я ничего интересного не увижу. Лучше подсматривать в начале или в конце часа..." nointeract
 
 # game/scripts/story_01/bathroom.rpy:750
 translate crowdin ev_lisa_shower_ladder_02_c9d75200:
@@ -648,1441 +648,1453 @@ translate crowdin ev_alice_shower_voy_01_7e476209:
     # tMax 13 "Алиса ещё не зашла в душ. Видимо, она раздевается. Жаль не видно..." nointeract
     tMax 13 "Алиса ещё не зашла в душ. Видимо, она раздевается. Жаль не видно..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:900
+# game/scripts/story_01/bathroom.rpy:902
 translate crowdin ev_alice_shower_voy_02_da0b3cab:
 
     # tMax 03 "Ого! Голая Алиса всего в паре метров от меня! Как же она хороша... Аж присвистнуть хочется!" nointeract
     tMax 03 "Ого! Голая Алиса всего в паре метров от меня! Как же она хороша... Аж присвистнуть хочется!" nointeract
 
-# game/scripts/story_01/bathroom.rpy:918
+# game/scripts/story_01/bathroom.rpy:920
 translate crowdin ev_alice_shower_voy_02_e5e9612e:
 
     # tMax 15 "Ох, чёрт! Вроде, не заметила! Нужно скорее уносить ноги, пока они ещё есть..." nointeract
     tMax 15 "Ох, чёрт! Вроде, не заметила! Нужно скорее уносить ноги, пока они ещё есть..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:939
+# game/scripts/story_01/bathroom.rpy:943
 translate crowdin ev_alice_shower_voy_03_ec2ef77b:
 
     # tMax 05 "Моя старшая сестрёнка становится очень сексуальной, когда распускает свои волосы! Я бы точно не отказался, как следует, помылить её прелести..." nointeract
     tMax 05 "Моя старшая сестрёнка становится очень сексуальной, когда распускает свои волосы! Я бы точно не отказался, как следует, помылить её прелести..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:963
+# game/scripts/story_01/bathroom.rpy:967
 translate crowdin ev_alice_shower_caught_0b19cd0a:
 
     # Alice 14 "Макс!!! Подглядывать за мной удумал?! Ты труп! Твоё счастье, что я сейчас голая... Но ничего, я сдам тебя маме и она тебя обязательно накажет!" nointeract
     Alice 14 "Макс!!! Подглядывать за мной удумал?! Ты труп! Твоё счастье, что я сейчас голая... Но ничего, я сдам тебя маме и она тебя обязательно накажет!" nointeract
 
-# game/scripts/story_01/bathroom.rpy:966
+# game/scripts/story_01/bathroom.rpy:970
 translate crowdin ev_alice_shower_caught_a0bf48e9:
 
     # Alice 14 "Макс!!! Опять подглядываешь за мной?! Ну-ка живо отвернись и стой на месте!" nointeract
     Alice 14 "Макс!!! Опять подглядываешь за мной?! Ну-ка живо отвернись и стой на месте!" nointeract
 
-# game/scripts/story_01/bathroom.rpy:973
+# game/scripts/story_01/bathroom.rpy:977
 translate crowdin ev_alice_shower_caught_2008ed01:
 
     # Alice 14 "Макс!!! Подглядывать за мной удумал?! Ну-ка живо отвернись и стой на месте!" nointeract
     Alice 14 "Макс!!! Подглядывать за мной удумал?! Ну-ка живо отвернись и стой на месте!" nointeract
 
-# game/scripts/story_01/bathroom.rpy:983
+# game/scripts/story_01/bathroom.rpy:987
 translate crowdin ev_alice_shower_caught_60cf139d:
 
     # tMax 12 "Вот угораздило! С такими большими окнами у меня могут быть проблемы даже если я не подсматривал за девчонками, а просто проходил мимо."
     tMax 12 "Вот угораздило! С такими большими окнами у меня могут быть проблемы даже если я не подсматривал за девчонками, а просто проходил мимо."
 
-# game/scripts/story_01/bathroom.rpy:984
+# game/scripts/story_01/bathroom.rpy:988
 translate crowdin ev_alice_shower_caught_e96b36eb:
 
     # tMax 13 "Сейчас уже поздно что-то делать, но если я попадусь Алисе снова, то нужно будет искать способ всё уладить без мамы."
     tMax 13 "Сейчас уже поздно что-то делать, но если я попадусь Алисе снова, то нужно будет искать способ всё уладить без мамы."
 
-# game/scripts/story_01/bathroom.rpy:985
+# game/scripts/story_01/bathroom.rpy:989
 translate crowdin ev_alice_shower_caught_010923b6:
 
     # tMax 16 "И зная Алису, скорее всего, мне лучше иметь в кармане лишние деньги. Иначе я вряд ли смогу отвертеться..."
     tMax 16 "И зная Алису, скорее всего, мне лучше иметь в кармане лишние деньги. Иначе я вряд ли смогу отвертеться..."
 
-# game/scripts/story_01/bathroom.rpy:1006
+# game/scripts/story_01/bathroom.rpy:1012
 translate crowdin ev_alice_shower_voy_04_0525e26d:
 
     # tMax 04 "Эх, самое интересное продолжалось недолго... Единственное, что напоследок остаётся сделать, это насладиться тем, как она вытирает свои бесподобные сисечки!" nointeract
     tMax 04 "Эх, самое интересное продолжалось недолго... Единственное, что напоследок остаётся сделать, это насладиться тем, как она вытирает свои бесподобные сисечки!" nointeract
 
-# game/scripts/story_01/bathroom.rpy:1016
+# game/scripts/story_01/bathroom.rpy:1022
 translate crowdin ev_alice_shower_voy_04_e5e9612e:
 
     # tMax 15 "Ох, чёрт! Вроде, не заметила! Нужно скорее уносить ноги, пока они ещё есть..." nointeract
     tMax 15 "Ох, чёрт! Вроде, не заметила! Нужно скорее уносить ноги, пока они ещё есть..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1026
+# game/scripts/story_01/bathroom.rpy:1032
 translate crowdin ev_alice_shower_cooldown_c4d01fb7:
 
     # tMax 12 "Алиса совсем недавно уже ловила меня, когда я подглядывал за ней. Лучше не рисковать лишний раз и подождать хотя бы несколько дней..." nointeract
     tMax 12 "Алиса совсем недавно уже ловила меня, когда я подглядывал за ней. Лучше не рисковать лишний раз и подождать хотя бы несколько дней..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1028
+# game/scripts/story_01/bathroom.rpy:1034
 translate crowdin ev_alice_shower_cooldown_10e5456f:
 
     # Max 12 "Алиса совсем недавно уже ловила меня, когда я подглядывал за ней. Лучше не рисковать лишний раз и подождать хотя бы ещё денёк..." nointeract
     Max 12 "Алиса совсем недавно уже ловила меня, когда я подглядывал за ней. Лучше не рисковать лишний раз и подождать хотя бы ещё денёк..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1051
+# game/scripts/story_01/bathroom.rpy:1057
 translate crowdin ev_alice_shower_excuses_bdbd0b97:
 
     # Max 11 "Ты только не горячись... Я за тобой не подглядывал..."
     Max 11 "Ты только не горячись... Я за тобой не подглядывал..."
 
-# game/scripts/story_01/bathroom.rpy:1054
+# game/scripts/story_01/bathroom.rpy:1060
 translate crowdin ev_alice_shower_excuses_0957cc8c:
 
     # Alice 16 "Я по-твоему полная дура что ли?! Ты стоял за стеной, и нагло смотрел, как я принимаю душ!"
     Alice 16 "Я по-твоему полная дура что ли?! Ты стоял за стеной, и нагло смотрел, как я принимаю душ!"
 
-# game/scripts/story_01/bathroom.rpy:1055
+# game/scripts/story_01/bathroom.rpy:1061
 translate crowdin ev_alice_shower_excuses_e1a3c866:
 
     # Max 16 "А-а-ай! Алиса! Так получилось не специально... Я просто шёл мимо... "
     Max 16 "А-а-ай! Алиса! Так получилось не специально... Я просто шёл мимо... "
 
-# game/scripts/story_01/bathroom.rpy:1059
+# game/scripts/story_01/bathroom.rpy:1065
 translate crowdin ev_alice_shower_excuses_24c09c08:
 
     # Alice 11 "Да, да, конечно... Я очень хочу посмотреть, что с тобой сделает мама, когда об этом узнает..."
     Alice 11 "Да, да, конечно... Я очень хочу посмотреть, что с тобой сделает мама, когда об этом узнает..."
 
-# game/scripts/story_01/bathroom.rpy:1060
+# game/scripts/story_01/bathroom.rpy:1066
 translate crowdin ev_alice_shower_excuses_7886c633:
 
     # Max 14 "Да, знаю, в такое очень трудно поверить, но я просто шёл мимо, а ты душ как раз принимала... Ну, я и отскочил к стене... где ты меня и заметила... Вот и всё, я даже и не видел ничего такого!"
     Max 14 "Да, знаю, в такое очень трудно поверить, но я просто шёл мимо, а ты душ как раз принимала... Ну, я и отскочил к стене... где ты меня и заметила... Вот и всё, я даже и не видел ничего такого!"
 
-# game/scripts/story_01/bathroom.rpy:1061
+# game/scripts/story_01/bathroom.rpy:1067
 translate crowdin ev_alice_shower_excuses_87d7d8fd:
 
     # Alice 15 "Ну вот никак мне в это не верится, Макс! Никаких твоих оправданий не хватит, чтобы я на это клюнула."
     Alice 15 "Ну вот никак мне в это не верится, Макс! Никаких твоих оправданий не хватит, чтобы я на это клюнула."
 
-# game/scripts/story_01/bathroom.rpy:1062
+# game/scripts/story_01/bathroom.rpy:1068
 translate crowdin ev_alice_shower_excuses_91751616:
 
     # Max 13 "Тогда, может представим, что ничего не было? Ты ничего не говоришь маме, а я в свою очередь извинюсь перед тобой с помощью чего-нибудь вкусненького..."
     Max 13 "Тогда, может представим, что ничего не было? Ты ничего не говоришь маме, а я в свою очередь извинюсь перед тобой с помощью чего-нибудь вкусненького..."
 
-# game/scripts/story_01/bathroom.rpy:1063
+# game/scripts/story_01/bathroom.rpy:1069
 translate crowdin ev_alice_shower_excuses_8c59781c:
 
     # Alice 11 "Ах ты... паршивец! Это подлый ход, потому что от вкусняшки я бы не отказалась..."
     Alice 11 "Ах ты... паршивец! Это подлый ход, потому что от вкусняшки я бы не отказалась..."
 
-# game/scripts/story_01/bathroom.rpy:1064
+# game/scripts/story_01/bathroom.rpy:1070
 translate crowdin ev_alice_shower_excuses_908cab9c:
 
     # Max 16 "Так значит, договорились? И, может, отпустишь?"
     Max 16 "Так значит, договорились? И, может, отпустишь?"
 
-# game/scripts/story_01/bathroom.rpy:1067
+# game/scripts/story_01/bathroom.rpy:1073
 translate crowdin ev_alice_shower_excuses_f19dda2b:
 
     # Alice 04 "Хм... Хорошо, но обещать ничего не буду. Сперва посмотрю, что ты мне купишь... Времени у тебя до вечера!"
     Alice 04 "Хм... Хорошо, но обещать ничего не буду. Сперва посмотрю, что ты мне купишь... Времени у тебя до вечера!"
 
-# game/scripts/story_01/bathroom.rpy:1071
+# game/scripts/story_01/bathroom.rpy:1077
 translate crowdin ev_alice_shower_excuses_985ac206:
 
     # Alice 11 "Да, да, конечно... А я, между прочим, всё ещё жду сладости, которые ты обещал ещё в тот раз! И о совпадение, тот раз тоже был случайным."
     Alice 11 "Да, да, конечно... А я, между прочим, всё ещё жду сладости, которые ты обещал ещё в тот раз! И о совпадение, тот раз тоже был случайным."
 
-# game/scripts/story_01/bathroom.rpy:1072
+# game/scripts/story_01/bathroom.rpy:1078
 translate crowdin ev_alice_shower_excuses_c0b8d9bf:
 
     # Max 12 "Да, знаю. В тот раз не получилось..."
     Max 12 "Да, знаю. В тот раз не получилось..."
 
-# game/scripts/story_01/bathroom.rpy:1073
+# game/scripts/story_01/bathroom.rpy:1079
 translate crowdin ev_alice_shower_excuses_8269222c:
 
     # Alice 15 "А что так? Из головы вылетело? Так я сейчас ухо тут одно подкручу, может и вылетать ничего не будет..."
     Alice 15 "А что так? Из головы вылетело? Так я сейчас ухо тут одно подкручу, может и вылетать ничего не будет..."
 
-# game/scripts/story_01/bathroom.rpy:1074
+# game/scripts/story_01/bathroom.rpy:1080
 translate crowdin ev_alice_shower_excuses_35fb8962:
 
     # Max 14 "Ой! Не надо! Сегодня всё будет! Только отпусти..."
     Max 14 "Ой! Не надо! Сегодня всё будет! Только отпусти..."
 
-# game/scripts/story_01/bathroom.rpy:1077
+# game/scripts/story_01/bathroom.rpy:1083
 translate crowdin ev_alice_shower_excuses_94308942:
 
     # Alice 04 "То-то же! Жду до вечера, а потом сдам тебя маме, понял?"
     Alice 04 "То-то же! Жду до вечера, а потом сдам тебя маме, понял?"
 
-# game/scripts/story_01/bathroom.rpy:1080
+# game/scripts/story_01/bathroom.rpy:1086
 translate crowdin ev_alice_shower_excuses_061b5886:
 
     # Alice 11 "Да, да, конечно... Надеюсь, сегодня я получу что-то повкуснее того, что было в прошлый раз. Или тебя сразу сдать маме?"
     Alice 11 "Да, да, конечно... Надеюсь, сегодня я получу что-то повкуснее того, что было в прошлый раз. Или тебя сразу сдать маме?"
 
-# game/scripts/story_01/bathroom.rpy:1081
+# game/scripts/story_01/bathroom.rpy:1087
 translate crowdin ev_alice_shower_excuses_35fb8962_1:
 
     # Max 14 "Ой! Не надо! Сегодня всё будет! Только отпусти..."
     Max 14 "Ой! Не надо! Сегодня всё будет! Только отпусти..."
 
-# game/scripts/story_01/bathroom.rpy:1084
+# game/scripts/story_01/bathroom.rpy:1090
 translate crowdin ev_alice_shower_excuses_94308942_1:
 
     # Alice 04 "То-то же! Жду до вечера, а потом сдам тебя маме, понял?"
     Alice 04 "То-то же! Жду до вечера, а потом сдам тебя маме, понял?"
 
-# game/scripts/story_01/bathroom.rpy:1086
+# game/scripts/story_01/bathroom.rpy:1092
 translate crowdin ev_alice_shower_excuses_311d2fdd:
 
     # Max 12 "Вот чёрт! Я постараюсь успеть..."
     Max 12 "Вот чёрт! Я постараюсь успеть..."
 
-# game/scripts/story_01/bathroom.rpy:1088
+# game/scripts/story_01/bathroom.rpy:1094
 translate crowdin ev_alice_shower_excuses_3e7eea8c:
 
     # Alice 11 "И молись, чтобы мне понравилось!" nointeract
     Alice 11 "И молись, чтобы мне понравилось!" nointeract
 
-# game/scripts/story_01/bathroom.rpy:1103
+# game/scripts/story_01/bathroom.rpy:1109
 translate crowdin ev_alice_shower_excuses2_316900ad:
 
     # Max 11 "Извини, так уж получилось! Я не хотел..."
     Max 11 "Извини, так уж получилось! Я не хотел..."
 
-# game/scripts/story_01/bathroom.rpy:1104
+# game/scripts/story_01/bathroom.rpy:1110
 translate crowdin ev_alice_shower_excuses2_f540599f:
 
     # Alice 03 "Ой, Макс, конечно же я тебя прощаю! Не переживай ты так... Всё прекрасно!"
     Alice 03 "Ой, Макс, конечно же я тебя прощаю! Не переживай ты так... Всё прекрасно!"
 
-# game/scripts/story_01/bathroom.rpy:1105
+# game/scripts/story_01/bathroom.rpy:1111
 translate crowdin ev_alice_shower_excuses2_463b12e5:
 
     # Max 12 "Э-э-э... Правда?!"
     Max 12 "Э-э-э... Правда?!"
 
-# game/scripts/story_01/bathroom.rpy:1109
+# game/scripts/story_01/bathroom.rpy:1115
 translate crowdin ev_alice_shower_excuses2_34ff4f4a:
 
     # Alice 16 "Конечно нет, дубина! Стоял снова и глазел на меня голую! Мама обязательно об этом узнает..."
     Alice 16 "Конечно нет, дубина! Стоял снова и глазел на меня голую! Мама обязательно об этом узнает..."
 
-# game/scripts/story_01/bathroom.rpy:1110
+# game/scripts/story_01/bathroom.rpy:1116
 translate crowdin ev_alice_shower_excuses2_85ae7271:
 
     # Max 16 "А-а-ай! А вдруг это была случайность и ты напрасно меня сдашь?"
     Max 16 "А-а-ай! А вдруг это была случайность и ты напрасно меня сдашь?"
 
-# game/scripts/story_01/bathroom.rpy:1111
+# game/scripts/story_01/bathroom.rpy:1117
 translate crowdin ev_alice_shower_excuses2_d5ec70ac:
 
     # Alice 15 "Макс, какая это случайность, стоять за углом и глазеть на меня?!"
     Alice 15 "Макс, какая это случайность, стоять за углом и глазеть на меня?!"
 
-# game/scripts/story_01/bathroom.rpy:1112
+# game/scripts/story_01/bathroom.rpy:1118
 translate crowdin ev_alice_shower_excuses2_b5b3feec:
 
     # Max 14 "Понимаю, верится с большим трудом. Тогда давай это разрешим без мамы?"
     Max 14 "Понимаю, верится с большим трудом. Тогда давай это разрешим без мамы?"
 
-# game/scripts/story_01/bathroom.rpy:1116
+# game/scripts/story_01/bathroom.rpy:1122
 translate crowdin ev_alice_shower_excuses2_659c8279:
 
     # Alice 11 "Снова хочешь купить моё молчание сладостью? Серьёзно?!"
     Alice 11 "Снова хочешь купить моё молчание сладостью? Серьёзно?!"
 
-# game/scripts/story_01/bathroom.rpy:1117
+# game/scripts/story_01/bathroom.rpy:1123
 translate crowdin ev_alice_shower_excuses2_de48dfd3:
 
     # Max 01 "Да, серьёзно! Попытка - не пытка..."
     Max 01 "Да, серьёзно! Попытка - не пытка..."
 
-# game/scripts/story_01/bathroom.rpy:1118
+# game/scripts/story_01/bathroom.rpy:1124
 translate crowdin ev_alice_shower_excuses2_e3a9b18f:
 
     # Alice 04 "Ты, конечно, можешь попробовать, от чего-нибудь сладенького я не откажусь, но ты же понимаешь, что мне должно это очень понравиться."
     Alice 04 "Ты, конечно, можешь попробовать, от чего-нибудь сладенького я не откажусь, но ты же понимаешь, что мне должно это очень понравиться."
 
-# game/scripts/story_01/bathroom.rpy:1119
+# game/scripts/story_01/bathroom.rpy:1125
 translate crowdin ev_alice_shower_excuses2_159f644d:
 
     # Max 11 "Само собой. Только не торопись жаловаться на меня маме. Идёт?"
     Max 11 "Само собой. Только не торопись жаловаться на меня маме. Идёт?"
 
-# game/scripts/story_01/bathroom.rpy:1121
+# game/scripts/story_01/bathroom.rpy:1127
 translate crowdin ev_alice_shower_excuses2_50aa4f76:
 
     # Alice 11 "Ничего не обещаю. До ужина время у тебя есть, так что не опаздывай, Макс!" nointeract
     Alice 11 "Ничего не обещаю. До ужина время у тебя есть, так что не опаздывай, Макс!" nointeract
 
-# game/scripts/story_01/bathroom.rpy:1132
+# game/scripts/story_01/bathroom.rpy:1138
 translate crowdin ev_alice_shower_excuses3_316900ad:
 
     # Max 11 "Извини, так уж получилось! Я не хотел..."
     Max 11 "Извини, так уж получилось! Я не хотел..."
 
-# game/scripts/story_01/bathroom.rpy:1139
+# game/scripts/story_01/bathroom.rpy:1145
 translate crowdin ev_alice_shower_excuses3_a20adce5:
 
     # Alice 16 "А вот иди-ка ты нафиг со своими «случайными» подглядываниями за мной! Сейчас я тебе только ухо откручу и можешь валить..."
     Alice 16 "А вот иди-ка ты нафиг со своими «случайными» подглядываниями за мной! Сейчас я тебе только ухо откручу и можешь валить..."
 
-# game/scripts/story_01/bathroom.rpy:1140
+# game/scripts/story_01/bathroom.rpy:1146
 translate crowdin ev_alice_shower_excuses3_a5c404c7:
 
     # Max 16 "А-а-ай! Сдурела что ли?! Давай договоримся?"
     Max 16 "А-а-ай! Сдурела что ли?! Давай договоримся?"
 
-# game/scripts/story_01/bathroom.rpy:1141
+# game/scripts/story_01/bathroom.rpy:1147
 translate crowdin ev_alice_shower_excuses3_2fa99505:
 
     # Alice 15 "Не в этот раз, Макс! Я хочу, чтобы мама обязательно узнала, какой ты неугомонный извращенец..."
     Alice 15 "Не в этот раз, Макс! Я хочу, чтобы мама обязательно узнала, какой ты неугомонный извращенец..."
 
-# game/scripts/story_01/bathroom.rpy:1142
+# game/scripts/story_01/bathroom.rpy:1148
 translate crowdin ev_alice_shower_excuses3_fb115ebb:
 
     # Max 14 "А может не надо?"
     Max 14 "А может не надо?"
 
-# game/scripts/story_01/bathroom.rpy:1144
+# game/scripts/story_01/bathroom.rpy:1150
 translate crowdin ev_alice_shower_excuses3_85a07641:
 
     # Alice 11 "Ещё как надо! Всё, вали отсюда..." nointeract
     Alice 11 "Ещё как надо! Всё, вали отсюда..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1154
+# game/scripts/story_01/bathroom.rpy:1160
 translate crowdin ev_alice_shower_excuses3_19437504:
 
     # Alice 11 "Давай-ка всё упростим до того, что ты сейчас уходишь покупать мне конфеты, а я их жду до ужина? Как тебе, а?!"
     Alice 11 "Давай-ка всё упростим до того, что ты сейчас уходишь покупать мне конфеты, а я их жду до ужина? Как тебе, а?!"
 
-# game/scripts/story_01/bathroom.rpy:1155
+# game/scripts/story_01/bathroom.rpy:1161
 translate crowdin ev_alice_shower_excuses3_56446431:
 
     # Max 12 "Можно и так... Спасибо, что не выкручиваешь мне уши!"
     Max 12 "Можно и так... Спасибо, что не выкручиваешь мне уши!"
 
-# game/scripts/story_01/bathroom.rpy:1156
+# game/scripts/story_01/bathroom.rpy:1162
 translate crowdin ev_alice_shower_excuses3_d1e75e3b:
 
     # Alice 15 "Просто экономлю время, которое тебе лучше потратить на то, чтобы я в итоге осталась очень довольна этим."
     Alice 15 "Просто экономлю время, которое тебе лучше потратить на то, чтобы я в итоге осталась очень довольна этим."
 
-# game/scripts/story_01/bathroom.rpy:1157
+# game/scripts/story_01/bathroom.rpy:1163
 translate crowdin ev_alice_shower_excuses3_d18ba94e:
 
     # Max 00 "Тогда я пойду, да?"
     Max 00 "Тогда я пойду, да?"
 
-# game/scripts/story_01/bathroom.rpy:1160
+# game/scripts/story_01/bathroom.rpy:1166
 translate crowdin ev_alice_shower_excuses3_59fac062:
 
     # Alice 16 "Бегом! Извращенец тормозной..." nointeract
     Alice 16 "Бегом! Извращенец тормозной..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1171
+# game/scripts/story_01/bathroom.rpy:1177
 translate crowdin ev_alice_shower_day_5_ba0cb1cf:
 
     # tMax 12 "Я должен постараться спасти Алису от наказания за курение в комнате, так что лучше не рисковать сегодня утром. Если попадусь, то меня накажут, да и Алису я не спасу..." nointeract
     tMax 12 "Я должен постараться спасти Алису от наказания за курение в комнате, так что лучше не рисковать сегодня утром. Если попадусь, то меня накажут, да и Алису я не спасу..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1180
+# game/scripts/story_01/bathroom.rpy:1186
 translate crowdin ev_alice_shower_caught_hint_b41ba447:
 
     # tMax 13 "Интересно, а что будет, если Алиса заметит, как я подглядываю за ней? Шуму будет много, но смогу ли я отвертеться от последствий?"
     tMax 13 "Интересно, а что будет, если Алиса заметит, как я подглядываю за ней? Шуму будет много, но смогу ли я отвертеться от последствий?"
 
-# game/scripts/story_01/bathroom.rpy:1181
+# game/scripts/story_01/bathroom.rpy:1187
 translate crowdin ev_alice_shower_caught_hint_8e7d075d:
 
     # tMax 11 "Думаю, можно будет попробовать, а то как знать к чему это приведёт. Если, она меня заметит, конечно..."
     tMax 11 "Думаю, можно будет попробовать, а то как знать к чему это приведёт. Если, она меня заметит, конечно..."
 
-# game/scripts/story_01/bathroom.rpy:1191
+# game/scripts/story_01/bathroom.rpy:1197
 translate crowdin ev_alice_shower_ladder_01_1d136386:
 
     # tMax 01 "Посмотрим, что она там делает..."
     tMax 01 "Посмотрим, что она там делает..."
 
-# game/scripts/story_01/bathroom.rpy:1196
+# game/scripts/story_01/bathroom.rpy:1202
 translate crowdin ev_alice_shower_ladder_01_168234d0:
 
     # tMax 03 "Алиса любуется собой перед зеркалом, прежде чем принять душ. Это правильно, я же тоже должен полюбоваться её стройной фигурой..."
     tMax 03 "Алиса любуется собой перед зеркалом, прежде чем принять душ. Это правильно, я же тоже должен полюбоваться её стройной фигурой..."
 
-# game/scripts/story_01/bathroom.rpy:1215
+# game/scripts/story_01/bathroom.rpy:1221
 translate crowdin ev_alice_shower_ladder_01_a12bd3d1:
 
     # tMax 04 "Ммм... Отсюда её сиськи видны просто замечательно! Жаль, что в душе, куда она сейчас пойдёт, их будет уже почти не видно со стремянки." nointeract
     tMax 04 "Ммм... Отсюда её сиськи видны просто замечательно! Жаль, что в душе, куда она сейчас пойдёт, их будет уже почти не видно со стремянки." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1228
-translate crowdin ev_alice_shower_ladder_02_699b49c4:
+# game/scripts/story_01/bathroom.rpy:1234
+translate crowdin ev_alice_shower_ladder_02_8840dfd3:
 
-    # tMax 13 "В это время она уже во всю принимает душ и со стремянки я ничего интересного не увижу. Лучше подсматривать в начале или в конце часа..." nointeract
-    tMax 13 "В это время она уже во всю принимает душ и со стремянки я ничего интересного не увижу. Лучше подсматривать в начале или в конце часа..." nointeract
+    # tMax 13 "В это время она уже вовсю принимает душ и со стремянки я ничего интересного не увижу. Лучше подсматривать в начале или в конце часа..." nointeract
+    tMax 13 "В это время она уже вовсю принимает душ и со стремянки я ничего интересного не увижу. Лучше подсматривать в начале или в конце часа..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1245
+# game/scripts/story_01/bathroom.rpy:1251
 translate crowdin ev_alice_shower_ladder_03_1d136386:
 
     # tMax 01 "Посмотрим, что она там делает..."
     tMax 01 "Посмотрим, что она там делает..."
 
-# game/scripts/story_01/bathroom.rpy:1260
+# game/scripts/story_01/bathroom.rpy:1266
 translate crowdin ev_alice_shower_ladder_03_156ed460:
 
     # tMax 04 "Похоже, всё идёт к тому, что Алиса скоро покинет ванную комнату, а я напоследок ещё успею поглазеть на её очаровательную попку..." nointeract
     tMax 04 "Похоже, всё идёт к тому, что Алиса скоро покинет ванную комнату, а я напоследок ещё успею поглазеть на её очаровательную попку..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1275
+# game/scripts/story_01/bathroom.rpy:1277
+translate crowdin ev_alice_shower_ladder_03_e133c85f:
+
+    # tMax 12 "Алиса всё ещё обижена на меня! Лучше не тревожить её лишний раз, пока у нас всё не наладится..." nointeract
+    tMax 12 "Алиса всё ещё обижена на меня! Лучше не тревожить её лишний раз, пока у нас всё не наладится..." nointeract
+
+# game/scripts/story_01/bathroom.rpy:1292
 translate crowdin ev_alice_shower_end_and_go_cam_2785619d:
 
     # tMax 01 "Скорее за ноутбук, чтобы любоваться Алисой в душе..."
     tMax 01 "Скорее за ноутбук, чтобы любоваться Алисой в душе..."
 
-# game/scripts/story_01/bathroom.rpy:1289
+# game/scripts/story_01/bathroom.rpy:1306
 translate crowdin ev_max_shower_aebad0a2:
 
     # tMax 07 "Всё-таки чистым быть намного лучше. Хотя, не всегда хочется..." nointeract
     tMax 07 "Всё-таки чистым быть намного лучше. Хотя, не всегда хочется..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1311
+# game/scripts/story_01/bathroom.rpy:1332
 translate crowdin ev_ann_bath_c167172f:
 
     # tMax 11 "Сейчас ванная комната должна быть занята мамой..." nointeract
     tMax 11 "Сейчас ванная комната должна быть занята мамой..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1340
+# game/scripts/story_01/bathroom.rpy:1361
 translate crowdin ev_ann_bath_knock_8fc3471c:
 
     # Ann "{b}Анна:{/b} \nКто там? Я собиралась принять ванну!"
     Ann "{b}Анна:{/b} \nКто там? Я собиралась принять ванну!"
 
-# game/scripts/story_01/bathroom.rpy:1341
+# game/scripts/story_01/bathroom.rpy:1362
 translate crowdin ev_ann_bath_knock_34f9cfd7:
 
     # Max 13 "Это я, Макс."
     Max 13 "Это я, Макс."
 
-# game/scripts/story_01/bathroom.rpy:1342
+# game/scripts/story_01/bathroom.rpy:1363
 translate crowdin ev_ann_bath_knock_eba8ecae:
 
     # Ann "{b}Анна:{/b} \nДорогой, что ты хотел?"
     Ann "{b}Анна:{/b} \nДорогой, что ты хотел?"
 
-# game/scripts/story_01/bathroom.rpy:1343
+# game/scripts/story_01/bathroom.rpy:1364
 translate crowdin ev_ann_bath_knock_460dd384:
 
     # Max 12 "Можно мне войти? Это чрезвычайно важно и срочно!"
     Max 12 "Можно мне войти? Это чрезвычайно важно и срочно!"
 
-# game/scripts/story_01/bathroom.rpy:1345
+# game/scripts/story_01/bathroom.rpy:1366
 translate crowdin ev_ann_bath_knock_d28db3cc:
 
     # Ann "{b}Анна:{/b} \nНу... хорошо, заходи..." nointeract
     Ann "{b}Анна:{/b} \nНу... хорошо, заходи..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1351
+# game/scripts/story_01/bathroom.rpy:1372
 translate crowdin ev_ann_bath_knock_7254560d:
 
     # Ann 10 "Ох, Макс... Учти, если это окажется очередной ерундой, то я буду ругаться! Что там у тебя такого срочного, что ты не мог подождать каких-то полчаса?"
     Ann 10 "Ох, Макс... Учти, если это окажется очередной ерундой, то я буду ругаться! Что там у тебя такого срочного, что ты не мог подождать каких-то полчаса?"
 
-# game/scripts/story_01/bathroom.rpy:1352
+# game/scripts/story_01/bathroom.rpy:1373
 translate crowdin ev_ann_bath_knock_9f262aa0:
 
     # Max 14 "Мам, мне экстренно нужно принять душ! Я сильно грязный и мне не хочется позориться перед сёстрами..."
     Max 14 "Мам, мне экстренно нужно принять душ! Я сильно грязный и мне не хочется позориться перед сёстрами..."
 
-# game/scripts/story_01/bathroom.rpy:1353
+# game/scripts/story_01/bathroom.rpy:1374
 translate crowdin ev_ann_bath_knock_da751b07:
 
     # Ann 14 "А днём ты не мог это сделать? Нужно было дождаться, когда я пойду в ванную и только тогда об этом вспомнить?"
     Ann 14 "А днём ты не мог это сделать? Нужно было дождаться, когда я пойду в ванную и только тогда об этом вспомнить?"
 
-# game/scripts/story_01/bathroom.rpy:1354
+# game/scripts/story_01/bathroom.rpy:1375
 translate crowdin ev_ann_bath_knock_1f37e604:
 
     # Max 12 "Днём было не до этого..."
     Max 12 "Днём было не до этого..."
 
-# game/scripts/story_01/bathroom.rpy:1359
+# game/scripts/story_01/bathroom.rpy:1380
 translate crowdin ev_ann_bath_knock_2988f1c9:
 
     # Ann 12 "А сейчас маме не до этого, Макс! Поэтому, давай-ка, марш на выход... Через час ванная комната будет полностью в твоём распоряжении." nointeract
     Ann 12 "А сейчас маме не до этого, Макс! Поэтому, давай-ка, марш на выход... Через час ванная комната будет полностью в твоём распоряжении." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1365
+# game/scripts/story_01/bathroom.rpy:1386
 translate crowdin ev_ann_bath_knock_b33fa863:
 
     # Ann 11 "Ладно, если всё настолько плохо, то можешь принять ванну прямо сейчас, а я подожду?" nointeract
     Ann 11 "Ладно, если всё настолько плохо, то можешь принять ванну прямо сейчас, а я подожду?" nointeract
 
-# game/scripts/story_01/bathroom.rpy:1371
+# game/scripts/story_01/bathroom.rpy:1392
 translate crowdin ev_ann_bath_knock_68c11190:
 
     # tMax 07 "Всё-таки чистым быть намного лучше. Особенно, когда есть такая шикарная ванна..." nointeract
     tMax 07 "Всё-таки чистым быть намного лучше. Особенно, когда есть такая шикарная ванна..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1377
+# game/scripts/story_01/bathroom.rpy:1398
 translate crowdin ev_ann_bath_knock_03d7fdd1:
 
     # Ann 01 "Совсем другое дело, когда помоешься, правда? В следующий раз до такого состояния не дотягивай..."
     Ann 01 "Совсем другое дело, когда помоешься, правда? В следующий раз до такого состояния не дотягивай..."
 
-# game/scripts/story_01/bathroom.rpy:1379
+# game/scripts/story_01/bathroom.rpy:1400
 translate crowdin ev_ann_bath_knock_bb0e5308:
 
     # Max 04 "Спасибо, что пустила в душ. Ты меня очень выручила." nointeract
     Max 04 "Спасибо, что пустила в душ. Ты меня очень выручила." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1384
+# game/scripts/story_01/bathroom.rpy:1405
 translate crowdin ev_ann_bath_knock_20e41703:
 
     # Ann 12 "Тогда, давай-ка, маме не мешай и марш на выход... Через час ванная комната будет полностью в твоём распоряжении." nointeract
     Ann 12 "Тогда, давай-ка, маме не мешай и марш на выход... Через час ванная комната будет полностью в твоём распоряжении." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1389
+# game/scripts/story_01/bathroom.rpy:1410
 translate crowdin ev_ann_bath_knock_31d52790:
 
     # Ann "{b}Анна:{/b} \nКто там? Я принимаю ванну!"
     Ann "{b}Анна:{/b} \nКто там? Я принимаю ванну!"
 
-# game/scripts/story_01/bathroom.rpy:1390
+# game/scripts/story_01/bathroom.rpy:1411
 translate crowdin ev_ann_bath_knock_34f9cfd7_1:
 
     # Max 13 "Это я, Макс."
     Max 13 "Это я, Макс."
 
-# game/scripts/story_01/bathroom.rpy:1391
+# game/scripts/story_01/bathroom.rpy:1412
 translate crowdin ev_ann_bath_knock_1fe6ef56:
 
     # Ann "{b}Анна:{/b} \nДорогой, мама пока занята. Что ты хотел?"
     Ann "{b}Анна:{/b} \nДорогой, мама пока занята. Что ты хотел?"
 
-# game/scripts/story_01/bathroom.rpy:1392
+# game/scripts/story_01/bathroom.rpy:1413
 translate crowdin ev_ann_bath_knock_460dd384_1:
 
     # Max 12 "Можно мне войти? Это чрезвычайно важно и срочно!"
     Max 12 "Можно мне войти? Это чрезвычайно важно и срочно!"
 
-# game/scripts/story_01/bathroom.rpy:1397
+# game/scripts/story_01/bathroom.rpy:1418
 translate crowdin ev_ann_bath_knock_42371d4a:
 
     # Ann "{b}Анна:{/b} \nМакс, я не думаю, что это хорошая идея, входить в ванную, когда я здесь... Подожди хотя бы полчаса и ванная комната будет полностью в твоём распоряжении." nointeract
     Ann "{b}Анна:{/b} \nМакс, я не думаю, что это хорошая идея, входить в ванную, когда я здесь... Подожди хотя бы полчаса и ванная комната будет полностью в твоём распоряжении." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1402
+# game/scripts/story_01/bathroom.rpy:1423
 translate crowdin ev_ann_bath_knock_d0cb5152:
 
     # Ann "{b}Анна:{/b} \nМакс, а это не может подождать хотя бы полчаса, пока я не закончу?!"
     Ann "{b}Анна:{/b} \nМакс, а это не может подождать хотя бы полчаса, пока я не закончу?!"
 
-# game/scripts/story_01/bathroom.rpy:1403
+# game/scripts/story_01/bathroom.rpy:1424
 translate crowdin ev_ann_bath_knock_877719d7:
 
     # Max 16 "Нет! Говорю же, это {b}СРОЧНО!{/b}"
     Max 16 "Нет! Говорю же, это {b}СРОЧНО!{/b}"
 
-# game/scripts/story_01/bathroom.rpy:1405
+# game/scripts/story_01/bathroom.rpy:1426
 translate crowdin ev_ann_bath_knock_d28db3cc_1:
 
     # Ann "{b}Анна:{/b} \nНу... хорошо, заходи..." nointeract
     Ann "{b}Анна:{/b} \nНу... хорошо, заходи..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1412
+# game/scripts/story_01/bathroom.rpy:1433
 translate crowdin ev_ann_bath_knock_7254560d_1:
 
     # Ann 10 "Ох, Макс... Учти, если это окажется очередной ерундой, то я буду ругаться! Что там у тебя такого срочного, что ты не мог подождать каких-то полчаса?"
     Ann 10 "Ох, Макс... Учти, если это окажется очередной ерундой, то я буду ругаться! Что там у тебя такого срочного, что ты не мог подождать каких-то полчаса?"
 
-# game/scripts/story_01/bathroom.rpy:1413
+# game/scripts/story_01/bathroom.rpy:1434
 translate crowdin ev_ann_bath_knock_9f262aa0_1:
 
     # Max 14 "Мам, мне экстренно нужно принять душ! Я сильно грязный и мне не хочется позориться перед сёстрами..."
     Max 14 "Мам, мне экстренно нужно принять душ! Я сильно грязный и мне не хочется позориться перед сёстрами..."
 
-# game/scripts/story_01/bathroom.rpy:1415
+# game/scripts/story_01/bathroom.rpy:1436
 translate crowdin ev_ann_bath_knock_8f1e3852:
 
     # Ann 14 "А днём ты не мог это сделать? Нужно было дождаться, когда я пойду в ванную и только тогда об этом вспомнить?" nointeract
     Ann 14 "А днём ты не мог это сделать? Нужно было дождаться, когда я пойду в ванную и только тогда об этом вспомнить?" nointeract
 
-# game/scripts/story_01/bathroom.rpy:1426
+# game/scripts/story_01/bathroom.rpy:1447
 translate crowdin ev_ann_bath_knock_eb6127d0:
 
     # Ann 12 "Макс, я не думаю, что это хорошая идея, принимать душ, когда я здесь... И вообще, как ты себе это представляешь? Давай-ка, марш на выход... Через полчаса ванная комната будет полностью в твоём распоряжении." nointeract
     Ann 12 "Макс, я не думаю, что это хорошая идея, принимать душ, когда я здесь... И вообще, как ты себе это представляешь? Давай-ка, марш на выход... Через полчаса ванная комната будет полностью в твоём распоряжении." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1432
+# game/scripts/story_01/bathroom.rpy:1453
 translate crowdin ev_ann_bath_knock_eb6127d0_1:
 
     # Ann 12 "Макс, я не думаю, что это хорошая идея, принимать душ, когда я здесь... И вообще, как ты себе это представляешь? Давай-ка, марш на выход... Через полчаса ванная комната будет полностью в твоём распоряжении." nointeract
     Ann 12 "Макс, я не думаю, что это хорошая идея, принимать душ, когда я здесь... И вообще, как ты себе это представляешь? Давай-ка, марш на выход... Через полчаса ванная комната будет полностью в твоём распоряжении." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1437
+# game/scripts/story_01/bathroom.rpy:1458
 translate crowdin ev_ann_bath_knock_31d52790_1:
 
     # Ann "{b}Анна:{/b} \nКто там? Я принимаю ванну!"
     Ann "{b}Анна:{/b} \nКто там? Я принимаю ванну!"
 
-# game/scripts/story_01/bathroom.rpy:1438
+# game/scripts/story_01/bathroom.rpy:1459
 translate crowdin ev_ann_bath_knock_34f9cfd7_2:
 
     # Max 13 "Это я, Макс."
     Max 13 "Это я, Макс."
 
-# game/scripts/story_01/bathroom.rpy:1439
+# game/scripts/story_01/bathroom.rpy:1460
 translate crowdin ev_ann_bath_knock_1fe6ef56_1:
 
     # Ann "{b}Анна:{/b} \nДорогой, мама пока занята. Что ты хотел?"
     Ann "{b}Анна:{/b} \nДорогой, мама пока занята. Что ты хотел?"
 
-# game/scripts/story_01/bathroom.rpy:1440
+# game/scripts/story_01/bathroom.rpy:1461
 translate crowdin ev_ann_bath_knock_460dd384_2:
 
     # Max 12 "Можно мне войти? Это чрезвычайно важно и срочно!"
     Max 12 "Можно мне войти? Это чрезвычайно важно и срочно!"
 
-# game/scripts/story_01/bathroom.rpy:1442
+# game/scripts/story_01/bathroom.rpy:1463
 translate crowdin ev_ann_bath_knock_d28db3cc_2:
 
     # Ann "{b}Анна:{/b} \nНу... хорошо, заходи..." nointeract
     Ann "{b}Анна:{/b} \nНу... хорошо, заходи..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1449
+# game/scripts/story_01/bathroom.rpy:1470
 translate crowdin ev_ann_bath_knock_644fc7d2:
 
     # Ann 10 "Ох, Макс... Учти, если это окажется очередной ерундой, то я буду ругаться! Что там у тебя такого срочного, что ты не мог подождать, пока я выйду из ванной?"
     Ann 10 "Ох, Макс... Учти, если это окажется очередной ерундой, то я буду ругаться! Что там у тебя такого срочного, что ты не мог подождать, пока я выйду из ванной?"
 
-# game/scripts/story_01/bathroom.rpy:1450
+# game/scripts/story_01/bathroom.rpy:1471
 translate crowdin ev_ann_bath_knock_9f262aa0_2:
 
     # Max 14 "Мам, мне экстренно нужно принять душ! Я сильно грязный и мне не хочется позориться перед сёстрами..."
     Max 14 "Мам, мне экстренно нужно принять душ! Я сильно грязный и мне не хочется позориться перед сёстрами..."
 
-# game/scripts/story_01/bathroom.rpy:1451
+# game/scripts/story_01/bathroom.rpy:1472
 translate crowdin ev_ann_bath_knock_da751b07_1:
 
     # Ann 14 "А днём ты не мог это сделать? Нужно было дождаться, когда я пойду в ванную и только тогда об этом вспомнить?"
     Ann 14 "А днём ты не мог это сделать? Нужно было дождаться, когда я пойду в ванную и только тогда об этом вспомнить?"
 
-# game/scripts/story_01/bathroom.rpy:1452
+# game/scripts/story_01/bathroom.rpy:1473
 translate crowdin ev_ann_bath_knock_1f37e604_1:
 
     # Max 12 "Днём было не до этого..."
     Max 12 "Днём было не до этого..."
 
-# game/scripts/story_01/bathroom.rpy:1457
+# game/scripts/story_01/bathroom.rpy:1478
 translate crowdin ev_ann_bath_knock_21bb1f23:
 
     # Ann 12 "А мне ещё нужно волосы высушить феном и так, кое-что ещё по мелочи... Поэтому, давай-ка, марш на выход... Скоро ванная комната будет полностью в твоём распоряжении." nointeract
     Ann 12 "А мне ещё нужно волосы высушить феном и так, кое-что ещё по мелочи... Поэтому, давай-ка, марш на выход... Скоро ванная комната будет полностью в твоём распоряжении." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1463
+# game/scripts/story_01/bathroom.rpy:1484
 translate crowdin ev_ann_bath_knock_9261b261:
 
     # Ann 11 "Ладно, если всё настолько плохо, то можешь принять ванну прямо сейчас, а я высушу волосы у себя в комнате?" nointeract
     Ann 11 "Ладно, если всё настолько плохо, то можешь принять ванну прямо сейчас, а я высушу волосы у себя в комнате?" nointeract
 
-# game/scripts/story_01/bathroom.rpy:1469
+# game/scripts/story_01/bathroom.rpy:1490
 translate crowdin ev_ann_bath_knock_68c11190_1:
 
     # tMax 07 "Всё-таки чистым быть намного лучше. Особенно, когда есть такая шикарная ванна..." nointeract
     tMax 07 "Всё-таки чистым быть намного лучше. Особенно, когда есть такая шикарная ванна..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1476
+# game/scripts/story_01/bathroom.rpy:1497
 translate crowdin ev_ann_bath_knock_16a660a9:
 
     # Ann 01 "Спасибо, сынок! Скоро ванная комната будет полностью в твоём распоряжении." nointeract
     Ann 01 "Спасибо, сынок! Скоро ванная комната будет полностью в твоём распоряжении." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1485
+# game/scripts/story_01/bathroom.rpy:1506
 translate crowdin ev_ann_bath_max_in_shower_1f4982cc:
 
     # Ann 10 "Ладно, так уж и быть, можешь остаться и принять душ, но... Будешь стоять спиной к ванне! И не подглядывай. Замечу, сразу выгоню! Давай бегом..." nointeract
     Ann 10 "Ладно, так уж и быть, можешь остаться и принять душ, но... Будешь стоять спиной к ванне! И не подглядывай. Замечу, сразу выгоню! Давай бегом..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1490
+# game/scripts/story_01/bathroom.rpy:1511
 translate crowdin ev_ann_bath_max_in_shower_7a5673a1:
 
     # Ann 13 "Сынок, ну что ты делаешь?! Не маленький же уже..."
     Ann 13 "Сынок, ну что ты делаешь?! Не маленький же уже..."
 
-# game/scripts/story_01/bathroom.rpy:1491
+# game/scripts/story_01/bathroom.rpy:1512
 translate crowdin ev_ann_bath_max_in_shower_b9fc6421:
 
     # Max 12 "А что не так?"
     Max 12 "А что не так?"
 
-# game/scripts/story_01/bathroom.rpy:1492
+# game/scripts/story_01/bathroom.rpy:1513
 translate crowdin ev_ann_bath_max_in_shower_c668aea9:
 
     # Ann 11 "Ты смущаешь меня своим... видом. Можно же было прикрыться или хотя бы отвернуться, когда раздеваешься!"
     Ann 11 "Ты смущаешь меня своим... видом. Можно же было прикрыться или хотя бы отвернуться, когда раздеваешься!"
 
-# game/scripts/story_01/bathroom.rpy:1493
+# game/scripts/story_01/bathroom.rpy:1514
 translate crowdin ev_ann_bath_max_in_shower_3e2fe8af:
 
     # Max 11 "Ты бы могла просто не смотреть на меня, вообще-то."
     Max 11 "Ты бы могла просто не смотреть на меня, вообще-то."
 
-# game/scripts/story_01/bathroom.rpy:1495
+# game/scripts/story_01/bathroom.rpy:1516
 translate crowdin ev_ann_bath_max_in_shower_45eec781:
 
     # Ann 12 "Да, только... Я всё удивляюсь, как сильно ты подрос." nointeract
     Ann 12 "Да, только... Я всё удивляюсь, как сильно ты подрос." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1500
+# game/scripts/story_01/bathroom.rpy:1521
 translate crowdin ev_ann_bath_max_in_shower_22618ff0:
 
     # tMax 07 "Всё-таки чистым быть намного лучше. Хотя, не всегда хочется..."
     tMax 07 "Всё-таки чистым быть намного лучше. Хотя, не всегда хочется..."
 
-# game/scripts/story_01/bathroom.rpy:1501
+# game/scripts/story_01/bathroom.rpy:1522
 translate crowdin ev_ann_bath_max_in_shower_0f440da1:
 
     # Ann 10 "Макс, в следующий раз до такого состояния не дотягивай, хорошо? Ты уже слишком взрослый, чтобы мыться вместе с мамой."
     Ann 10 "Макс, в следующий раз до такого состояния не дотягивай, хорошо? Ты уже слишком взрослый, чтобы мыться вместе с мамой."
 
-# game/scripts/story_01/bathroom.rpy:1502
+# game/scripts/story_01/bathroom.rpy:1523
 translate crowdin ev_ann_bath_max_in_shower_feb9603c:
 
     # Max 11 "Ну... Не совсем уж и вместе. Скорее, рядом."
     Max 11 "Ну... Не совсем уж и вместе. Скорее, рядом."
 
-# game/scripts/story_01/bathroom.rpy:1503
+# game/scripts/story_01/bathroom.rpy:1524
 translate crowdin ev_ann_bath_max_in_shower_ca66645f:
 
     # Ann 12 "Может, тебя это обстоятельство и не смущает, а вот меня ещё как! Я всё-таки тоже голая, а разделяет нас лишь одно стекло. Надеюсь, больше до такого не дойдёт..."
     Ann 12 "Может, тебя это обстоятельство и не смущает, а вот меня ещё как! Я всё-таки тоже голая, а разделяет нас лишь одно стекло. Надеюсь, больше до такого не дойдёт..."
 
-# game/scripts/story_01/bathroom.rpy:1505
+# game/scripts/story_01/bathroom.rpy:1526
 translate crowdin ev_ann_bath_max_in_shower_e55540f6:
 
     # tMax 07 "А я думаю, что дойдёт! Хорошо, что на этих стёклах скрывающие полоски только до пояса и всем, что выше, можно спокойно любоваться. Правда, я прямо чувствую на себе постоянный мамин взгляд..." nointeract
     tMax 07 "А я думаю, что дойдёт! Хорошо, что на этих стёклах скрывающие полоски только до пояса и всем, что выше, можно спокойно любоваться. Правда, я прямо чувствую на себе постоянный мамин взгляд..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1515
+# game/scripts/story_01/bathroom.rpy:1536
 translate crowdin ev_ann_bath_max_in_shower_49162147:
 
     # tMax 12 "Мама совсем недавно уже ловила меня, когда я подглядывал за ней. Лучше не рисковать лишний раз и подождать хотя бы несколько дней..."
     tMax 12 "Мама совсем недавно уже ловила меня, когда я подглядывал за ней. Лучше не рисковать лишний раз и подождать хотя бы несколько дней..."
 
-# game/scripts/story_01/bathroom.rpy:1517
+# game/scripts/story_01/bathroom.rpy:1538
 translate crowdin ev_ann_bath_max_in_shower_2774fcbe:
 
     # tMax 12 "Мама совсем недавно уже ловила меня, когда я подглядывал за ней. Лучше не рисковать лишний раз и подождать хотя бы ещё денёк..."
     tMax 12 "Мама совсем недавно уже ловила меня, когда я подглядывал за ней. Лучше не рисковать лишний раз и подождать хотя бы ещё денёк..."
 
-# game/scripts/story_01/bathroom.rpy:1526
+# game/scripts/story_01/bathroom.rpy:1547
 translate crowdin ev_ann_bath_max_in_shower_9bc7f6bb:
 
     # tMax 05 "Обалдеть можно! Зрелище просто потрясающее... Никогда не перестану восхищаться её потрясающей грудью! Как же мне нравится, когда она ещё и такая мокренькая..."
     tMax 05 "Обалдеть можно! Зрелище просто потрясающее... Никогда не перестану восхищаться её потрясающей грудью! Как же мне нравится, когда она ещё и такая мокренькая..."
 
-# game/scripts/story_01/bathroom.rpy:1538
+# game/scripts/story_01/bathroom.rpy:1559
 translate crowdin ev_ann_bath_max_in_shower_0a12b429:
 
     # tMax 15 "Упс... Как опасно мама повернулась! Может, в другой раз мне повезёт больше..."
     tMax 15 "Упс... Как опасно мама повернулась! Может, в другой раз мне повезёт больше..."
 
-# game/scripts/story_01/bathroom.rpy:1542
+# game/scripts/story_01/bathroom.rpy:1563
 translate crowdin ev_ann_bath_max_in_shower_d37dce7f:
 
     # Ann 00 "Макс, я почти закончила. Сейчас буду вылазить из ванны за полотенцем, так что пока не оборачивайся!"
     Ann 00 "Макс, я почти закончила. Сейчас буду вылазить из ванны за полотенцем, так что пока не оборачивайся!"
 
-# game/scripts/story_01/bathroom.rpy:1543
+# game/scripts/story_01/bathroom.rpy:1564
 translate crowdin ev_ann_bath_max_in_shower_e506b742:
 
     # Max 01 "Не волнуйся, я тоже уже почти всё. Скажешь, когда можно смотреть..."
     Max 01 "Не волнуйся, я тоже уже почти всё. Скажешь, когда можно смотреть..."
 
-# game/scripts/story_01/bathroom.rpy:1548
+# game/scripts/story_01/bathroom.rpy:1569
 translate crowdin ev_ann_bath_max_in_shower_aa796651:
 
     # Ann 10 "Вообще-то, смотреть тут не на что! Вытирайся и иди к себе. А мне ещё нужно волосы высушить феном и так, кое-что ещё по мелочи..."
     Ann 10 "Вообще-то, смотреть тут не на что! Вытирайся и иди к себе. А мне ещё нужно волосы высушить феном и так, кое-что ещё по мелочи..."
 
-# game/scripts/story_01/bathroom.rpy:1549
+# game/scripts/story_01/bathroom.rpy:1570
 translate crowdin ev_ann_bath_max_in_shower_2e172b35:
 
     # Max 04 "Спасибо, что пустила в душ. Ты меня очень выручила."
     Max 04 "Спасибо, что пустила в душ. Ты меня очень выручила."
 
-# game/scripts/story_01/bathroom.rpy:1551
+# game/scripts/story_01/bathroom.rpy:1572
 translate crowdin ev_ann_bath_max_in_shower_af5ab164:
 
     # Ann 12 "За гигиеной, дорогой, следи. Думаю, не нужно объяснять, насколько это важно." nointeract
     Ann 12 "За гигиеной, дорогой, следи. Думаю, не нужно объяснять, насколько это важно." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1571
+# game/scripts/story_01/bathroom.rpy:1592
 translate crowdin ev_ann_bath_voy_e6d96b77:
 
     # tMax 13 "Подглядывая таким образом, ничего интересного я здесь не увижу..." nointeract
     tMax 13 "Подглядывая таким образом, ничего интересного я здесь не увижу..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1575
+# game/scripts/story_01/bathroom.rpy:1596
 translate crowdin ev_ann_bath_voy_4540e23f:
 
     # tMax 14 "Эх... Жаль, что на стеклах есть эти скрывающие полоски. Самое интересное не разглядеть. А если подобраться ближе, то мама наверняка меня заметит..."
     tMax 14 "Эх... Жаль, что на стеклах есть эти скрывающие полоски. Самое интересное не разглядеть. А если подобраться ближе, то мама наверняка меня заметит..."
 
-# game/scripts/story_01/bathroom.rpy:1576
+# game/scripts/story_01/bathroom.rpy:1597
 translate crowdin ev_ann_bath_voy_d9c6dfa5:
 
     # tMax 11 "А вот через заднее окно, как мне кажется, открылся бы просто шикарный вид на ванну! Конечно же дело не в самой ванне, а в том, кто будет её принимать."
     tMax 11 "А вот через заднее окно, как мне кажется, открылся бы просто шикарный вид на ванну! Конечно же дело не в самой ванне, а в том, кто будет её принимать."
 
-# game/scripts/story_01/bathroom.rpy:1577
+# game/scripts/story_01/bathroom.rpy:1598
 translate crowdin ev_ann_bath_voy_d271c0c3:
 
     # tMax 13 "Только вот расположено оно высоковато... Нужно достать что-то, с чего будет удобно подглядывать и что не вызовет, в случае чего, подозрений..."
     tMax 13 "Только вот расположено оно высоковато... Нужно достать что-то, с чего будет удобно подглядывать и что не вызовет, в случае чего, подозрений..."
 
-# game/scripts/story_01/bathroom.rpy:1579
+# game/scripts/story_01/bathroom.rpy:1600
 translate crowdin ev_ann_bath_voy_52d9212e:
 
     # tMax 02 "Возможно, подойдёт лестница, а ещё лучше стремянка. О да, пожалуй, это будет именно то, что нужно!" nointeract
     tMax 02 "Возможно, подойдёт лестница, а ещё лучше стремянка. О да, пожалуй, это будет именно то, что нужно!" nointeract
 
-# game/scripts/story_01/bathroom.rpy:1601
+# game/scripts/story_01/bathroom.rpy:1622
 translate crowdin ev_ann_bath_enter1_a454a8e4:
 
     # tMax 05 "Ох, как горячо! Разумеется, я не про воду, а про самый потрясающий зад на свете! Держите меня семеро..." nointeract
     tMax 05 "Ох, как горячо! Разумеется, я не про воду, а про самый потрясающий зад на свете! Держите меня семеро..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1614
+# game/scripts/story_01/bathroom.rpy:1635
 translate crowdin ev_ann_bath_enter1_23d29837:
 
     # Ann 13 "Макс! Ты почему так тихо ходишь?! {p=2}{nw}"
     Ann 13 "Макс! Ты почему так тихо ходишь?! {p=2}{nw}"
 
-# game/scripts/story_01/bathroom.rpy:1618
+# game/scripts/story_01/bathroom.rpy:1639
 translate crowdin ev_ann_bath_enter1_686755b3:
 
     # Ann 14 "Я же учила тебя стучаться! Что ты здесь забыл?" nointeract
     Ann 14 "Я же учила тебя стучаться! Что ты здесь забыл?" nointeract
 
-# game/scripts/story_01/bathroom.rpy:1624
+# game/scripts/story_01/bathroom.rpy:1645
 translate crowdin ev_ann_bath_enter1_b986331d:
 
     # Ann 14 "Макс! Ты почему так тихо ходишь?! Я же учила тебя стучаться! Что ты здесь забыл?" nointeract
     Ann 14 "Макс! Ты почему так тихо ходишь?! Я же учила тебя стучаться! Что ты здесь забыл?" nointeract
 
-# game/scripts/story_01/bathroom.rpy:1643
+# game/scripts/story_01/bathroom.rpy:1664
 translate crowdin ev_ann_bath_enter2_9e5f1c40:
 
     # tMax 05 "Ух ты, аж завораживает! Мамины водные процедуры могут посоперничать с самыми горячими эротическими роликами! Её большая и упругая грудь сведёт с ума кого угодно..." nointeract
     tMax 05 "Ух ты, аж завораживает! Мамины водные процедуры могут посоперничать с самыми горячими эротическими роликами! Её большая и упругая грудь сведёт с ума кого угодно..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1654
+# game/scripts/story_01/bathroom.rpy:1675
 translate crowdin ev_ann_bath_enter2_b986331d:
 
     # Ann 14 "Макс! Ты почему так тихо ходишь?! Я же учила тебя стучаться! Что ты здесь забыл?" nointeract
     Ann 14 "Макс! Ты почему так тихо ходишь?! Я же учила тебя стучаться! Что ты здесь забыл?" nointeract
 
-# game/scripts/story_01/bathroom.rpy:1672
+# game/scripts/story_01/bathroom.rpy:1693
 translate crowdin ev_ann_bath_enter3_a22da4fb:
 
     # tMax 05 "Похоже, самое интересное закончилось, но смотреть, как мама вытирает своё мокрое и соблазнительное тело не менее приятно! Ох, как же хорошо она выглядит..." nointeract
     tMax 05 "Похоже, самое интересное закончилось, но смотреть, как мама вытирает своё мокрое и соблазнительное тело не менее приятно! Ох, как же хорошо она выглядит..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1683
+# game/scripts/story_01/bathroom.rpy:1704
 translate crowdin ev_ann_bath_enter3_b986331d:
 
     # Ann 14 "Макс! Ты почему так тихо ходишь?! Я же учила тебя стучаться! Что ты здесь забыл?" nointeract
     Ann 14 "Макс! Ты почему так тихо ходишь?! Я же учила тебя стучаться! Что ты здесь забыл?" nointeract
 
-# game/scripts/story_01/bathroom.rpy:1689
+# game/scripts/story_01/bathroom.rpy:1710
 translate crowdin ev_ann_bath_lvl_1_6b8dcb35:
 
     # Ann 10 "Подождут твои дела! Сейчас ванная занята. А теперь выйди и без стука больше не входи!" nointeract
     Ann 10 "Подождут твои дела! Сейчас ванная занята. А теперь выйди и без стука больше не входи!" nointeract
 
-# game/scripts/story_01/bathroom.rpy:1697
+# game/scripts/story_01/bathroom.rpy:1718
 translate crowdin ev_ann_bath_lvl_1_78c31c23:
 
     # Ann 11 "Спасибо, конечно... Но надо хотя бы стучаться, прежде чем входить! Я тут немного занята, поэтому выйди и жди, пока я освобожусь..." nointeract
     Ann 11 "Спасибо, конечно... Но надо хотя бы стучаться, прежде чем входить! Я тут немного занята, поэтому выйди и жди, пока я освобожусь..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1709
+# game/scripts/story_01/bathroom.rpy:1730
 translate crowdin ev_ann_bath_cooldown_49a6f0c7:
 
     # tMax 12 "Совсем недавно я уже пытался подсмотреть за мамой в ванной, но неудачно. Лучше не рисковать лишний раз и подождать хотя бы несколько дней..." nointeract
     tMax 12 "Совсем недавно я уже пытался подсмотреть за мамой в ванной, но неудачно. Лучше не рисковать лишний раз и подождать хотя бы несколько дней..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1711
+# game/scripts/story_01/bathroom.rpy:1732
 translate crowdin ev_ann_bath_cooldown_2e62af53:
 
     # tMax 12 "Совсем недавно я уже пытался подсмотреть за мамой в ванной, но неудачно. Лучше не рисковать лишний раз и подождать хотя бы ещё денёк..." nointeract
     tMax 12 "Совсем недавно я уже пытался подсмотреть за мамой в ванной, но неудачно. Лучше не рисковать лишний раз и подождать хотя бы ещё денёк..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1732
+# game/scripts/story_01/bathroom.rpy:1753
 translate crowdin ev_ann_bath_ladder_01_1d136386:
 
     # tMax 01 "Посмотрим, что она там делает..."
     tMax 01 "Посмотрим, что она там делает..."
 
-# game/scripts/story_01/bathroom.rpy:1736
+# game/scripts/story_01/bathroom.rpy:1757
 translate crowdin ev_ann_bath_ladder_01_59bd320d:
 
     # tMax 03 "По-моему, даже мама балдеет от того, какие у неё сногсшибательные сиськи. Что уж говорить обо мне, тоже буду балдеть, пока ванна наполняется водой..."
     tMax 03 "По-моему, даже мама балдеет от того, какие у неё сногсшибательные сиськи. Что уж говорить обо мне, тоже буду балдеть, пока ванна наполняется водой..."
 
-# game/scripts/story_01/bathroom.rpy:1742
+# game/scripts/story_01/bathroom.rpy:1763
 translate crowdin ev_ann_bath_ladder_01_d2be554f:
 
     # tMax 04 "Ухх... У меня очень горячая мама! Даже жалко, что скоро она ляжет в ванну и наблюдать за ней со стремянки станет уже опасно." nointeract
     tMax 04 "Ухх... У меня очень горячая мама! Даже жалко, что скоро она ляжет в ванну и наблюдать за ней со стремянки станет уже опасно." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1754
-translate crowdin ev_ann_bath_ladder_02_7a419bc9:
+# game/scripts/story_01/bathroom.rpy:1775
+translate crowdin ev_ann_bath_ladder_02_26606d4e:
 
-    # tMax 13 "В это время она уже во всю принимает ванну и запросто может увидеть мою голову в окне. Лучше подсматривать в начале или в конце часа..." nointeract
-    tMax 13 "В это время она уже во всю принимает ванну и запросто может увидеть мою голову в окне. Лучше подсматривать в начале или в конце часа..." nointeract
+    # tMax 13 "В это время она уже вовсю принимает ванну и запросто может увидеть мою голову в окне. Лучше подсматривать в начале или в конце часа..." nointeract
+    tMax 13 "В это время она уже вовсю принимает ванну и запросто может увидеть мою голову в окне. Лучше подсматривать в начале или в конце часа..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1769
+# game/scripts/story_01/bathroom.rpy:1790
 translate crowdin ev_ann_bath_ladder_03_1d136386:
 
     # tMax 01 "Посмотрим, что она там делает..."
     tMax 01 "Посмотрим, что она там делает..."
 
-# game/scripts/story_01/bathroom.rpy:1780
+# game/scripts/story_01/bathroom.rpy:1801
 translate crowdin ev_ann_bath_ladder_03_646c1fd2:
 
     # tMax 04 "Кажется, мама уже скоро покинет ванную комнату, но я ещё успею немного полюбоваться её шикарными формами..." nointeract
     tMax 04 "Кажется, мама уже скоро покинет ванную комнату, но я ещё успею немного полюбоваться её шикарными формами..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1796
+# game/scripts/story_01/bathroom.rpy:1817
 translate crowdin ev_ann_bath_end_and_go_cam_6b48c6f5:
 
     # tMax 01 "Скорее за ноутбук, чтобы любоваться мамой в ванне..."
     tMax 01 "Скорее за ноутбук, чтобы любоваться мамой в ванне..."
 
-# game/scripts/story_01/bathroom.rpy:1808
+# game/scripts/story_01/bathroom.rpy:1829
 translate crowdin ev_lisa_bath_64d4937b:
 
     # tMax 11 "Сейчас ванная комната должна быть занята Лизой..." nointeract
     tMax 11 "Сейчас ванная комната должна быть занята Лизой..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1843
+# game/scripts/story_01/bathroom.rpy:1864
 translate crowdin ev_lisa_bath_voy_e6d96b77:
 
     # tMax 13 "Подглядывая таким образом, ничего интересного я здесь не увижу..." nointeract
     tMax 13 "Подглядывая таким образом, ничего интересного я здесь не увижу..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1847
+# game/scripts/story_01/bathroom.rpy:1868
 translate crowdin ev_lisa_bath_voy_e2979114:
 
     # tMax 14 "Эх... Жаль, что на стеклах есть эти скрывающие полоски. Самое интересное не разглядеть. А если подобраться ближе, то Лиза наверняка меня заметит..."
     tMax 14 "Эх... Жаль, что на стеклах есть эти скрывающие полоски. Самое интересное не разглядеть. А если подобраться ближе, то Лиза наверняка меня заметит..."
 
-# game/scripts/story_01/bathroom.rpy:1848
+# game/scripts/story_01/bathroom.rpy:1869
 translate crowdin ev_lisa_bath_voy_d9c6dfa5:
 
     # tMax 11 "А вот через заднее окно, как мне кажется, открылся бы просто шикарный вид на ванну! Конечно же дело не в самой ванне, а в том, кто будет её принимать."
     tMax 11 "А вот через заднее окно, как мне кажется, открылся бы просто шикарный вид на ванну! Конечно же дело не в самой ванне, а в том, кто будет её принимать."
 
-# game/scripts/story_01/bathroom.rpy:1849
+# game/scripts/story_01/bathroom.rpy:1870
 translate crowdin ev_lisa_bath_voy_d271c0c3:
 
     # tMax 13 "Только вот расположено оно высоковато... Нужно достать что-то, с чего будет удобно подглядывать и что не вызовет, в случае чего, подозрений..."
     tMax 13 "Только вот расположено оно высоковато... Нужно достать что-то, с чего будет удобно подглядывать и что не вызовет, в случае чего, подозрений..."
 
-# game/scripts/story_01/bathroom.rpy:1851
+# game/scripts/story_01/bathroom.rpy:1872
 translate crowdin ev_lisa_bath_voy_52d9212e:
 
     # tMax 02 "Возможно, подойдёт лестница, а ещё лучше стремянка. О да, пожалуй, это будет именно то, что нужно!" nointeract
     tMax 02 "Возможно, подойдёт лестница, а ещё лучше стремянка. О да, пожалуй, это будет именно то, что нужно!" nointeract
 
-# game/scripts/story_01/bathroom.rpy:1872
+# game/scripts/story_01/bathroom.rpy:1893
 translate crowdin ev_lisa_bath_enter1_e70b6691:
 
     # tMax 05 "Лиза как раз собирается принимать ванну... О да, моя младшая сестрёнка хороша, а её голенькие сисечки, так особенно!" nointeract
     tMax 05 "Лиза как раз собирается принимать ванну... О да, моя младшая сестрёнка хороша, а её голенькие сисечки, так особенно!" nointeract
 
-# game/scripts/story_01/bathroom.rpy:1882
+# game/scripts/story_01/bathroom.rpy:1903
 translate crowdin ev_lisa_bath_enter1_3ec7f598:
 
     # Lisa 14 "Макс! А постучаться?! Я же не одета!!! {p=2}{nw}"
     Lisa 14 "Макс! А постучаться?! Я же не одета!!! {p=2}{nw}"
 
-# game/scripts/story_01/bathroom.rpy:1886
+# game/scripts/story_01/bathroom.rpy:1907
 translate crowdin ev_lisa_bath_enter1_9306fa3f:
 
     # Lisa 15 "Быстро выйди отсюда и жди, пока я не освобожу ванную комнату!" nointeract
     Lisa 15 "Быстро выйди отсюда и жди, пока я не освобожу ванную комнату!" nointeract
 
-# game/scripts/story_01/bathroom.rpy:1891
+# game/scripts/story_01/bathroom.rpy:1912
 translate crowdin ev_lisa_bath_enter1_740e05fa:
 
     # Lisa 14 "Макс! А постучаться?! Я же не одета!!! Быстро выйди отсюда и жди, пока я не освобожу ванную комнату!" nointeract
     Lisa 14 "Макс! А постучаться?! Я же не одета!!! Быстро выйди отсюда и жди, пока я не освобожу ванную комнату!" nointeract
 
-# game/scripts/story_01/bathroom.rpy:1909
+# game/scripts/story_01/bathroom.rpy:1930
 translate crowdin ev_lisa_bath_enter2_db8d5715:
 
     # tMax 05 "Ох, вот это повезло! Лиза демонстрирует свои прелестные сисечки словно специально! Разумеется, она не знает, что я смотрю, а то крику бы было..." nointeract
     tMax 05 "Ох, вот это повезло! Лиза демонстрирует свои прелестные сисечки словно специально! Разумеется, она не знает, что я смотрю, а то крику бы было..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1918
+# game/scripts/story_01/bathroom.rpy:1939
 translate crowdin ev_lisa_bath_enter2_740e05fa:
 
     # Lisa 14 "Макс! А постучаться?! Я же не одета!!! Быстро выйди отсюда и жди, пока я не освобожу ванную комнату!" nointeract
     Lisa 14 "Макс! А постучаться?! Я же не одета!!! Быстро выйди отсюда и жди, пока я не освобожу ванную комнату!" nointeract
 
-# game/scripts/story_01/bathroom.rpy:1935
+# game/scripts/story_01/bathroom.rpy:1956
 translate crowdin ev_lisa_bath_enter3_5c2fb3ef:
 
     # tMax 05 "Эх, вот и кончились водные процедуры... И с этой классной попкой я живу в одной комнате! Красота..." nointeract
     tMax 05 "Эх, вот и кончились водные процедуры... И с этой классной попкой я живу в одной комнате! Красота..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1944
+# game/scripts/story_01/bathroom.rpy:1965
 translate crowdin ev_lisa_bath_enter3_740e05fa:
 
     # Lisa 14 "Макс! А постучаться?! Я же не одета!!! Быстро выйди отсюда и жди, пока я не освобожу ванную комнату!" nointeract
     Lisa 14 "Макс! А постучаться?! Я же не одета!!! Быстро выйди отсюда и жди, пока я не освобожу ванную комнату!" nointeract
 
-# game/scripts/story_01/bathroom.rpy:1950
+# game/scripts/story_01/bathroom.rpy:1971
 translate crowdin ev_lisa_bath_lvl_1_dd12305b:
 
     # Lisa 10 "Перебьёшься... И хватит пялиться! Если не уйдёшь, то я всё маме расскажу!" nointeract
     Lisa 10 "Перебьёшься... И хватит пялиться! Если не уйдёшь, то я всё маме расскажу!" nointeract
 
-# game/scripts/story_01/bathroom.rpy:1957
+# game/scripts/story_01/bathroom.rpy:1978
 translate crowdin ev_lisa_bath_lvl_1_094540f3:
 
     # Lisa 11 "И что?! Меня теперь из-за этого стоять и разглядывать можно?! Уходи давай!" nointeract
     Lisa 11 "И что?! Меня теперь из-за этого стоять и разглядывать можно?! Уходи давай!" nointeract
 
-# game/scripts/story_01/bathroom.rpy:1969
+# game/scripts/story_01/bathroom.rpy:1990
 translate crowdin ev_lisa_bath_cooldown_8d07e541:
 
     # tMax 12 "Совсем недавно я уже пытался подсмотреть за Лизой в ванной, но неудачно. Лучше не рисковать лишний раз и подождать хотя бы несколько дней..." nointeract
     tMax 12 "Совсем недавно я уже пытался подсмотреть за Лизой в ванной, но неудачно. Лучше не рисковать лишний раз и подождать хотя бы несколько дней..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1971
+# game/scripts/story_01/bathroom.rpy:1992
 translate crowdin ev_lisa_bath_cooldown_182c2e48:
 
     # tMax 12 "Совсем недавно я уже пытался подсмотреть за Лизой в ванной, но неудачно. Лучше не рисковать лишний раз и подождать хотя бы ещё денёк..." nointeract
     tMax 12 "Совсем недавно я уже пытался подсмотреть за Лизой в ванной, но неудачно. Лучше не рисковать лишний раз и подождать хотя бы ещё денёк..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:1992
+# game/scripts/story_01/bathroom.rpy:2013
 translate crowdin ev_lisa_bath_ladder_01_1d136386:
 
     # tMax 01 "Посмотрим, что она там делает..."
     tMax 01 "Посмотрим, что она там делает..."
 
-# game/scripts/story_01/bathroom.rpy:1996
+# game/scripts/story_01/bathroom.rpy:2017
 translate crowdin ev_lisa_bath_ladder_01_ea1a4b52:
 
     # tMax 03 "Да, Лиза, ты правильно делаешь... Пока ванна наполняется водой, нужно не спеша и эротично раздеваться перед зеркалом, на радость своему брату."
     tMax 03 "Да, Лиза, ты правильно делаешь... Пока ванна наполняется водой, нужно не спеша и эротично раздеваться перед зеркалом, на радость своему брату."
 
-# game/scripts/story_01/bathroom.rpy:2002
+# game/scripts/story_01/bathroom.rpy:2023
 translate crowdin ev_lisa_bath_ladder_01_4723cc1b:
 
     # tMax 04 "Да уж... Красавица, что тут ещё сказать! Жаль, что она вот-вот начнёт принимать ванну и наверняка заметит меня в окне, если я продолжу всё так же бессовестно глазеть на неё со стремянки." nointeract
     tMax 04 "Да уж... Красавица, что тут ещё сказать! Жаль, что она вот-вот начнёт принимать ванну и наверняка заметит меня в окне, если я продолжу всё так же бессовестно глазеть на неё со стремянки." nointeract
 
-# game/scripts/story_01/bathroom.rpy:2015
-translate crowdin ev_lisa_bath_ladder_02_7a419bc9:
+# game/scripts/story_01/bathroom.rpy:2036
+translate crowdin ev_lisa_bath_ladder_02_26606d4e:
 
-    # tMax 13 "В это время она уже во всю принимает ванну и запросто может увидеть мою голову в окне. Лучше подсматривать в начале или в конце часа..." nointeract
-    tMax 13 "В это время она уже во всю принимает ванну и запросто может увидеть мою голову в окне. Лучше подсматривать в начале или в конце часа..." nointeract
+    # tMax 13 "В это время она уже вовсю принимает ванну и запросто может увидеть мою голову в окне. Лучше подсматривать в начале или в конце часа..." nointeract
+    tMax 13 "В это время она уже вовсю принимает ванну и запросто может увидеть мою голову в окне. Лучше подсматривать в начале или в конце часа..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:2029
+# game/scripts/story_01/bathroom.rpy:2050
 translate crowdin ev_lisa_bath_ladder_03_1d136386:
 
     # tMax 01 "Посмотрим, что она там делает..."
     tMax 01 "Посмотрим, что она там делает..."
 
-# game/scripts/story_01/bathroom.rpy:2043
+# game/scripts/story_01/bathroom.rpy:2064
 translate crowdin ev_lisa_bath_ladder_03_820a01bf:
 
     # tMax 04 "Похоже, что Лиза в скором времени покинет ванную комнату, но я всё равно успею хорошенько насладиться тем, что мне отсюда видно..." nointeract
     tMax 04 "Похоже, что Лиза в скором времени покинет ванную комнату, но я всё равно успею хорошенько насладиться тем, что мне отсюда видно..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:2058
+# game/scripts/story_01/bathroom.rpy:2079
 translate crowdin ev_lisa_bath_mb_from_mirror_5330bd2f:
 
     # tMax 06 "О да, сработало!!! Теперь у нас в семье на одну шалунью стало больше! Не зря я всё-таки рискнул залезть в её шортики сегодня утром, хе-хе."
     tMax 06 "О да, сработало!!! Теперь у нас в семье на одну шалунью стало больше! Не зря я всё-таки рискнул залезть в её шортики сегодня утром, хе-хе."
 
-# game/scripts/story_01/bathroom.rpy:2060
+# game/scripts/story_01/bathroom.rpy:2081
 translate crowdin ev_lisa_bath_mb_from_mirror_2955f2b4:
 
     # tMax 04 "Как же приятно, что я знаю такой большой секретик моей маленькой сестрёнки. Собственно, как и то, что это я приложил к нему руку, да ещё и во всех смыслах..." nointeract
     tMax 04 "Как же приятно, что я знаю такой большой секретик моей маленькой сестрёнки. Собственно, как и то, что это я приложил к нему руку, да ещё и во всех смыслах..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:2071
+# game/scripts/story_01/bathroom.rpy:2092
 translate crowdin ev_lisa_bath_mb_from_mirror_41425d3e:
 
     # tMax 04 "Фух... А я боялся, что Лиза так и не порадует меня своими шалостями в ванной. Обошлось и видеть это так мило..." nointeract
     tMax 04 "Фух... А я боялся, что Лиза так и не порадует меня своими шалостями в ванной. Обошлось и видеть это так мило..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:2085
+# game/scripts/story_01/bathroom.rpy:2106
 translate crowdin ev_lisa_bath_end_and_go_cam_56dcc15a:
 
     # tMax 01 "Скорее за ноутбук, чтобы любоваться Лизой в ванне..."
     tMax 01 "Скорее за ноутбук, чтобы любоваться Лизой в ванне..."
 
-# game/scripts/story_01/bathroom.rpy:2097
+# game/scripts/story_01/bathroom.rpy:2118
 translate crowdin ev_alice_bath_8f9443ee:
 
     # tMax 11 "Сейчас ванная комната должна быть занята Алисой..." nointeract
     tMax 11 "Сейчас ванная комната должна быть занята Алисой..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:2138
+# game/scripts/story_01/bathroom.rpy:2159
 translate crowdin ev_alice_bath_voy_e6d96b77:
 
     # tMax 13 "Подглядывая таким образом, ничего интересного я здесь не увижу..." nointeract
     tMax 13 "Подглядывая таким образом, ничего интересного я здесь не увижу..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:2142
+# game/scripts/story_01/bathroom.rpy:2163
 translate crowdin ev_alice_bath_voy_80965e86:
 
     # tMax 14 "Эх... Жаль, что на стеклах есть эти скрывающие полоски. Самое интересное не разглядеть. А если подобраться ближе, то Алиса наверняка меня заметит..."
     tMax 14 "Эх... Жаль, что на стеклах есть эти скрывающие полоски. Самое интересное не разглядеть. А если подобраться ближе, то Алиса наверняка меня заметит..."
 
-# game/scripts/story_01/bathroom.rpy:2143
+# game/scripts/story_01/bathroom.rpy:2164
 translate crowdin ev_alice_bath_voy_d9c6dfa5:
 
     # tMax 11 "А вот через заднее окно, как мне кажется, открылся бы просто шикарный вид на ванну! Конечно же дело не в самой ванне, а в том, кто будет её принимать."
     tMax 11 "А вот через заднее окно, как мне кажется, открылся бы просто шикарный вид на ванну! Конечно же дело не в самой ванне, а в том, кто будет её принимать."
 
-# game/scripts/story_01/bathroom.rpy:2144
+# game/scripts/story_01/bathroom.rpy:2165
 translate crowdin ev_alice_bath_voy_d271c0c3:
 
     # tMax 13 "Только вот расположено оно высоковато... Нужно достать что-то, с чего будет удобно подглядывать и что не вызовет, в случае чего, подозрений..."
     tMax 13 "Только вот расположено оно высоковато... Нужно достать что-то, с чего будет удобно подглядывать и что не вызовет, в случае чего, подозрений..."
 
-# game/scripts/story_01/bathroom.rpy:2146
+# game/scripts/story_01/bathroom.rpy:2167
 translate crowdin ev_alice_bath_voy_52d9212e:
 
     # tMax 02 "Возможно, подойдёт лестница, а ещё лучше стремянка. О да, пожалуй, это будет именно то, что нужно!" nointeract
     tMax 02 "Возможно, подойдёт лестница, а ещё лучше стремянка. О да, пожалуй, это будет именно то, что нужно!" nointeract
 
-# game/scripts/story_01/bathroom.rpy:2168
+# game/scripts/story_01/bathroom.rpy:2191
 translate crowdin ev_alice_bath_enter1_65b6a0d3:
 
     # tMax 05 "Вот это повезло! Алиса как раз собирается принять ванну... Её шикарная фигура меня просто завораживает! Так бы любовался и любовался..." nointeract
     tMax 05 "Вот это повезло! Алиса как раз собирается принять ванну... Её шикарная фигура меня просто завораживает! Так бы любовался и любовался..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:2181
+# game/scripts/story_01/bathroom.rpy:2204
 translate crowdin ev_alice_bath_enter1_148b7501:
 
     # Alice 14 "Вот чёрт! Макс, ты зачем припёрся?! Занято тут!!! {p=2}{nw}"
     Alice 14 "Вот чёрт! Макс, ты зачем припёрся?! Занято тут!!! {p=2}{nw}"
 
-# game/scripts/story_01/bathroom.rpy:2185
+# game/scripts/story_01/bathroom.rpy:2208
 translate crowdin ev_alice_bath_enter1_8676de9a:
 
     # Alice 15 "Чтобы больше я тебя здесь не видела в такое позднее время!" nointeract
     Alice 15 "Чтобы больше я тебя здесь не видела в такое позднее время!" nointeract
 
-# game/scripts/story_01/bathroom.rpy:2191
+# game/scripts/story_01/bathroom.rpy:2214
 translate crowdin ev_alice_bath_enter1_98e8db66:
 
     # Alice 14 "Вот чёрт! Макс, ты зачем припёрся?! Занято тут!!! Чтобы больше я тебя здесь не видела в такое позднее время!" nointeract
     Alice 14 "Вот чёрт! Макс, ты зачем припёрся?! Занято тут!!! Чтобы больше я тебя здесь не видела в такое позднее время!" nointeract
 
-# game/scripts/story_01/bathroom.rpy:2213
+# game/scripts/story_01/bathroom.rpy:2238
 translate crowdin ev_alice_bath_enter2_ee72b15b:
 
     # tMax 05 "Опа! Кажется, Алиса снова решила разбавить пребывание в ванне кое-чем «весёленьким». Какая красота..." nointeract
     tMax 05 "Опа! Кажется, Алиса снова решила разбавить пребывание в ванне кое-чем «весёленьким». Какая красота..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:2225
+# game/scripts/story_01/bathroom.rpy:2250
 translate crowdin ev_alice_bath_enter2_59267b2d:
 
     # tMax 06 "Ухх... Не каждый день увидишь, как сестрёнка ласкает свою киску лёжа в ванне! Ещё бы пена самое интересное так сильно не скрывала и было бы обалденное шоу..." nointeract
     tMax 06 "Ухх... Не каждый день увидишь, как сестрёнка ласкает свою киску лёжа в ванне! Ещё бы пена самое интересное так сильно не скрывала и было бы обалденное шоу..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:2235
+# game/scripts/story_01/bathroom.rpy:2260
 translate crowdin ev_alice_bath_enter2_03814bc8:
 
     # Alice 17 "Вот чёрт, Макс!!! Ты что здесь делаешь?! Пошёл вон отсюда, я принимаю ванну!"
     Alice 17 "Вот чёрт, Макс!!! Ты что здесь делаешь?! Пошёл вон отсюда, я принимаю ванну!"
 
-# game/scripts/story_01/bathroom.rpy:2236
+# game/scripts/story_01/bathroom.rpy:2261
 translate crowdin ev_alice_bath_enter2_302e2099:
 
     # Max 02 "Да?! А мне показалось..."
     Max 02 "Да?! А мне показалось..."
 
-# game/scripts/story_01/bathroom.rpy:2237
+# game/scripts/story_01/bathroom.rpy:2262
 translate crowdin ev_alice_bath_enter2_8a20549b:
 
     # Alice 16 "Вот именно, что показалось, Макс! Вали отсюда, если не хочешь, чтобы я нажаловалась на тебя маме..."
     Alice 16 "Вот именно, что показалось, Макс! Вали отсюда, если не хочешь, чтобы я нажаловалась на тебя маме..."
 
-# game/scripts/story_01/bathroom.rpy:2238
+# game/scripts/story_01/bathroom.rpy:2263
 translate crowdin ev_alice_bath_enter2_277924f2:
 
     # Max 01 "Тогда она может узнать кое-что и о тебе!"
     Max 01 "Тогда она может узнать кое-что и о тебе!"
 
-# game/scripts/story_01/bathroom.rpy:2240
+# game/scripts/story_01/bathroom.rpy:2265
 translate crowdin ev_alice_bath_enter2_406ee90c:
 
     # Alice 15 "Какой же ты... И перестань на меня глазеть! Вали отсюда!!! " nointeract
     Alice 15 "Какой же ты... И перестань на меня глазеть! Вали отсюда!!! " nointeract
 
-# game/scripts/story_01/bathroom.rpy:2255
+# game/scripts/story_01/bathroom.rpy:2280
 translate crowdin ev_alice_bath_enter2_51a75ca4:
 
     # tMax 05 "Черт возьми! Она меня что, специально дразнит своей мокренькой грудью? Может моя старшая сестрёнка и стерва, но какая же она горячая! Очень сексуальна..." nointeract
     tMax 05 "Черт возьми! Она меня что, специально дразнит своей мокренькой грудью? Может моя старшая сестрёнка и стерва, но какая же она горячая! Очень сексуальна..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:2266
+# game/scripts/story_01/bathroom.rpy:2291
 translate crowdin ev_alice_bath_enter2_98e8db66:
 
     # Alice 14 "Вот чёрт! Макс, ты зачем припёрся?! Занято тут!!! Чтобы больше я тебя здесь не видела в такое позднее время!" nointeract
     Alice 14 "Вот чёрт! Макс, ты зачем припёрся?! Занято тут!!! Чтобы больше я тебя здесь не видела в такое позднее время!" nointeract
 
-# game/scripts/story_01/bathroom.rpy:2284
+# game/scripts/story_01/bathroom.rpy:2311
 translate crowdin ev_alice_bath_enter3_a79315d7:
 
     # tMax 05 "Эх, Алиса уже вытирается... Единственное, что напоследок остаётся сделать, это насладиться видом её бесподобных сисечек!" nointeract
     tMax 05 "Эх, Алиса уже вытирается... Единственное, что напоследок остаётся сделать, это насладиться видом её бесподобных сисечек!" nointeract
 
-# game/scripts/story_01/bathroom.rpy:2295
+# game/scripts/story_01/bathroom.rpy:2322
 translate crowdin ev_alice_bath_enter3_98e8db66:
 
     # Alice 14 "Вот чёрт! Макс, ты зачем припёрся?! Занято тут!!! Чтобы больше я тебя здесь не видела в такое позднее время!" nointeract
     Alice 14 "Вот чёрт! Макс, ты зачем припёрся?! Занято тут!!! Чтобы больше я тебя здесь не видела в такое позднее время!" nointeract
 
-# game/scripts/story_01/bathroom.rpy:2301
+# game/scripts/story_01/bathroom.rpy:2328
 translate crowdin ev_alice_bath_lvl_1_bdbba955:
 
     # Alice 15 "А ты, видимо, стоять и пялиться будешь в это время, да? У меня даже сил нет с тобой сюсюкаться, просто утоплю. Иди-ка сюда..." nointeract
     Alice 15 "А ты, видимо, стоять и пялиться будешь в это время, да? У меня даже сил нет с тобой сюсюкаться, просто утоплю. Иди-ка сюда..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:2308
+# game/scripts/story_01/bathroom.rpy:2335
 translate crowdin ev_alice_bath_lvl_1_fefae070:
 
     # Alice 11 "Обойдёшься, рожа ты нахальная! Живо выйди и больше не пугай меня, а то отпинаю..." nointeract
     Alice 11 "Обойдёшься, рожа ты нахальная! Живо выйди и больше не пугай меня, а то отпинаю..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:2320
+# game/scripts/story_01/bathroom.rpy:2347
 translate crowdin ev_alice_bath_cooldown_53452278:
 
     # tMax 12 "Совсем недавно я уже пытался подсмотреть за Алисой в ванной, но неудачно. Лучше не рисковать лишний раз и подождать хотя бы несколько дней..." nointeract
     tMax 12 "Совсем недавно я уже пытался подсмотреть за Алисой в ванной, но неудачно. Лучше не рисковать лишний раз и подождать хотя бы несколько дней..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:2322
+# game/scripts/story_01/bathroom.rpy:2349
 translate crowdin ev_alice_bath_cooldown_eda53f94:
 
     # tMax 12 "Совсем недавно я уже пытался подсмотреть за Алисой в ванной, но неудачно. Лучше не рисковать лишний раз и подождать хотя бы ещё денёк..." nointeract
     tMax 12 "Совсем недавно я уже пытался подсмотреть за Алисой в ванной, но неудачно. Лучше не рисковать лишний раз и подождать хотя бы ещё денёк..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:2343
+# game/scripts/story_01/bathroom.rpy:2370
 translate crowdin ev_alice_bath_ladder_01_1d136386:
 
     # tMax 01 "Посмотрим, что она там делает..."
     tMax 01 "Посмотрим, что она там делает..."
 
-# game/scripts/story_01/bathroom.rpy:2348
+# game/scripts/story_01/bathroom.rpy:2375
 translate crowdin ev_alice_bath_ladder_01_c102d747:
 
     # tMax 03 "Алиса любуется собой перед зеркалом, пока ванна наполняется водой. Наблюдать за её полуголым и сексуальным телом - одно удовольствие..."
     tMax 03 "Алиса любуется собой перед зеркалом, пока ванна наполняется водой. Наблюдать за её полуголым и сексуальным телом - одно удовольствие..."
 
-# game/scripts/story_01/bathroom.rpy:2367
+# game/scripts/story_01/bathroom.rpy:2394
 translate crowdin ev_alice_bath_ladder_01_7d0f3c5c:
 
     # tMax 04 "Ммм... Попкой крутит и так, и этак! Даже жалко, что она вот-вот будет скрыта под водой в ванне и со стремянки я уже за ней не полюбуюсь." nointeract
     tMax 04 "Ммм... Попкой крутит и так, и этак! Даже жалко, что она вот-вот будет скрыта под водой в ванне и со стремянки я уже за ней не полюбуюсь." nointeract
 
-# game/scripts/story_01/bathroom.rpy:2380
-translate crowdin ev_alice_bath_ladder_02_7a419bc9:
+# game/scripts/story_01/bathroom.rpy:2407
+translate crowdin ev_alice_bath_ladder_02_26606d4e:
 
-    # tMax 13 "В это время она уже во всю принимает ванну и запросто может увидеть мою голову в окне. Лучше подсматривать в начале или в конце часа..." nointeract
-    tMax 13 "В это время она уже во всю принимает ванну и запросто может увидеть мою голову в окне. Лучше подсматривать в начале или в конце часа..." nointeract
+    # tMax 13 "В это время она уже вовсю принимает ванну и запросто может увидеть мою голову в окне. Лучше подсматривать в начале или в конце часа..." nointeract
+    tMax 13 "В это время она уже вовсю принимает ванну и запросто может увидеть мою голову в окне. Лучше подсматривать в начале или в конце часа..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:2395
+# game/scripts/story_01/bathroom.rpy:2422
 translate crowdin ev_alice_bath_ladder_03_1d136386:
 
     # tMax 01 "Посмотрим, что она там делает..."
     tMax 01 "Посмотрим, что она там делает..."
 
-# game/scripts/story_01/bathroom.rpy:2406
+# game/scripts/story_01/bathroom.rpy:2433
 translate crowdin ev_alice_bath_ladder_03_7eb7df26:
 
     # tMax 04 "Похоже, всё идёт к тому, что Алиса скоро покинет ванную комнату, а я напоследок ещё успею поглазеть на её симпатичные сисечки..." nointeract
     tMax 04 "Похоже, всё идёт к тому, что Алиса скоро покинет ванную комнату, а я напоследок ещё успею поглазеть на её симпатичные сисечки..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:2420
+# game/scripts/story_01/bathroom.rpy:2444
+translate crowdin ev_alice_bath_ladder_03_e133c85f:
+
+    # tMax 12 "Алиса всё ещё обижена на меня! Лучше не тревожить её лишний раз, пока у нас всё не наладится..." nointeract
+    tMax 12 "Алиса всё ещё обижена на меня! Лучше не тревожить её лишний раз, пока у нас всё не наладится..." nointeract
+
+# game/scripts/story_01/bathroom.rpy:2458
 translate crowdin ev_alice_bath_end_and_go_cam_b7fad434:
 
     # tMax 01 "Скорее за ноутбук, чтобы любоваться Алисой в ванне..."
     tMax 01 "Скорее за ноутбук, чтобы любоваться Алисой в ванне..."
 
-# game/scripts/story_01/bathroom.rpy:2434
+# game/scripts/story_01/bathroom.rpy:2472
 translate crowdin ev_max_bath_68c11190:
 
     # tMax 07 "Всё-таки чистым быть намного лучше. Особенно, когда есть такая шикарная ванна..." nointeract
     tMax 07 "Всё-таки чистым быть намного лучше. Особенно, когда есть такая шикарная ванна..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:2448
+# game/scripts/story_01/bathroom.rpy:2486
 translate crowdin ev_075_3395896e:
 
     # tMax 03 "Вот куда бы я обязательно заглянул перед сном, так это в ванную комнату к Алисе..."
     tMax 03 "Вот куда бы я обязательно заглянул перед сном, так это в ванную комнату к Алисе..."
 
-# game/scripts/story_01/bathroom.rpy:2453
+# game/scripts/story_01/bathroom.rpy:2491
 translate crowdin ev_075_31a0ea7c:
 
     # tMax 01 "У меня заодно и оправдание, если что, есть... Я зайду проверить, не курит ли она по новой травку, как днём. На деле я на её сиськи хочу поглазеть и чтобы мне точно за это ничего не было..." nointeract
     tMax 01 "У меня заодно и оправдание, если что, есть... Я зайду проверить, не курит ли она по новой травку, как днём. На деле я на её сиськи хочу поглазеть и чтобы мне точно за это ничего не было..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:2461
+# game/scripts/story_01/bathroom.rpy:2499
 translate crowdin ev_075_d41d1032:
 
     # tMax 13 "Хм... Что это с Алисой? Она так жарко дышит и постанывает... Нужно проверить всё ли в порядке!" nointeract
     tMax 13 "Хм... Что это с Алисой? Она так жарко дышит и постанывает... Нужно проверить всё ли в порядке!" nointeract
 
-# game/scripts/story_01/bathroom.rpy:2466
+# game/scripts/story_01/bathroom.rpy:2504
 translate crowdin ev_075_125a706d:
 
     # tMax 06 "Ух ты! Не каждый день увидишь, как сестрёнка ласкает свою киску лёжа в ванне! Ещё бы пена самое интересное так сильно не скрывала и было бы обалденное шоу..."
     tMax 06 "Ух ты! Не каждый день увидишь, как сестрёнка ласкает свою киску лёжа в ванне! Ещё бы пена самое интересное так сильно не скрывала и было бы обалденное шоу..."
 
-# game/scripts/story_01/bathroom.rpy:2473
+# game/scripts/story_01/bathroom.rpy:2511
 translate crowdin ev_075_03814bc8:
 
     # Alice 17 "Вот чёрт, Макс!!! Ты что здесь делаешь?! Пошёл вон отсюда, я принимаю ванну!"
     Alice 17 "Вот чёрт, Макс!!! Ты что здесь делаешь?! Пошёл вон отсюда, я принимаю ванну!"
 
-# game/scripts/story_01/bathroom.rpy:2474
+# game/scripts/story_01/bathroom.rpy:2512
 translate crowdin ev_075_10689b3e:
 
     # Max 02 "Так вот как её надо принимать! Не знал..."
     Max 02 "Так вот как её надо принимать! Не знал..."
 
-# game/scripts/story_01/bathroom.rpy:2475
+# game/scripts/story_01/bathroom.rpy:2513
 translate crowdin ev_075_600f28d5:
 
     # Alice 16 "Ты ещё и ехидничаешь! Ну всё... За такую наглость я сдам тебя маме завтра. Пусть все знают, какой ты придурок!"
     Alice 16 "Ты ещё и ехидничаешь! Ну всё... За такую наглость я сдам тебя маме завтра. Пусть все знают, какой ты придурок!"
 
-# game/scripts/story_01/bathroom.rpy:2476
+# game/scripts/story_01/bathroom.rpy:2514
 translate crowdin ev_075_045b3a93:
 
     # Max 12 "А если я верну тебе деньги, которые взял за молчание о травке?"
     Max 12 "А если я верну тебе деньги, которые взял за молчание о травке?"
 
-# game/scripts/story_01/bathroom.rpy:2477
+# game/scripts/story_01/bathroom.rpy:2515
 translate crowdin ev_075_ade92a5f:
 
     # Alice 11 "Ага, думаешь, я ничего не скажу, если ты вернёшь мои деньги? Для этого придётся вернуть больше на $10, а то и на все $20 за моральный ущерб."
     Alice 11 "Ага, думаешь, я ничего не скажу, если ты вернёшь мои деньги? Для этого придётся вернуть больше на $10, а то и на все $20 за моральный ущерб."
 
-# game/scripts/story_01/bathroom.rpy:2478
+# game/scripts/story_01/bathroom.rpy:2516
 translate crowdin ev_075_af49a137:
 
     # Max 11 "Не вопрос. Но мама узнает про травку, уж извини."
     Max 11 "Не вопрос. Но мама узнает про травку, уж извини."
 
-# game/scripts/story_01/bathroom.rpy:2479
+# game/scripts/story_01/bathroom.rpy:2517
 translate crowdin ev_075_09e7bb8f:
 
     # Alice 14 "Эй! Ты офигел?! Припёрся ко мне в ванную глазеть, а мне же ещё и в итоге влетит что ли?"
     Alice 14 "Эй! Ты офигел?! Припёрся ко мне в ванную глазеть, а мне же ещё и в итоге влетит что ли?"
 
-# game/scripts/story_01/bathroom.rpy:2480
+# game/scripts/story_01/bathroom.rpy:2518
 translate crowdin ev_075_9394797e:
 
     # Max 04 "Никому не влетит, если мы тихо-мирно разойдёмся. Как тебе такое предложение?"
     Max 04 "Никому не влетит, если мы тихо-мирно разойдёмся. Как тебе такое предложение?"
 
-# game/scripts/story_01/bathroom.rpy:2481
+# game/scripts/story_01/bathroom.rpy:2519
 translate crowdin ev_075_50946c84:
 
     # Alice 15 "Вот ты... Ладно, меня устраивает, но только, если ты уже перестанешь на меня глазеть и свалишь отсюда, наконец! И не смей больше заходить ко мне без стука, а то урою..."
     Alice 15 "Вот ты... Ладно, меня устраивает, но только, если ты уже перестанешь на меня глазеть и свалишь отсюда, наконец! И не смей больше заходить ко мне без стука, а то урою..."
 
-# game/scripts/story_01/bathroom.rpy:2482
+# game/scripts/story_01/bathroom.rpy:2520
 translate crowdin ev_075_ff649236:
 
     # Max 01 "Уже ухожу, сестрёнка. Ты, кстати, очень красиво смотрелась, когда ласкала себя. Мне понравилось!"
     Max 01 "Уже ухожу, сестрёнка. Ты, кстати, очень красиво смотрелась, когда ласкала себя. Мне понравилось!"
 
-# game/scripts/story_01/bathroom.rpy:2484
+# game/scripts/story_01/bathroom.rpy:2522
 translate crowdin ev_075_4bf8eaae:
 
     # Alice 12 "Да пошёл ты, Макс! Извращенец, блин. Вали!!!" nointeract
     Alice 12 "Да пошёл ты, Макс! Извращенец, блин. Вали!!!" nointeract
 
-# game/scripts/story_01/bathroom.rpy:2489
+# game/scripts/story_01/bathroom.rpy:2527
 translate crowdin ev_075_0c297122:
 
     # tMax 03 "А ведь Алиса могла бы офигенно смотреться в каких-нибудь развратных веб-трансляциях! Всё прикольнее, чем этот её блог..."
     tMax 03 "А ведь Алиса могла бы офигенно смотреться в каких-нибудь развратных веб-трансляциях! Всё прикольнее, чем этот её блог..."
 
-# game/scripts/story_01/bathroom.rpy:2490
+# game/scripts/story_01/bathroom.rpy:2528
 translate crowdin ev_075_2ed10f0c:
 
     # tMax 01 "Народ с радостью будет платить, если она будет так же страстно, как в ванне, ласкать себя на камеру. Чёрт, да я и сам бы за это заплатил, если бы у меня были лишние деньги!"
     tMax 01 "Народ с радостью будет платить, если она будет так же страстно, как в ванне, ласкать себя на камеру. Чёрт, да я и сам бы за это заплатил, если бы у меня были лишние деньги!"
 
-# game/scripts/story_01/bathroom.rpy:2493
+# game/scripts/story_01/bathroom.rpy:2531
 translate crowdin ev_075_21ce2aab:
 
     # tMax 13 "Как бы мне умудриться её надоумить на это? Хотя, надоумить-то легко, а вот убедить... Это будет непросто при наших нынешних взаимоотношениях. Это уж точно..."
     tMax 13 "Как бы мне умудриться её надоумить на это? Хотя, надоумить-то легко, а вот убедить... Это будет непросто при наших нынешних взаимоотношениях. Это уж точно..."
 
-# game/scripts/story_01/bathroom.rpy:2494
+# game/scripts/story_01/bathroom.rpy:2532
 translate crowdin ev_075_aa9e97a1:
 
     # tMax 11 "Может, раз Алиса сильно боится пауков, то я мог бы как-то использовать это знание, чтобы улучшить наши взаимоотношения? Стоит попробовать..."
     tMax 11 "Может, раз Алиса сильно боится пауков, то я мог бы как-то использовать это знание, чтобы улучшить наши взаимоотношения? Стоит попробовать..."
 
-# game/scripts/story_01/bathroom.rpy:2495
+# game/scripts/story_01/bathroom.rpy:2533
 translate crowdin ev_075_7bc19ad8:
 
     # tMax 12 "И даже если всё получится, то я не исключаю, что мне потребуется изучить какие-нибудь курсы эффективного общения, чтобы она прониклась моей идеей с веб-трансляциями."
     tMax 12 "И даже если всё получится, то я не исключаю, что мне потребуется изучить какие-нибудь курсы эффективного общения, чтобы она прониклась моей идеей с веб-трансляциями."
 
-# game/scripts/story_01/bathroom.rpy:2496
+# game/scripts/story_01/bathroom.rpy:2534
 translate crowdin ev_075_c23ab65b:
 
     # tMax 13 "Такие курсы в любом случае пойдут мне на пользу, но только если появятся лишние деньги..."
     tMax 13 "Такие курсы в любом случае пойдут мне на пользу, но только если появятся лишние деньги..."
 
-# game/scripts/story_01/bathroom.rpy:2508
+# game/scripts/story_01/bathroom.rpy:2546
 translate crowdin ev_090_c033adf1:
 
     # tMax 11 "Эх, я уже третий день живу в доме с такими большими окнами и до сих пор не попробовал подсмотреть через одно из них за кем-нибудь в ванной. А ведь там сейчас мама..." nointeract
     tMax 11 "Эх, я уже третий день живу в доме с такими большими окнами и до сих пор не попробовал подсмотреть через одно из них за кем-нибудь в ванной. А ведь там сейчас мама..." nointeract
 
-# game/scripts/story_01/bathroom.rpy:2515
+# game/scripts/story_01/bathroom.rpy:2553
 translate crowdin ev_090_4540e23f:
 
     # tMax 14 "Эх... Жаль, что на стеклах есть эти скрывающие полоски. Самое интересное не разглядеть. А если подобраться ближе, то мама наверняка меня заметит..."
     tMax 14 "Эх... Жаль, что на стеклах есть эти скрывающие полоски. Самое интересное не разглядеть. А если подобраться ближе, то мама наверняка меня заметит..."
 
-# game/scripts/story_01/bathroom.rpy:2516
+# game/scripts/story_01/bathroom.rpy:2554
 translate crowdin ev_090_d9c6dfa5:
 
     # tMax 11 "А вот через заднее окно, как мне кажется, открылся бы просто шикарный вид на ванну! Конечно же дело не в самой ванне, а в том, кто будет её принимать."
     tMax 11 "А вот через заднее окно, как мне кажется, открылся бы просто шикарный вид на ванну! Конечно же дело не в самой ванне, а в том, кто будет её принимать."
 
-# game/scripts/story_01/bathroom.rpy:2517
+# game/scripts/story_01/bathroom.rpy:2555
 translate crowdin ev_090_d271c0c3:
 
     # tMax 13 "Только вот расположено оно высоковато... Нужно достать что-то, с чего будет удобно подглядывать и что не вызовет, в случае чего, подозрений..."
     tMax 13 "Только вот расположено оно высоковато... Нужно достать что-то, с чего будет удобно подглядывать и что не вызовет, в случае чего, подозрений..."
 
-# game/scripts/story_01/bathroom.rpy:2519
+# game/scripts/story_01/bathroom.rpy:2557
 translate crowdin ev_090_52d9212e:
 
     # tMax 02 "Возможно, подойдёт лестница, а ещё лучше стремянка. О да, пожалуй, это будет именно то, что нужно!" nointeract
@@ -2162,95 +2174,99 @@ translate crowdin strings:
     old "{i}запустить паука в ванную комнату{/i}"
     new "{i}запустить паука в ванную комнату{/i}"
 
-    # game/scripts/story_01/bathroom.rpy:906
+    # game/scripts/story_01/bathroom.rpy:908
     old "{i}пошуметь{/i}"
     new "{i}пошуметь{/i}"
 
-    # game/scripts/story_01/bathroom.rpy:1290
+    # game/scripts/story_01/bathroom.rpy:1308
     old "{i}фантазировать{/i}"
     new "{i}фантазировать{/i}"
 
-    # game/scripts/story_01/bathroom.rpy:1292
+    # game/scripts/story_01/bathroom.rpy:1311
+    old "{i}дрочить так, чтобы Алиса заметила{/i}"
+    new "{i}дрочить так, чтобы Алиса заметила{/i}"
+
+    # game/scripts/story_01/bathroom.rpy:1313
     old "{i}закончить{/i}"
     new "{i}закончить{/i}"
 
-    # game/scripts/story_01/bathroom.rpy:1314
+    # game/scripts/story_01/bathroom.rpy:1335
     old "{i}войти по-тихому{/i}"
     new "{i}войти по-тихому{/i}"
 
-    # game/scripts/story_01/bathroom.rpy:1346
+    # game/scripts/story_01/bathroom.rpy:1367
     old "{i}войти в ванную комнату{/i}"
     new "{i}войти в ванную комнату{/i}"
 
-    # game/scripts/story_01/bathroom.rpy:1366
+    # game/scripts/story_01/bathroom.rpy:1387
     old "Отлично, мам! Я быстро..."
     new "Отлично, мам! Я быстро..."
 
-    # game/scripts/story_01/bathroom.rpy:1372
+    # game/scripts/story_01/bathroom.rpy:1393
     old "{i}закончить и позвать маму{/i}"
     new "{i}закончить и позвать маму{/i}"
 
-    # game/scripts/story_01/bathroom.rpy:1383
+    # game/scripts/story_01/bathroom.rpy:1404
     old "Нет, я лучше после тебя..."
     new "Нет, я лучше после тебя..."
 
-    # game/scripts/story_01/bathroom.rpy:1417
+    # game/scripts/story_01/bathroom.rpy:1438
     old "Мам, да я быстро..."
     new "Мам, да я быстро..."
 
-    # game/scripts/story_01/bathroom.rpy:1431
+    # game/scripts/story_01/bathroom.rpy:1452
     old "Днём было не до этого..."
     new "Днём было не до этого..."
 
-    # game/scripts/story_01/bathroom.rpy:1464
+    # game/scripts/story_01/bathroom.rpy:1485
     old "Отлично, мам! Ты меня очень выручила."
     new "Отлично, мам! Ты меня очень выручила."
 
-    # game/scripts/story_01/bathroom.rpy:1475
+    # game/scripts/story_01/bathroom.rpy:1496
     old "Нет, оставайся тут, я подожду..."
     new "Нет, оставайся тут, я подожду..."
 
-    # game/scripts/story_01/bathroom.rpy:1486
+    # game/scripts/story_01/bathroom.rpy:1507
     old "{i}раздеться{/i}"
     new "{i}раздеться{/i}"
 
-    # game/scripts/story_01/bathroom.rpy:1496
+    # game/scripts/story_01/bathroom.rpy:1517
     old "{i}принять душ{/i}"
     new "{i}принять душ{/i}"
 
-    # game/scripts/story_01/bathroom.rpy:1507
+    # game/scripts/story_01/bathroom.rpy:1528
     old "{i}попробовать подглядеть{/i}"
     new "{i}попробовать подглядеть{/i}"
 
-    # game/scripts/story_01/bathroom.rpy:1688
+    # game/scripts/story_01/bathroom.rpy:1709
     old "У меня здесь срочные дела!"
     new "У меня здесь срочные дела!"
 
-    # game/scripts/story_01/bathroom.rpy:1696
+    # game/scripts/story_01/bathroom.rpy:1717
     old "Отлично выглядишь, мам!"
     new "Отлично выглядишь, мам!"
 
-    # game/scripts/story_01/bathroom.rpy:1949
+    # game/scripts/story_01/bathroom.rpy:1970
     old "А если мне срочно надо?"
     new "А если мне срочно надо?"
 
-    # game/scripts/story_01/bathroom.rpy:1956
+    # game/scripts/story_01/bathroom.rpy:1977
     old "Извини... А ты симпатичная!"
     new "Извини... А ты симпатичная!"
 
-    # game/scripts/story_01/bathroom.rpy:2215
+    # game/scripts/story_01/bathroom.rpy:2240
     old "{i}прокрасться к ванне{/i}"
     new "{i}прокрасться к ванне{/i}"
 
-    # game/scripts/story_01/bathroom.rpy:2300
+    # game/scripts/story_01/bathroom.rpy:2327
     old "Не обращай на меня внимание. Продолжай то, что делала..."
     new "Не обращай на меня внимание. Продолжай то, что делала..."
 
-    # game/scripts/story_01/bathroom.rpy:2307
+    # game/scripts/story_01/bathroom.rpy:2334
     old "Извини... Я просто на сисечки хотел посмотреть!"
     new "Извини... Я просто на сисечки хотел посмотреть!"
 
-    # game/scripts/story_01/bathroom.rpy:2509
+    # game/scripts/story_01/bathroom.rpy:2547
     old "{i}заглянуть в ванную комнату со двора{/i}"
     new "{i}заглянуть в ванную комнату со двора{/i}"
 

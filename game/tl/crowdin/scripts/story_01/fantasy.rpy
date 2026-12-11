@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-07-03 17:21
+﻿# TODO: Translation updated at 2026-11-29 18:28
 
 # game/scripts/story_01/fantasy.rpy:8
 translate crowdin ev_099_42c5624b:
@@ -421,10 +421,10 @@ translate crowdin ev_099_lisa_doing_homework_fb5270ed:
     Lisa 11 "Нууу... Смотря, как? Я бы могла что-нибудь сделать для тебя, пока ты разбираешься с моей домашней работой..." nointeract
 
 # game/scripts/story_01/fantasy.rpy:356
-translate crowdin ev_099_lisa_doing_homework_2eb0d1f7:
+translate crowdin ev_099_lisa_doing_homework_1dece79a:
 
-    # Lisa 02 "Это можно... Я постараюсь делать это легонько и нежно, чтобы не слишком тебя отвлекать. Смотрю, ты уже во всю приободрился!"
-    Lisa 02 "Это можно... Я постараюсь делать это легонько и нежно, чтобы не слишком тебя отвлекать. Смотрю, ты уже во всю приободрился!"
+    # Lisa 02 "Это можно... Я постараюсь делать это легонько и нежно, чтобы не слишком тебя отвлекать. Смотрю, ты уже вовсю приободрился!"
+    Lisa 02 "Это можно... Я постараюсь делать это легонько и нежно, чтобы не слишком тебя отвлекать. Смотрю, ты уже вовсю приободрился!"
 
 # game/scripts/story_01/fantasy.rpy:357
 translate crowdin ev_099_lisa_doing_homework_83eed4de:

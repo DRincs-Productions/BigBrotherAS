@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-07-03 17:21
+﻿# TODO: Translation updated at 2026-11-29 18:28
 
 # game/scripts/story_01/morningwood.rpy:15
 translate crowdin ev_001_ef68f9ed:
@@ -1656,463 +1656,463 @@ translate crowdin ev_116_13de5cb1:
     # tMax 12 "Таких желающих ещё поискать нужно. Может, Алиса или мама что-то подскажут в этом плане..."
     tMax 12 "Таких желающих ещё поискать нужно. Может, Алиса или мама что-то подскажут в этом плане..."
 
-# game/scripts/story_01/morningwood.rpy:711
+# game/scripts/story_01/morningwood.rpy:712
 translate crowdin ev_117_alice_7dae0155:
 
     # Alice 11 "Прости, Макс, что?!"
     Alice 11 "Прости, Макс, что?!"
 
-# game/scripts/story_01/morningwood.rpy:712
+# game/scripts/story_01/morningwood.rpy:713
 translate crowdin ev_117_alice_0e36d776:
 
     # Max 11 "Я спросил, хорошо ты целуешься или нет?"
     Max 11 "Я спросил, хорошо ты целуешься или нет?"
 
-# game/scripts/story_01/morningwood.rpy:713
+# game/scripts/story_01/morningwood.rpy:714
 translate crowdin ev_117_alice_adb4b8ef:
 
     # Alice 04 "Да, не показалось... Тебе заняться больше нечем, Макс?"
     Alice 04 "Да, не показалось... Тебе заняться больше нечем, Макс?"
 
-# game/scripts/story_01/morningwood.rpy:714
+# game/scripts/story_01/morningwood.rpy:715
 translate crowdin ev_117_alice_277c5e5c:
 
     # Max 13 "Мне вот НУЖНО научиться целоваться, и я подумал, вдруг ты мне чем-то поможешь..."
     Max 13 "Мне вот НУЖНО научиться целоваться, и я подумал, вдруг ты мне чем-то поможешь..."
 
-# game/scripts/story_01/morningwood.rpy:715
+# game/scripts/story_01/morningwood.rpy:716
 translate crowdin ev_117_alice_951892a1:
 
     # Alice 02 "Я?! Помочь... Ты знаешь, я в каком-то фильме смотрела, там учились целоваться на помидорах. Попробуй, может получится хотя бы у тебя..."
     Alice 02 "Я?! Помочь... Ты знаешь, я в каком-то фильме смотрела, там учились целоваться на помидорах. Попробуй, может получится хотя бы у тебя..."
 
-# game/scripts/story_01/morningwood.rpy:716
+# game/scripts/story_01/morningwood.rpy:717
 translate crowdin ev_117_alice_4c268eb2:
 
     # Max 16 "Алиса, я же серьёзно!"
     Max 16 "Алиса, я же серьёзно!"
 
-# game/scripts/story_01/morningwood.rpy:717
+# game/scripts/story_01/morningwood.rpy:718
 translate crowdin ev_117_alice_baf0eeb5:
 
     # Alice 11 "Макс, отвали. Я не буду целоваться с тобой, даже не мечтай. Найди себе девчонку, как все нормальные парни делают, и целуйся с ней до упаду."
     Alice 11 "Макс, отвали. Я не буду целоваться с тобой, даже не мечтай. Найди себе девчонку, как все нормальные парни делают, и целуйся с ней до упаду."
 
-# game/scripts/story_01/morningwood.rpy:719
+# game/scripts/story_01/morningwood.rpy:720
 translate crowdin ev_117_alice_53ba5102:
 
     # Max 13 "Похоже, что придётся..." nointeract
     Max 13 "Похоже, что придётся..." nointeract
 
-# game/scripts/story_01/morningwood.rpy:728
+# game/scripts/story_01/morningwood.rpy:729
 translate crowdin ev_117_ann_a27a7334:
 
     # Ann 11 "Вот это вопрос, Макс! Неожиданный, я бы сказала... А зачем тебе? Неужели нашёл девушку и хочешь её впечатлить?"
     Ann 11 "Вот это вопрос, Макс! Неожиданный, я бы сказала... А зачем тебе? Неужели нашёл девушку и хочешь её впечатлить?"
 
-# game/scripts/story_01/morningwood.rpy:729
+# game/scripts/story_01/morningwood.rpy:730
 translate crowdin ev_117_ann_f1bf3331:
 
     # Max 11 "Ну, скажем так, подумываю найти..."
     Max 11 "Ну, скажем так, подумываю найти..."
 
-# game/scripts/story_01/morningwood.rpy:730
+# game/scripts/story_01/morningwood.rpy:731
 translate crowdin ev_117_ann_934651aa:
 
     # Ann 01 "Понятно. Ну что я могу тебе сказать... Будь естественным, будь самим собой. Девушки это ценят. Если ты попытаешься выдавать себя за ловеласа, она это раскусит и бросит тебя..."
     Ann 01 "Понятно. Ну что я могу тебе сказать... Будь естественным, будь самим собой. Девушки это ценят. Если ты попытаешься выдавать себя за ловеласа, она это раскусит и бросит тебя..."
 
-# game/scripts/story_01/morningwood.rpy:731
+# game/scripts/story_01/morningwood.rpy:732
 translate crowdin ev_117_ann_3c8a5527:
 
     # Max 13 "Ага, ясно. А научиться-то как?"
     Max 13 "Ага, ясно. А научиться-то как?"
 
-# game/scripts/story_01/morningwood.rpy:732
+# game/scripts/story_01/morningwood.rpy:733
 translate crowdin ev_117_ann_d87dff0c:
 
     # Ann 02 "Так вот с этой девушкой, которую найдёшь, и учись целоваться. Лучше учителя тебе всё равно не найти!"
     Ann 02 "Так вот с этой девушкой, которую найдёшь, и учись целоваться. Лучше учителя тебе всё равно не найти!"
 
-# game/scripts/story_01/morningwood.rpy:733
+# game/scripts/story_01/morningwood.rpy:734
 translate crowdin ev_117_ann_f0203550:
 
     # Max 12 "Эх... Спасибо, мам..."
     Max 12 "Эх... Спасибо, мам..."
 
-# game/scripts/story_01/morningwood.rpy:734
+# game/scripts/story_01/morningwood.rpy:735
 translate crowdin ev_117_ann_9fc7850a:
 
     # Ann 03 "Не за что, Макс. Обращайся, если будет нужен ещё какой-то совет..."
     Ann 03 "Не за что, Макс. Обращайся, если будет нужен ещё какой-то совет..."
 
-# game/scripts/story_01/morningwood.rpy:736
+# game/scripts/story_01/morningwood.rpy:737
 translate crowdin ev_117_ann_81a37a04:
 
     # Max 00 "Ага, обязательно..." nointeract
     Max 00 "Ага, обязательно..." nointeract
 
-# game/scripts/story_01/morningwood.rpy:762
+# game/scripts/story_01/morningwood.rpy:763
 translate crowdin ev_117_end_8eec5e79:
 
     # tMax 12 "Ну что, значит надо присматривать себе девушку. Может, Лиза с какой-нибудь своей одноклассницей познакомит или сам кого-нибудь встречу..."
     tMax 12 "Ну что, значит надо присматривать себе девушку. Может, Лиза с какой-нибудь своей одноклассницей познакомит или сам кого-нибудь встречу..."
 
-# game/scripts/story_01/morningwood.rpy:763
+# game/scripts/story_01/morningwood.rpy:764
 translate crowdin ev_117_end_47a9c037:
 
     # tMax 13 "Теперь, если я и полезу кого-то чему-то учить, то лучше сперва исследовать это вдоль и поперёк, чтобы не приходилось строить из себя крутого."
     tMax 13 "Теперь, если я и полезу кого-то чему-то учить, то лучше сперва исследовать это вдоль и поперёк, чтобы не приходилось строить из себя крутого."
 
-# game/scripts/story_01/morningwood.rpy:779
+# game/scripts/story_01/morningwood.rpy:780
 translate crowdin ev_125_7132be58:
 
     # tMax 11 "Блин, на самом интересном! Что она опять... Ух ты! Неужели Лиза осмелилась прикоснуться к моему члену?! Ммм... Так осторожно пальчиком водит..."
     tMax 11 "Блин, на самом интересном! Что она опять... Ух ты! Неужели Лиза осмелилась прикоснуться к моему члену?! Ммм... Так осторожно пальчиком водит..."
 
-# game/scripts/story_01/morningwood.rpy:783
+# game/scripts/story_01/morningwood.rpy:784
 translate crowdin ev_125_4504cd0b:
 
     # Lisa 14 "Ааайй!!!"
     Lisa 14 "Ааайй!!!"
 
-# game/scripts/story_01/morningwood.rpy:784
+# game/scripts/story_01/morningwood.rpy:785
 translate crowdin ev_125_d426d2d7:
 
     # Max 12 "А? Что случилось?!"
     Max 12 "А? Что случилось?!"
 
-# game/scripts/story_01/morningwood.rpy:785
+# game/scripts/story_01/morningwood.rpy:786
 translate crowdin ev_125_ce34168b:
 
     # Lisa 12 "Он дёрнулся!!!"
     Lisa 12 "Он дёрнулся!!!"
 
-# game/scripts/story_01/morningwood.rpy:786
+# game/scripts/story_01/morningwood.rpy:787
 translate crowdin ev_125_81215e39:
 
     # Max 04 "Ну да, такое происходит, когда начинаешь его поглаживать."
     Max 04 "Ну да, такое происходит, когда начинаешь его поглаживать."
 
-# game/scripts/story_01/morningwood.rpy:790
+# game/scripts/story_01/morningwood.rpy:791
 translate crowdin ev_125_80fbad37:
 
     # Lisa 10 "Что?! Я ничего не поглаживала!"
     Lisa 10 "Что?! Я ничего не поглаживала!"
 
-# game/scripts/story_01/morningwood.rpy:791
+# game/scripts/story_01/morningwood.rpy:792
 translate crowdin ev_125_e8b12f34:
 
     # Max 13 "Разве? А мне показалось..."
     Max 13 "Разве? А мне показалось..."
 
-# game/scripts/story_01/morningwood.rpy:792
+# game/scripts/story_01/morningwood.rpy:793
 translate crowdin ev_125_78af9e83:
 
     # Lisa 09 "Нет, нет, нет... Я просто... Э-э-э... Хотела поправить твои трусы... Ну, чтобы его не было видно."
     Lisa 09 "Нет, нет, нет... Я просто... Э-э-э... Хотела поправить твои трусы... Ну, чтобы его не было видно."
 
-# game/scripts/story_01/morningwood.rpy:793
+# game/scripts/story_01/morningwood.rpy:794
 translate crowdin ev_125_aa32da0e:
 
     # Max 11 "Вот оно что, оказывается! И в процессе, по видимому, случайно задела мой член рукой, которую теперь держишь у своего лица, да?"
     Max 11 "Вот оно что, оказывается! И в процессе, по видимому, случайно задела мой член рукой, которую теперь держишь у своего лица, да?"
 
-# game/scripts/story_01/morningwood.rpy:797
+# game/scripts/story_01/morningwood.rpy:798
 translate crowdin ev_125_697971c2:
 
     # Lisa 12 "Ой, фу-фу-фу!!! Я не... Э-э-э..."
     Lisa 12 "Ой, фу-фу-фу!!! Я не... Э-э-э..."
 
-# game/scripts/story_01/morningwood.rpy:798
+# game/scripts/story_01/morningwood.rpy:799
 translate crowdin ev_125_89e50b4c:
 
     # Max 01 "Да ладно тебе, Лиза. Трогала - так и скажи. Ничего страшного в этом нет."
     Max 01 "Да ладно тебе, Лиза. Трогала - так и скажи. Ничего страшного в этом нет."
 
-# game/scripts/story_01/morningwood.rpy:799
+# game/scripts/story_01/morningwood.rpy:800
 translate crowdin ev_125_28769244:
 
     # Lisa 10 "Э-э-э... Ну... не прямо трогала... Просто было интересно. Вот."
     Lisa 10 "Э-э-э... Ну... не прямо трогала... Просто было интересно. Вот."
 
-# game/scripts/story_01/morningwood.rpy:800
+# game/scripts/story_01/morningwood.rpy:801
 translate crowdin ev_125_d8898858:
 
     # Max 02 "Знаешь, не обязательно дожидаться момента, когда я сплю, чтобы его потрогать."
     Max 02 "Знаешь, не обязательно дожидаться момента, когда я сплю, чтобы его потрогать."
 
-# game/scripts/story_01/morningwood.rpy:804
+# game/scripts/story_01/morningwood.rpy:805
 translate crowdin ev_125_48b0e4cd:
 
     # Lisa 15 "Я и не хотела! Так получилось..."
     Lisa 15 "Я и не хотела! Так получилось..."
 
-# game/scripts/story_01/morningwood.rpy:805
+# game/scripts/story_01/morningwood.rpy:806
 translate crowdin ev_125_a33925fa:
 
     # Max 03 "Получается, теперь моя очередь?"
     Max 03 "Получается, теперь моя очередь?"
 
-# game/scripts/story_01/morningwood.rpy:806
+# game/scripts/story_01/morningwood.rpy:807
 translate crowdin ev_125_ead4b1c8:
 
     # Lisa 09 "В смысле? Ты о чём, Макс?"
     Lisa 09 "В смысле? Ты о чём, Макс?"
 
-# game/scripts/story_01/morningwood.rpy:807
+# game/scripts/story_01/morningwood.rpy:808
 translate crowdin ev_125_29f81a98:
 
     # Max 11 "Ну, как... Потрогать тебя там..."
     Max 11 "Ну, как... Потрогать тебя там..."
 
-# game/scripts/story_01/morningwood.rpy:808
+# game/scripts/story_01/morningwood.rpy:809
 translate crowdin ev_125_c6a95a49:
 
     # Lisa 15 "Вот ещё!!! Меня нельзя трогать! А если попробуешь, то я всё маме расскажу..."
     Lisa 15 "Вот ещё!!! Меня нельзя трогать! А если попробуешь, то я всё маме расскажу..."
 
-# game/scripts/story_01/morningwood.rpy:809
+# game/scripts/story_01/morningwood.rpy:810
 translate crowdin ev_125_ceeeda18:
 
     # Max 13 "О, как категорично! А когда тебя захочет потрогать какой-нибудь другой мальчик, то ты и его сразу начнёшь нашей мамой пугать?"
     Max 13 "О, как категорично! А когда тебя захочет потрогать какой-нибудь другой мальчик, то ты и его сразу начнёшь нашей мамой пугать?"
 
-# game/scripts/story_01/morningwood.rpy:810
+# game/scripts/story_01/morningwood.rpy:811
 translate crowdin ev_125_c3efbf5a:
 
     # Lisa 10 "Не знаю. Если станет сильно наглеть, то очень даже может быть."
     Lisa 10 "Не знаю. Если станет сильно наглеть, то очень даже может быть."
 
-# game/scripts/story_01/morningwood.rpy:811
+# game/scripts/story_01/morningwood.rpy:812
 translate crowdin ev_125_cbdfda4c:
 
     # Max 04 "Ага, понятно... Ты, похоже, не знаешь, насколько это здорово. Попробуй как-нибудь поласкать себя, когда будешь одна. А ещё лучше при мне, чтобы я подсказал тебе что и как."
     Max 04 "Ага, понятно... Ты, похоже, не знаешь, насколько это здорово. Попробуй как-нибудь поласкать себя, когда будешь одна. А ещё лучше при мне, чтобы я подсказал тебе что и как."
 
-# game/scripts/story_01/morningwood.rpy:815
+# game/scripts/story_01/morningwood.rpy:816
 translate crowdin ev_125_1afafdad:
 
     # Lisa 12 "Фууу... Вот мне только этого и не хватало в жизни! Чтобы мой брат сидел и смотрел, как я себя там трогаю."
     Lisa 12 "Фууу... Вот мне только этого и не хватало в жизни! Чтобы мой брат сидел и смотрел, как я себя там трогаю."
 
-# game/scripts/story_01/morningwood.rpy:816
+# game/scripts/story_01/morningwood.rpy:817
 translate crowdin ev_125_edf212ad:
 
     # Max 03 "А что, было бы прикольно!"
     Max 03 "А что, было бы прикольно!"
 
-# game/scripts/story_01/morningwood.rpy:817
+# game/scripts/story_01/morningwood.rpy:818
 translate crowdin ev_125_e116a59f:
 
     # Lisa 15 "Да ну тебя, Макс, с твоими похабными идеями. Я ухожу в ванную..."
     Lisa 15 "Да ну тебя, Макс, с твоими похабными идеями. Я ухожу в ванную..."
 
-# game/scripts/story_01/morningwood.rpy:818
+# game/scripts/story_01/morningwood.rpy:819
 translate crowdin ev_125_5a363f4b:
 
     # Max 02 "Ты подумай..."
     Max 02 "Ты подумай..."
 
-# game/scripts/story_01/morningwood.rpy:822
+# game/scripts/story_01/morningwood.rpy:823
 translate crowdin ev_125_f86ef9fc:
 
     # tMax 01 "Эх... Сама меня практически облапала, а я при этом фу какой похабный. Смешно... Но было крайне приятно чувствовать её пальчик у себя на члене..."
     tMax 01 "Эх... Сама меня практически облапала, а я при этом фу какой похабный. Смешно... Но было крайне приятно чувствовать её пальчик у себя на члене..."
 
-# game/scripts/story_01/morningwood.rpy:823
+# game/scripts/story_01/morningwood.rpy:824
 translate crowdin ev_125_e88ba0e4:
 
     # tMax 04 "Это я ещё молчу про те многообещающие мысли, которые теперь возникают у меня в голове. Ведь интересно, приведут ли к ним мои наставления для Лизы по взрослой жизни или нет?"
     tMax 04 "Это я ещё молчу про те многообещающие мысли, которые теперь возникают у меня в голове. Ведь интересно, приведут ли к ним мои наставления для Лизы по взрослой жизни или нет?"
 
-# game/scripts/story_01/morningwood.rpy:824
+# game/scripts/story_01/morningwood.rpy:825
 translate crowdin ev_125_16ef5bf7:
 
     # tMax 11 "Продолжу ей помогать, а там и увидим, к чему это приведёт..."
     tMax 11 "Продолжу ей помогать, а там и увидим, к чему это приведёт..."
 
-# game/scripts/story_01/morningwood.rpy:839
+# game/scripts/story_01/morningwood.rpy:840
 translate crowdin ev_140_368a30b3:
 
     # Lisa 01 "Эй, Макс, ты спишь?"
     Lisa 01 "Эй, Макс, ты спишь?"
 
-# game/scripts/story_01/morningwood.rpy:840
+# game/scripts/story_01/morningwood.rpy:841
 translate crowdin ev_140_7efcf2d8:
 
     # Max 08 "Сплю..."
     Max 08 "Сплю..."
 
-# game/scripts/story_01/morningwood.rpy:841
+# game/scripts/story_01/morningwood.rpy:842
 translate crowdin ev_140_673fd9c2:
 
     # Lisa 02 "И как тебе, хорошо спится?"
     Lisa 02 "И как тебе, хорошо спится?"
 
-# game/scripts/story_01/morningwood.rpy:842
+# game/scripts/story_01/morningwood.rpy:843
 translate crowdin ev_140_99a9e7b2:
 
     # Max 07 "Ага, супер. Ты что хотела?"
     Max 07 "Ага, супер. Ты что хотела?"
 
-# game/scripts/story_01/morningwood.rpy:846
+# game/scripts/story_01/morningwood.rpy:847
 translate crowdin ev_140_494fae7f:
 
     # Lisa 11 "Да так... У тебя член опять стоит..."
     Lisa 11 "Да так... У тебя член опять стоит..."
 
-# game/scripts/story_01/morningwood.rpy:847
+# game/scripts/story_01/morningwood.rpy:848
 translate crowdin ev_140_d3d0097f:
 
     # Max 13 "Ну и пусть стоит, надо так значит! Тебе он что, мешает что ли? Из комнаты не даёт выйти?"
     Max 13 "Ну и пусть стоит, надо так значит! Тебе он что, мешает что ли? Из комнаты не даёт выйти?"
 
-# game/scripts/story_01/morningwood.rpy:848
+# game/scripts/story_01/morningwood.rpy:849
 translate crowdin ev_140_45bd8418:
 
     # Lisa 03 "Да... Представляешь, мешает. Не каждый же день получается подглядеть за братом в таком... смешном состоянии."
     Lisa 03 "Да... Представляешь, мешает. Не каждый же день получается подглядеть за братом в таком... смешном состоянии."
 
-# game/scripts/story_01/morningwood.rpy:849
+# game/scripts/story_01/morningwood.rpy:850
 translate crowdin ev_140_1a1f1473:
 
     # Max 01 "Так ты подглядывать у нас любишь! Какая ты плохая девочка... Не стыдно тебе?"
     Max 01 "Так ты подглядывать у нас любишь! Какая ты плохая девочка... Не стыдно тебе?"
 
-# game/scripts/story_01/morningwood.rpy:853
+# game/scripts/story_01/morningwood.rpy:854
 translate crowdin ev_140_a6e0e1e2:
 
     # Lisa 14 "Ой, нет! То есть, да! Вернее... Я не в этом смысле..."
     Lisa 14 "Ой, нет! То есть, да! Вернее... Я не в этом смысле..."
 
-# game/scripts/story_01/morningwood.rpy:854
+# game/scripts/story_01/morningwood.rpy:855
 translate crowdin ev_140_11b80a12:
 
     # Max 03 "Да всё с тобой понятно! Ты тоже извращенка, как и я. Только на счёт меня - это всё неправда."
     Max 03 "Да всё с тобой понятно! Ты тоже извращенка, как и я. Только на счёт меня - это всё неправда."
 
-# game/scripts/story_01/morningwood.rpy:858
+# game/scripts/story_01/morningwood.rpy:859
 translate crowdin ev_140_e2aaf40f:
 
     # Lisa 12 "Я не извращенка! Это всё ты... Понял?! Вот... Мне пора в ванную..."
     Lisa 12 "Я не извращенка! Это всё ты... Понял?! Вот... Мне пора в ванную..."
 
-# game/scripts/story_01/morningwood.rpy:859
+# game/scripts/story_01/morningwood.rpy:860
 translate crowdin ev_140_0e6054d5:
 
     # Max 04 "Ага, как удобно. Ты только больше не подглядывай, ладно?"
     Max 04 "Ага, как удобно. Ты только больше не подглядывай, ладно?"
 
-# game/scripts/story_01/morningwood.rpy:860
+# game/scripts/story_01/morningwood.rpy:861
 translate crowdin ev_140_648d9762:
 
     # Lisa 10 "Отстань, Макс! Всё..."
     Lisa 10 "Отстань, Макс! Всё..."
 
-# game/scripts/story_01/morningwood.rpy:861
+# game/scripts/story_01/morningwood.rpy:862
 translate crowdin ev_140_aa87b3cc:
 
     # Max 01 "Всё, так всё."
     Max 01 "Всё, так всё."
 
-# game/scripts/story_01/morningwood.rpy:876
+# game/scripts/story_01/morningwood.rpy:877
 translate crowdin ev_141_c9d60617:
 
     # Lisa 01 "Эй, Макс, а бывает, что я тебе снюсь?"
     Lisa 01 "Эй, Макс, а бывает, что я тебе снюсь?"
 
-# game/scripts/story_01/morningwood.rpy:877
+# game/scripts/story_01/morningwood.rpy:878
 translate crowdin ev_141_cbee7f75:
 
     # Max 07 "Ага... Бывает..."
     Max 07 "Ага... Бывает..."
 
-# game/scripts/story_01/morningwood.rpy:878
+# game/scripts/story_01/morningwood.rpy:879
 translate crowdin ev_141_e236de1e:
 
     # Lisa 02 "И что мы делаем?"
     Lisa 02 "И что мы делаем?"
 
-# game/scripts/story_01/morningwood.rpy:879
+# game/scripts/story_01/morningwood.rpy:880
 translate crowdin ev_141_2161baff:
 
     # Max 08 "Да я тебя там... по всякому... и так, и этак..."
     Max 08 "Да я тебя там... по всякому... и так, и этак..."
 
-# game/scripts/story_01/morningwood.rpy:880
+# game/scripts/story_01/morningwood.rpy:881
 translate crowdin ev_141_d8d7e202:
 
     # Lisa 14 "Не поняла! Что это ты и так, и этак со мной там делаешь?!"
     Lisa 14 "Не поняла! Что это ты и так, и этак со мной там делаешь?!"
 
-# game/scripts/story_01/morningwood.rpy:884
+# game/scripts/story_01/morningwood.rpy:885
 translate crowdin ev_141_527da898:
 
     # Max 14 "А?! Что делаю? Кому?!"
     Max 14 "А?! Что делаю? Кому?!"
 
-# game/scripts/story_01/morningwood.rpy:885
+# game/scripts/story_01/morningwood.rpy:886
 translate crowdin ev_141_64f971a9:
 
     # Lisa 15 "Мне! Что это ты там со мной во сне делаешь, признавайся?!"
     Lisa 15 "Мне! Что это ты там со мной во сне делаешь, признавайся?!"
 
-# game/scripts/story_01/morningwood.rpy:886
+# game/scripts/story_01/morningwood.rpy:887
 translate crowdin ev_141_3bde03d3:
 
     # Max 16 "Э-э-э... Да так, знаешь, во всякие Монополии уделываю тебя только так... В Пазлы там..."
     Max 16 "Э-э-э... Да так, знаешь, во всякие Монополии уделываю тебя только так... В Пазлы там..."
 
-# game/scripts/story_01/morningwood.rpy:887
+# game/scripts/story_01/morningwood.rpy:888
 translate crowdin ev_141_243a2798:
 
     # Lisa 03 "Чего?! Как можно уделать кого-то в Пазлы?"
     Lisa 03 "Чего?! Как можно уделать кого-то в Пазлы?"
 
-# game/scripts/story_01/morningwood.rpy:888
+# game/scripts/story_01/morningwood.rpy:889
 translate crowdin ev_141_53360e7e:
 
     # Max 13 "Вот не мешала бы мне спать, я бы узнал, как..."
     Max 13 "Вот не мешала бы мне спать, я бы узнал, как..."
 
-# game/scripts/story_01/morningwood.rpy:892
+# game/scripts/story_01/morningwood.rpy:893
 translate crowdin ev_141_97f9f8e2:
 
     # Lisa 11 "Обманываешь, Макс! Если бы у тебя член так не стоял сейчас, я бы может и поверила в твои оправдания..."
     Lisa 11 "Обманываешь, Макс! Если бы у тебя член так не стоял сейчас, я бы может и поверила в твои оправдания..."
 
-# game/scripts/story_01/morningwood.rpy:893
+# game/scripts/story_01/morningwood.rpy:894
 translate crowdin ev_141_ab6aa7f3:
 
     # Max 11 "А если будешь так на него пялиться, то в школу опоздаешь! Или ты потрогать опять хочешь?"
     Max 11 "А если будешь так на него пялиться, то в школу опоздаешь! Или ты потрогать опять хочешь?"
 
-# game/scripts/story_01/morningwood.rpy:898
+# game/scripts/story_01/morningwood.rpy:899
 translate crowdin ev_141_2e65b6a8:
 
     # Lisa 12 "Я не пялюсь и ничего такого не хочу! Можешь не переживать, не опоздаю. Хотя могу... Я тогда побежала в ванную..."
     Lisa 12 "Я не пялюсь и ничего такого не хочу! Можешь не переживать, не опоздаю. Хотя могу... Я тогда побежала в ванную..."
 
-# game/scripts/story_01/morningwood.rpy:900
+# game/scripts/story_01/morningwood.rpy:901
 translate crowdin ev_141_620bd4c7:
 
     # Lisa 09 "Я не пялюсь и ничего такого не хочу! Можешь не переживать на счёт уроков, выходные же..."
     Lisa 09 "Я не пялюсь и ничего такого не хочу! Можешь не переживать на счёт уроков, выходные же..."
 
-# game/scripts/story_01/morningwood.rpy:902
+# game/scripts/story_01/morningwood.rpy:903
 translate crowdin ev_141_2eaaea35:
 
     # Max 12 "Подожди! А зачем ты меня разбудила-то?"
     Max 12 "Подожди! А зачем ты меня разбудила-то?"
 
-# game/scripts/story_01/morningwood.rpy:906
+# game/scripts/story_01/morningwood.rpy:907
 translate crowdin ev_141_d91e32d7:
 
     # Lisa 11 "Да так, просто. Можешь спать дальше..."
     Lisa 11 "Да так, просто. Можешь спать дальше..."
 
-# game/scripts/story_01/morningwood.rpy:907
+# game/scripts/story_01/morningwood.rpy:908
 translate crowdin ev_141_c20c9a5b:
 
     # Max 16 "Ага, уснёшь теперь, как будто."
@@ -2147,4 +2147,8 @@ translate crowdin strings:
     # game/scripts/story_01/morningwood.rpy:609
     old "{i}искать в столе{/i}"
     new "{i}искать в столе{/i}"
+
+    # game/scripts/story_01/morningwood.rpy:699
+    old "Получен интимный навык «{}»!"
+    new "Получен интимный навык «{}»!"
 

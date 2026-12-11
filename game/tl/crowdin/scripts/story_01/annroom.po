@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-07-03 17:20 #|#|# # game/scripts/story_01/annroom.rpy:12 #-#-# translate crowdin ev_ann_dressed_d0c78fcb:
+﻿# TODO: Translation updated at 2026-11-29 18:28 #|#|# # game/scripts/story_01/annroom.rpy:12 #-#-# translate crowdin ev_ann_dressed_d0c78fcb:
 msgid "[_tMax_s_11_] Сейчас мама должна собираться на работу... [nointeract]"
 msgstr "[_tMax_s_11_] Сейчас мама должна собираться на работу... [nointeract]"
 
@@ -170,11 +170,7 @@ msgstr "[_tMax_s_04_] Как же приятно получать объятия
 msgid "[_Ann_s_02_] До вечера, дорогой. Я побежала..."
 msgstr "[_Ann_s_02_] До вечера, дорогой. Я побежала..."
 
-# §translate crowdin strings: #|#|# # game/scripts/story_01/annroom.rpy:79
-msgid "{i}убежать{/i}"
-msgstr "{i}убежать{/i}"
-
-# game/scripts/story_01/annroom.rpy:110
+# §translate crowdin strings: #|#|# # game/scripts/story_01/annroom.rpy:110
 msgid "Конечно! А что, нельзя что ли?!"
 msgstr "Конечно! А что, нельзя что ли?!"
 

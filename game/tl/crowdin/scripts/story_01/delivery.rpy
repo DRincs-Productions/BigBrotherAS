@@ -1,4 +1,4 @@
-﻿# TODO: Translation updated at 2026-07-03 17:20
+﻿# TODO: Translation updated at 2026-11-29 18:28
 
 # game/scripts/story_01/delivery.rpy:32
 translate crowdin ev_delivery_eb6a6385:
@@ -14,7 +14,7 @@ translate crowdin ev_delivery_56e163cf:
 
 translate crowdin strings:
 
-    # game/scripts/story_01/delivery.rpy:74
+    # game/scripts/story_01/delivery.rpy:87
     old "Заказанные товары доставлены"
     new "Заказанные товары доставлены"
 
