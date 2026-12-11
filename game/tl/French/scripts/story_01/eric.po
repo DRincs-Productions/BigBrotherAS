@@ -10,9 +10,9 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
-"PO-Revision-Date: 2026-07-04 14:11\n"
+"PO-Revision-Date: 2026-12-11 15:41\n"
 
-# TODO: Translation updated at 2026-07-03 17:21 #|#|# # game/scripts/story_01/eric.rpy:11 #-#-# translate crowdin ev_055_e6d21536:
+# TODO: Translation updated at 2026-11-29 18:28 #|#|# # game/scripts/story_01/eric.rpy:11 #-#-# translate crowdin ev_055_e6d21536:
 msgid "[_Ann_s_02_] Макс, ты хотел увидеть платье? Вот оно..."
 msgstr "[_Ann_s_02_] Max, tu voulais voir la robe ? La voici."
 
@@ -280,9 +280,9 @@ msgstr "[_Ann_s_02_] Oui, Max, passe une bonne nuit de sommeil."
 msgid "[_tMax_s_13_] Я вовремя успел выключить ТВ и притаиться на диване. Жаль, что отсюда ничего не видно, но попка у мамы всё равно зачётная. Пойти что ли за ней..."
 msgstr "[_tMax_s_13_] J'ai éteint la télé juste à temps pour me cacher sur le canapé. C'est dommage que je ne puisse rien voir d'ici, mais le cul de ma mère est quand même beau. Je vais aller la chercher."
 
-# game/scripts/story_01/eric.rpy:183 #-#-# translate crowdin ev_056_dont_meet_cd25b863:
-msgid "[_tMax_s_11_] Мама там во всю уже должна переодеваться... Если не тормозить, то можно увидеть её без нижнего белья. Рискнуть или нет? [nointeract]"
-msgstr "[_tMax_s_11_] Maman devrait être en train de se changer... Si vous ne ralentissez pas, vous la verrez sans ses sous-vêtements. Je prends le risque ou pas ? [nointeract]"
+# game/scripts/story_01/eric.rpy:183 #-#-# translate crowdin ev_056_dont_meet_d6526e8a:
+msgid "[_tMax_s_11_] Мама там вовсю уже должна переодеваться... Если не тормозить, то можно увидеть её без нижнего белья. Рискнуть или нет? [nointeract]"
+msgstr ""
 
 # game/scripts/story_01/eric.rpy:194 #-#-# translate crowdin ev_056_dont_meet_7de786c8:
 msgid "[_tMax_s_05_] Обалденно! Как же повезло, что у меня такая горячая мама... Почти голой она выглядит потрясающе, аж глаза отрывать не хочется! Но лучше потихоньку уходить, пока она меня не заметила... [nointeract]"
